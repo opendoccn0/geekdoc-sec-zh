@@ -10,32 +10,6 @@ NGSsoftware Insight Security Research (NISR)出版物
 ©2002 Next Generation Security Software Ltd
 http://www.ngssoftware.com
 
-## 目录
-
-- [摘要] 3
-- [介绍] 3
-- [使用错误消息获取信息] 7
-- [进一步利用访问权限] 12
-  - [xp_cmdshell] 12
-  - [xp_regread] 13
-  - [其他扩展存储过程] 13
-  - [链接服务器] 14
-  - [自定义扩展存储过程] 14
-  - [将文本文件导入表中] 15
-  - [使用BCP创建文本文件] 15
-  - [在SQL Server中使用ActiveX自动化脚本] 15
-- [存储过程] 17
-- [高级SQL注入] 18
-  - [不带引号的字符串] 18
-  - [二次SQL注入] 18
-  - [长度限制] 20
-  - [审计逃避] 21
-- [防御措施] 21
-  - [输入验证] 21
-  - [SQL Server安全限制] 23
-- [参考文献] 24
-- 附录A - 'SQLCrack' 25
-  - (sqlcrack.sql) 25
 
 ## [摘要]
 
