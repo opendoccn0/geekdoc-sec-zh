@@ -1,6 +1,5 @@
+# Python 高级攻击与防御：高级渗透测试的 Python 工具与资源
 
-
-## 使用PYTHON的高级攻防技术
 
 ```
 [TheFatRat]-[1]-[menu]

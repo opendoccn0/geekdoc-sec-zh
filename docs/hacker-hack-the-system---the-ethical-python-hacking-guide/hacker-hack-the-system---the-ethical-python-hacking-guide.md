@@ -1,36 +1,6 @@
 
 
-# 黑客
-
-入侵系统
-
-反应式出版社
-
-金木武
-
-> "真正的黑客不破坏系统；他们揭示的是系统中一直存在的裂痕。"
-
-金木武
-
-# 目录
-
-- [书名页](Title Page)
-- [题记](Epigraph)
-- [前言](Preface)
-- [《黑客》免责声明](Disclaimer for "Hacker")
-- [第1章：黑客的Python](Chapter 1: Python for Hackers)
-- [第2章：漏洞利用的艺术](Chapter 2: The Art of Exploiting Vulnerabilities)
-- [第3章：精通隐匿与匿名](Chapter 3: Mastering Stealth and Anonymity)
-- [第4章：漏洞发现与利用](Chapter 4: Vulnerability Discovery and Exploitation)
-- [第5章：网络间谍与情报收集](Chapter 5: Cyber Espionage and Intelligence Gathering)
-- [第6章：安全系统设计原则](Chapter 6: Principles of Secure System Design)
-- [第7章：威胁建模与风险评估](Chapter 7: Threat Modeling and Risk Assessment)
-- [后记](Epilogue)
-- [补充资源](Additional Resources)
-- [如何安装Python](How to install python)
-- [Python库](http://example.com)
-- [Python编程核心概念](http://example.com)
-- [如何编写Python程序](http://example.com)
+# 黑客：系统入侵——Python 道德黑客指南
 
 # 前言
 
