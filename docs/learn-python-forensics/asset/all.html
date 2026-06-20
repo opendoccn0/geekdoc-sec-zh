@@ -1,0 +1,2147 @@
+<p><img src="cover.jpeg" /></p>
+<p><span id="titlepage.xhtml"></span></p>
+<div>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="100%" height="100%" viewbox="0 0 526 751" preserveaspectratio="none">
+<image width="526" height="751" xlink:href="cover.jpeg"></image>
+</svg>
+</div>
+<p><span id="text00000.html"></span></p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p>Copyright © All rights reserved</p>
+<p> </p>
+<p>No part of this book may be reproduced, or stored in a retrieval
+system, or transmitted in any form or by any means, electronic,
+mechanical, photocopying, recording, or otherwise, without express
+written permission of the publisher.</p>
+<p> </p>
+<p><span id="text00001.html"></span></p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p>I would like to dedicate the book to the students who will be using
+it. I wish you future career success and hope you never stop
+learning.</p>
+<p><span class="text_"><br />
+</span></p>
+<p><span id="text00002.html"></span></p>
+<p><span class="text_1">TABLE OF CONTENT</span></p>
+<p> </p>
+<p><span id="text00002.html_id_toc" class="text_2"></span> <a
+href="#text00003.html_id_Toc67734007" class="calibre2"><span
+class="text_3">Python Forensics - Introduction</span></a></p>
+<p><a href="#text00004.html_id_Toc67734008" class="calibre2"><span
+class="text_4">Python Forensics - Installation of Python</span></a></p>
+<p><a href="#text00005.html_id_Toc67734009" class="calibre2"><span
+class="text_4">Python Forensics - Overview of Python</span></a></p>
+<p><a href="#text00006.html_id_Toc67734010" class="calibre2"><span
+class="text_4">Python Forensics - Basic Forensic
+Application</span></a></p>
+<p><a href="#text00007.html_id_Toc67734011" class="calibre2"><span
+class="text_4">Python Forensics - Hash Function</span></a></p>
+<p><a href="#text00008.html_id_Toc67734012" class="calibre2"><span
+class="text_4">Python Forensics - Cracking an Encryption</span></a></p>
+<p><a href="#text00009.html_id_Toc67734013" class="calibre2"><span
+class="text_4">Python Forensics - Virtualization</span></a></p>
+<p><a href="#text00010.html_id_Toc67734014" class="calibre2"><span
+class="text_4">Python Forensics - Network Forensics</span></a></p>
+<p><a href="#text00011.html_id_Toc67734015" class="calibre2"><span
+class="text_4">Python Forensics - Python Modules</span></a></p>
+<p><a href="#text00011.html_id_Toc67734016" class="calibre2"><span
+class="text_4">Python Forensics - Dshell and Scapy</span></a></p>
+<p><a href="#text00012.html_id_Toc67734017" class="calibre2"><span
+class="text_4">Python Forensics - Searching</span></a></p>
+<p><a href="#text00013.html_id_Toc67734018" class="calibre2"><span
+class="text_4">Python Forensics - Indexing</span></a></p>
+<p><a href="#text00014.html_id_Toc67734019" class="calibre2"><span
+class="text_4">Python Forensics - Python Imaging Library</span></a></p>
+<p><a href="#text00015.html_id_Toc67734020" class="calibre2"><span
+class="text_4">Python Forensics - Mobile Forensics</span></a></p>
+<p><a href="#text00016.html_id_Toc67734021" class="calibre2"><span
+class="text_4">Python Forensics - Network Time Protocol</span></a></p>
+<p><a href="#text00017.html_id_Toc67734022" class="calibre2"><span
+class="text_4">Python Forensics - Multiprocessing Support</span></a></p>
+<p><a href="#text00018.html_id_Toc67734023" class="calibre2"><span
+class="text_4">Python Forensics - Memory and Forensics</span></a></p>
+<p><a href="#text00019.html_id_Toc67734024" class="calibre2"><span
+class="text_4">Python Forensics in Linux</span></a></p>
+<p><a href="#text00020.html_id_Toc67734025" class="calibre2"><span
+class="text_4">Python Forensics - Indicators of
+Compromise</span></a></p>
+<p><a href="#text00021.html_id_Toc67734026" class="calibre2"><span
+class="text_4">Python Forensics - Implementation of Cloud</span></a></p>
+<h1 class="block_6"><span class="text_5"><br />
+</span></h1>
+<p><span id="text00003.html"></span></p>
+<h1 class="block_6"><span id="text00003.html_id_Toc67734007"
+class="text_6">Python Forensics - Introduction</span></h1>
+<p>Python is a general-purpose programming language with easy, readable
+code that can be easily understood by both professional developers as
+well as novice programmers. Python comprises of many useful libraries
+that can be used with any stack framework. Many laboratories rely on
+Python to build basic models for predictions and to run experiments. It
+also helps to control critical operational systems.</p>
+<p>Python has built-in capabilities to support digital investigation and
+protect the integrity of evidence during an investigation. In this
+tutorial, we will explain the fundamental concepts of applying Python in
+digital or computation forensics.</p>
+<h2 class="block_8">What is Computational Forensics?</h2>
+<p>Computational Forensics is an emerging research domain. It deals with
+solving forensic problems using digital methods. It uses computational
+science to study digital evidence.</p>
+<p>Computation Forensics includes a broad range of subjects which has
+objects, substances, and processes investigated, mainly based on pattern
+evidence, such as toolmarks, fingerprints, shoeprints, documents etc.,
+and also includes physiological and behavioral patterns, DNA, and
+digital evidence at crime scenes.</p>
+<p>The following diagram shows the broad range of subjects covered under
+Computational Forensics.</p>
+<p><img src="OEBPS/Image00000.gif" class="calibre4" alt="Image" /></p>
+<p>Computational forensics is implemented with the help of some
+algorithms. These algorithms are used for signal and image processing,
+computer vision and graphics. It also includes data mining, machine
+learning, and robotics.</p>
+<p>Computational forensics involves diverse digital methods. The best
+solution to ease all digital methods in forensics is to use a
+general-purpose programming language like Python.</p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00004.html"></span></p>
+<h1 class="block_10"><span id="text00004.html_id_Toc67734008"
+class="calibre5">Python Forensics - Installation of Python</span></h1>
+<p>As we need Python for all the activities of computational forensics,
+let us move step by step and understand how to install it.</p>
+<p><strong>Step 1</strong>  − Go
+to <strong>https://www.python.org/downloads/</strong>  and download the
+installation files of Python according to the Operating System you have
+on your system.</p>
+<p><img src="OEBPS/Image00001.jpg" class="calibre4" alt="Image" /></p>
+<p><strong>Step 2</strong>  − After downloading the package/installer,
+click on the exe file to start the installation process.</p>
+<p><img src="OEBPS/Image00002.jpg" class="calibre4" alt="Image" /></p>
+<p>You will get to see the following screen after the installation is
+complete.</p>
+<p><img src="OEBPS/Image00003.jpg" class="calibre4" alt="Image" /></p>
+<p><strong>Step 3</strong>  − The next step is to set the environment
+variables of Python in your system.</p>
+<p><img src="OEBPS/Image00004.jpg" class="calibre4" alt="Image" /></p>
+<p><strong>Step 4</strong>  − Once the environment variables are set,
+type the command "python" on the command prompt to verify whether the
+installation was successful or not.</p>
+<p>If the installation was successful, then you will get the following
+output on the console.</p>
+<p><img src="OEBPS/Image00005.jpg" class="calibre4" alt="Image" /></p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00005.html"></span></p>
+<h1 class="block_10"><span id="text00005.html_id_Toc67734009"
+class="calibre5">Python Forensics - Overview of Python</span></h1>
+<p>The codes written in Python look quite similar to the codes written
+in other conventional programming languages such as C or Pascal. It is
+also said that the syntax of Python is heavily borrowed from C. This
+includes many of the Python keywords which are similar to C
+language.</p>
+<p>Python includes conditional and looping statements, which can be used
+to extract the data accurately for forensics. For flow control, it
+provides <strong>if/else</strong> , <strong>while</strong> , and a
+high-level <strong>for</strong>  statement that loops over any
+"iterable" object.</p>
+<div class="frame_">
+<p><span class="text_7">if</span> <span>a</span> <span
+class="text_8">&lt;</span> <span>b</span> <span
+class="text_8">:</span></p>
+<p><span>max</span> <span class="text_8">=</span> <span>b</span></p>
+<p><span class="text_7">else</span> <span class="text_8">:</span></p>
+<p><span>max</span> <span class="text_8">=</span> <span>a</span></p>
+</div>
+<p>The major area where Python differs from other programming languages
+is in its use of <strong>dynamic typing</strong> . It uses variable
+names that refer to objects. These variables need not be declared.</p>
+<h2 class="block_8">Data Types</h2>
+<p>Python includes a set of built-in data types such as strings,
+Boolean, numbers, etc. There are also immutable types, which means the
+values which cannot be changed during the execution.</p>
+<p>Python also has compound built-in data types that
+includes <strong>tuples</strong>  which are immutable
+arrays, <strong>lists</strong> , and <strong>dictionaries</strong>
+ which are hash tables. All of them are used in digital forensics to
+store values while gathering evidence.</p>
+<h2 class="block_8">Third-party Modules and Packages</h2>
+<p>Python supports groups of modules and/or packages which are also
+called <strong>third-party modules</strong>  (related code grouped
+together in a single source file) used for organizing programs.</p>
+<p>Python includes an extensive standard library, which is one of the
+main reasons for its popularity in computational forensics.</p>
+<h2 class="block_8">Life Cycle of Python Code</h2>
+<ul>
+<li>At first, when you execute a Python code, the interpreter checks the
+code for syntax errors. If the interpreter discovers any syntax errors,
+then they are displayed immediately as error messages.</li>
+<li>If there are no syntax errors, then the code is compiled to produce
+a <strong>bytecode</strong>  and sent to PVM (Python Virtual
+Machine).</li>
+<li>The PVM checks the bytecode for any runtime or logical errors. In
+case the PVM finds any runtime errors, then they are reported
+immediately as error messages.</li>
+<li>If the bytecode is error-free, then the code gets processed and you
+get its output.</li>
+</ul>
+<p>The following illustration shows in a graphical manner how the Python
+code is first interpreted to produce a bytecode and how the bytecode
+gets processed by the PVM to produce the output.</p>
+<p><img src="OEBPS/Image00006.gif" class="calibre4" alt="Image" /></p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00006.html"></span></p>
+<h1 class="block_10"><span id="text00006.html_id_Toc67734010"
+class="calibre5">Python Forensics - Basic Forensic
+Application</span></h1>
+<p>For creating an application as per the Forensic guidelines, it is
+important to understand and follow its naming conventions and
+patterns.</p>
+<h2 class="block_8">Naming Conventions</h2>
+<p>During the development of Python forensics applications, the rules
+and conventions to be followed are described in the following table.</p>
+<table class="table_">
+<tbody class="calibre7">
+<tr class="calibre8">
+<td class="td_"><p>Constants</p></td>
+<td class="td_1"><p>Uppercase with underscore separation</p></td>
+<td class="td_"><p>HIGH_TEMPERATURE</p></td>
+</tr>
+<tr class="calibre8">
+<td class="td_1"><p>Local variable name</p></td>
+<td class="td_"><p>Lowercase with bumpy caps (underscores are
+optional)</p></td>
+<td class="td_"><p>currentTemperature</p></td>
+</tr>
+<tr class="calibre8">
+<td class="td_"><p>Global variable name</p></td>
+<td class="td_"><p>Prefix gl lowercase with bumpy caps (underscores are
+optional)</p></td>
+<td class="td_"><p>gl_maximumRecordedTemperature</p></td>
+</tr>
+<tr class="calibre8">
+<td class="td_"><p>Functions name</p></td>
+<td class="td_"><p>Uppercase with bumpy caps (underscores optional) with
+active voice</p></td>
+<td class="td_"><p>ConvertFarenheitToCentigrade(...)</p></td>
+</tr>
+<tr class="calibre8">
+<td class="td_"><p>Object name</p></td>
+<td class="td_"><p>Prefix ob_ lowercase with bumpy caps</p></td>
+<td class="td_"><p>ob_myTempRecorder</p></td>
+</tr>
+<tr class="calibre8">
+<td class="td_"><p>Module</p></td>
+<td class="td_"><p>An underscore followed by lowercase with bumpy
+caps</p></td>
+<td class="td_"><p>_tempRecorder</p></td>
+</tr>
+<tr class="calibre8">
+<td class="td_"><p>Class names</p></td>
+<td class="td_"><p>Prefix class_ then bumpy caps and keep brief</p></td>
+<td class="td_"><p>class_TempSystem</p></td>
+</tr>
+</tbody>
+</table>
+<p>Let us take a scenario to understand the importance of naming
+conventions in Computational Forensics. Suppose we have a hashing
+algorithm that is normally used for encrypting data. The one-way hashing
+algorithm takes input as a stream of binary data; this could be a
+password, a file, binary data, or any digital data. The hashing
+algorithm then produces a <strong>message digest</strong>  (md) with
+respect to the data received in the input.</p>
+<p>It is practically impossible to create a new binary input that will
+generate a given message digest. Even a single bit of the binary input
+data, if changed, will generate a unique message, which is different
+than the previous one.</p>
+<h3 class="block_18">Example</h3>
+<p>Take a look at the following sample program which follows the
+above-mentioned conventions.</p>
+<div class="frame_">
+<p><span class="text_7">import</span> <span>sys</span> <span
+class="text_8">,</span> <span class="text_7">string</span> <span
+class="text_8">,</span> <span> <span class="calibre9">md5</span> </span>
+<span class="text_9"># necessary libraries</span></p>
+<p><span class="text_7">print</span> <span class="text_10">"Please enter
+your full name"</span></p>
+<p><span>line</span> <span class="text_8">=</span> <span>sys</span>
+<span class="text_8">.</span> <span>stdin</span> <span
+class="text_8">.</span> <span>readline</span> <span
+class="text_8">()</span></p>
+<p><span>line</span> <span class="text_8">=</span> <span>line</span>
+<span class="text_8">.</span> <span>rstrip</span> <span
+class="text_8">()</span></p>
+<p><span>md5_object</span> <span class="text_8">=</span>
+<span>md5</span> <span class="text_8">.</span> <span
+class="text_7">new</span> <span class="text_8">()</span></p>
+<p><span>md5_object</span> <span class="text_8">.</span>
+<span>update</span> <span class="text_8">(</span> <span>line</span>
+<span class="text_8">)</span></p>
+<p><span class="text_7">print</span> <span>md5_object</span> <span
+class="text_8">.</span> <span>hexdigest</span> <span
+class="text_8">()</span> <span class="text_9"># Prints the output as per
+the hashing algorithm i.e. md5</span></p>
+<p>exit</p>
+</div>
+<p>The above program produces the following output.</p>
+<p><img src="OEBPS/Image00007.jpg" class="calibre4" alt="Image" /></p>
+<p>In this program, the Python script accepts the input (your full name)
+and converts it as per the md5 hashing algorithm. It encrypts the data
+and secures the information, if required. As per forensic guidelines,
+the name of evidences or any other proofs can be secured in this
+pattern.</p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00007.html"></span></p>
+<h1 class="block_10"><span id="text00007.html_id_Toc67734011"
+class="calibre5">Python Forensics - Hash Function</span></h1>
+<p>A <strong>hash function</strong>  is defined as the function that
+maps on a large amount of data to a fixed value with a specified length.
+This function ensures that the same input results in the same output,
+which is actually defined as a hash sum. Hash sum includes a
+characteristic with specific information.</p>
+<p>This function is practically impossible to revert. Thus, any third
+party attack like brute force attack is practically impossible. Also,
+this kind of algorithm is called <strong>one-way cryptographic
+algorithm</strong> .</p>
+<p>An ideal cryptographic hash function has four main properties −</p>
+<ul>
+<li>It must be easy to compute the hash value for any given input.</li>
+<li>It must be infeasible to generate the original input from its
+hash.</li>
+<li>It must be infeasible to modify the input without changing the
+hash.</li>
+<li>It must be infeasible to find two different inputs with the same
+hash.</li>
+</ul>
+<h2 class="block_8">Example</h2>
+<p>Consider the following example which helps in matching passwords
+using characters in hexadecimal format.</p>
+<div class="frame_">
+<p><span class="text_7">import</span> <span>uuid</span></p>
+<p><span class="text_7">import</span> <span>hashlib</span></p>
+<p><span class="text_7">def</span> <span>hash_password</span> <span
+class="text_8">(</span> <span>password</span> <span
+class="text_8">):</span></p>
+<p><span class="text_9"># userid is used to generate a random
+number</span></p>
+<p><span>salt</span> <span class="text_8">=</span> <span>uuid</span>
+<span class="text_8">.</span> <span>uuid4</span> <span
+class="text_8">().</span> <span>hex</span> <span class="text_9">#salt is
+stored in hexadecimal value</span></p>
+<p><span class="text_7">return</span> <span>hashlib</span> <span
+class="text_8">.</span> <span>sha256</span> <span
+class="text_8">(</span> <span>salt</span> <span class="text_8">.</span>
+<span>encode</span> <span class="text_8">()</span> <span
+class="text_8">+</span> <span>password</span> <span
+class="text_8">.</span> <span>encode</span> <span
+class="text_8">()).</span> <span>hexdigest</span> <span
+class="text_8">()</span> <span class="text_8">+</span> <span
+class="text_10">':'</span> <span class="text_8">+</span>
+<span>salt</span></p>
+<p><span class="text_7">def</span> <span>check_password</span> <span
+class="text_8">(</span> <span>hashed_password</span> <span
+class="text_8">,</span> <span>user_password</span> <span
+class="text_8">):</span></p>
+<p><span class="text_9"># hexdigest is used as an algorithm for storing
+passwords</span></p>
+<p><span>password</span> <span class="text_8">,</span> <span>salt</span>
+<span class="text_8">=</span> <span>hashed_password</span> <span
+class="text_8">.</span> <span>split</span> <span class="text_8">(</span>
+<span class="text_10">':'</span> <span class="text_8">)</span></p>
+<p><span class="text_7">return</span> <span>password</span> <span
+class="text_8">==</span> <span>hashlib</span> <span
+class="text_8">.</span> <span>sha256</span> <span
+class="text_8">(</span> <span>salt</span> <span class="text_8">.</span>
+<span>encode</span> <span class="text_8">()</span></p>
+<p><span class="text_8">+</span> <span>user_password</span> <span
+class="text_8">.</span> <span>encode</span> <span
+class="text_8">()).</span> <span>hexdigest</span> <span
+class="text_8">()</span></p>
+<p><span>new_pass</span> <span class="text_8">=</span>
+<span>raw_input</span> <span class="text_8">(</span> <span
+class="text_10">'Please enter required password '</span> <span
+class="text_8">)</span></p>
+<p><span>hashed_password</span> <span class="text_8">=</span>
+<span>hash_password</span> <span class="text_8">(</span>
+<span>new_pass</span> <span class="text_8">)</span></p>
+<p><span class="text_7">print</span> <span class="text_8">(</span> <span
+class="text_10">'The string to store in the db is: '</span> <span
+class="text_8">+</span> <span>hashed_password</span> <span
+class="text_8">)</span></p>
+<p><span>old_pass</span> <span class="text_8">=</span>
+<span>raw_input</span> <span class="text_8">(</span> <span
+class="text_10">'Re-enter new password '</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">if</span> <span>check_password</span> <span
+class="text_8">(</span> <span>hashed_password</span> <span
+class="text_8">,</span> <span>old_pass</span> <span
+class="text_8">):</span></p>
+<p><span class="text_7">print</span> <span class="text_8">(</span> <span
+class="text_10">'Yuppie!! You entered the right password'</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">else</span> <span class="text_8">:</span></p>
+<p><span class="text_7">print</span> <span class="text_8">(</span> <span
+class="text_10">'Oops! I am sorry but the password does not
+match'</span> <span class="text_8">)</span></p>
+</div>
+<h2 class="block_8">Flowchart</h2>
+<p>We have explained the logic of this program with the help of the
+following flowchart −</p>
+<p><img src="OEBPS/Image00008.gif" class="calibre4" alt="Image" /></p>
+<h2 class="block_8">Output</h2>
+<p>Our code will produce the following output −</p>
+<p><img src="OEBPS/Image00009.jpg" class="calibre4" alt="Image" /></p>
+<p>The password entered twice matches with the hash function. This
+ensures that the password entered twice is accurate, which helps in
+gathering useful data and save them in an encrypted format.</p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00008.html"></span></p>
+<h1 class="block_10"><span id="text00008.html_id_Toc67734012"
+class="calibre5">Python Forensics - Cracking an Encryption</span></h1>
+<p>In this chapter, we will learn about cracking a text data fetched
+during analysis and evidence.</p>
+<p>A plain text in cryptography is some normal readable text, such as a
+message. A cipher text, on the other hand, is the output of an
+encryption algorithm fetched after you enter plain text.</p>
+<p>Simple algorithm of how we turn a plain text message into a cipher
+text is the Caesar cipher, invented by Julius Caesar to keep the plain
+text secret from his enemies. This cipher involves shifting every letter
+in the message "forward" by three places in the alphabet.</p>
+<p>Following is a demo illustration.</p>
+<p>a → D</p>
+<p>b → E</p>
+<p>c → F</p>
+<p>....</p>
+<p>w → Z</p>
+<p>x → A</p>
+<p>y → B</p>
+<p>z → C</p>
+<h2 class="block_8">Example</h2>
+<p>A message entered when you run a Python script gives all the
+possibilities of characters, which is used for pattern evidence.</p>
+<p>The types of pattern evidences used are as follows −</p>
+<ul>
+<li>Tire Tracks and Marks</li>
+<li>Impressions</li>
+<li>Fingerprints</li>
+</ul>
+<p>Every biometric data comprises of vector data, which we need to crack
+to gather full-proof evidence.</p>
+<p>The following Python code shows how you can produce a cipher text
+from plain text −</p>
+<div class="frame_">
+<p><span class="text_7">import</span> <span>sys</span></p>
+<p><span class="text_7">def</span> <span>decrypt</span> <span
+class="text_8">(</span> <span>k</span> <span class="text_8">,</span>
+<span>cipher</span> <span class="text_8">):</span></p>
+<p><span>plaintext</span> <span class="text_8">=</span> <span
+class="text_10">''</span></p>
+<p><span class="text_7">for</span> <span>each</span> <span
+class="text_7">in</span> <span>cipher</span> <span
+class="text_8">:</span></p>
+<p><span> <span class="calibre9">p</span> </span> <span
+class="text_8">=</span> <span class="text_8">(</span> <span>ord</span>
+<span class="text_8">(</span> <span>each</span> <span
+class="text_8">)-</span> <span>k</span> <span class="text_8">)</span>
+<span class="text_8">%</span> <span class="text_11">126</span></p>
+<p><span class="text_7">if</span> <span>p</span> <span
+class="text_8">&lt;</span> <span class="text_11">32</span> <span
+class="text_8">:</span></p>
+<p><span> <span class="calibre9">p</span> </span> <span
+class="text_8">+=</span> <span class="text_11">95</span></p>
+<p><span>plaintext</span> <span class="text_8">+=</span>
+<span>chr</span> <span class="text_8">(</span> <span>p</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">print</span> <span>plaintext</span></p>
+<p><span class="text_7">def</span> <span>main</span> <span
+class="text_8">(</span> <span>argv</span> <span
+class="text_8">):</span></p>
+<p><span class="text_7">if</span> <span class="text_8">(</span>
+<span>len</span> <span class="text_8">(</span> <span>sys</span> <span
+class="text_8">.</span> <span>argv</span> <span class="text_8">)</span>
+<span class="text_8">!=</span> <span class="text_11">1</span> <span
+class="text_8">):</span></p>
+<p><span>sys</span> <span class="text_8">.</span> <span
+class="text_7">exit</span> <span class="text_8">(</span> <span
+class="text_10">'Usage: cracking.py'</span> <span
+class="text_8">)</span></p>
+<p><span>cipher</span> <span class="text_8">=</span>
+<span>raw_input</span> <span class="text_8">(</span> <span
+class="text_10">'Enter message: '</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">for</span> <span>i</span> <span
+class="text_7">in</span> <span>range</span> <span
+class="text_8">(</span> <span class="text_11">1</span> <span
+class="text_8">,</span> <span class="text_11">95</span> <span
+class="text_8">,</span> <span class="text_11">1</span> <span
+class="text_8">):</span></p>
+<p><span>decrypt</span> <span class="text_8">(</span> <span>i</span>
+<span class="text_8">,</span> <span>cipher</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">if</span> <span>__name__</span> <span
+class="text_8">==</span> <span class="text_10">"__main__"</span> <span
+class="text_8">:</span></p>
+<p><span>main</span> <span class="text_8">(</span> <span>sys</span>
+<span class="text_8">.</span> <span>argv</span> <span
+class="text_8">[</span> <span class="text_11">1</span> <span
+class="text_8">:])</span></p>
+</div>
+<h2 class="block_8">Output</h2>
+<p>Now, check the output of this code. When we enter a simple text
+"Radhika", the program will produce the following cipher text.</p>
+<p><img src="OEBPS/Image00010.jpg" class="calibre4" alt="Image" /></p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00009.html"></span></p>
+<h1 class="block_10"><span id="text00009.html_id_Toc67734013"
+class="calibre5">Python Forensics - Virtualization</span></h1>
+<p><strong>Virtualization</strong>  is the process of emulating IT
+systems such as servers, workstations, networks, and storage. It is
+nothing but the creation of a virtual rather than actual version of any
+operating system, a server, a storage device or network processes.</p>
+<p>The main component which helps in emulation of virtual hardware is
+defined as a <strong>hyper-visor</strong> .</p>
+<p>The following figure explains the two main types of system
+virtualization used.</p>
+<p><img src="OEBPS/Image00011.gif" class="calibre4" alt="Image" /></p>
+<p>Virtualization has been used in computational forensics in a number
+of ways. It helps the analyst in such a way that the workstation can be
+used in a validated state for each investigation. Data recovery is
+possible by attaching the dd image of a drive as a secondary drive on a
+virtual machine particularly. The same machine can be used as a recovery
+software to gather the evidences.</p>
+<p>The following example helps in understanding the creation of a
+virtual machine with the help of Python programming language.</p>
+<p><strong>Step 1</strong>  − Let the virtual machine be named
+'dummy1'.</p>
+<p>Every virtual machine must have 512 MB of memory in minimum capacity,
+expressed in bytes.</p>
+<p><span>vm_memory</span> <span class="text_8">=</span> <span
+class="text_11">512</span> <span class="text_8">*</span> <span
+class="text_11">1024</span> <span class="text_8">*</span> <span
+class="text_11">1024</span></p>
+<p><strong>Step 2</strong>  − The virtual machine must be attached to
+the default cluster, which has been calculated.</p>
+<p><span>vm_cluster</span> <span class="text_8">=</span>
+<span>api</span> <span class="text_8">.</span> <span>clusters</span>
+<span class="text_8">.</span> <span class="text_7">get</span> <span
+class="text_8">(</span> <span>name</span> <span class="text_8">=</span>
+<span class="text_10">"Default"</span> <span class="text_8">)</span></p>
+<p><strong>Step 3</strong>  − The virtual machine must boot from the
+virtual hard disk drive.</p>
+<p><span>vm_os</span> <span class="text_8">=</span> <span
+class="text_7">params</span> <span class="text_8">.</span> <span
+class="text_12">OperatingSystem</span> <span class="text_8">(</span>
+<span>boot</span> <span class="text_8">=</span> <span
+class="text_8">[</span> <span class="text_7">params</span> <span
+class="text_8">.</span> <span class="text_12">Boot</span> <span
+class="text_8">(</span> <span>dev</span> <span class="text_8">=</span>
+<span class="text_10">"hd"</span> <span class="text_8">)])</span></p>
+<p>All the options are combined into a virtual machine parameter object,
+before using the add method of the vms collection to the virtual
+machine.</p>
+<h2 class="block_8">Example</h2>
+<p>Following is the complete Python script for adding a virtual
+machine.</p>
+<div class="frame_">
+<p><span class="text_7">from</span> <span>ovirtsdk</span> <span
+class="text_8">.</span> <span>api</span> <span
+class="text_7">import</span> <span>API</span> <span
+class="text_9">#importing API library</span></p>
+<p><span class="text_7">from</span> <span>ovirtsdk</span> <span
+class="text_8">.</span> <span>xml</span> <span
+class="text_7">import</span> <span class="text_7">params</span></p>
+<p><span class="text_7">try</span> <span class="text_8">:</span> <span
+class="text_9">#Api credentials is required for virtual
+machine</span></p>
+<p><span>api</span> <span class="text_8">=</span> <span>API</span> <span
+class="text_8">(</span> <span>url</span> <span class="text_8">=</span>
+<span class="text_10">"https://HOST"</span> <span
+class="text_8">,</span></p>
+<p><span>username</span> <span class="text_8">=</span> <span
+class="text_10">"Radhika"</span> <span class="text_8">,</span></p>
+<p><span>password</span> <span class="text_8">=</span> <span
+class="text_10">"a@123"</span> <span class="text_8">,</span></p>
+<p><span>ca_file</span> <span class="text_8">=</span> <span
+class="text_10">"ca.crt"</span> <span class="text_8">)</span></p>
+<p><span>vm_name</span> <span class="text_8">=</span> <span
+class="text_10">"dummy1"</span></p>
+<p><span>vm_memory</span> <span class="text_8">=</span> <span
+class="text_11">512</span> <span class="text_8">*</span> <span
+class="text_11">1024</span> <span class="text_8">*</span> <span
+class="text_11">1024</span> <span class="text_9">#calculating the memory
+in bytes</span></p>
+<p><span>vm_cluster</span> <span class="text_8">=</span>
+<span>api</span> <span class="text_8">.</span> <span>clusters</span>
+<span class="text_8">.</span> <span class="text_7">get</span> <span
+class="text_8">(</span> <span>name</span> <span class="text_8">=</span>
+<span class="text_10">"Default"</span> <span class="text_8">)</span></p>
+<p><span>vm_template</span> <span class="text_8">=</span>
+<span>api</span> <span class="text_8">.</span> <span>templates</span>
+<span class="text_8">.</span> <span class="text_7">get</span> <span
+class="text_8">(</span> <span>name</span> <span class="text_8">=</span>
+<span class="text_10">"Blank"</span> <span class="text_8">)</span></p>
+<p><span class="text_9">#assigning the parameters to operating
+system</span></p>
+<p><span>vm_os</span> <span class="text_8">=</span> <span
+class="text_7">params</span> <span class="text_8">.</span> <span
+class="text_12">OperatingSystem</span> <span class="text_8">(</span>
+<span>boot</span> <span class="text_8">=</span> <span
+class="text_8">[</span> <span class="text_7">params</span> <span
+class="text_8">.</span> <span class="text_12">Boot</span> <span
+class="text_8">(</span> <span>dev</span> <span class="text_8">=</span>
+<span class="text_10">"hd"</span> <span class="text_8">)])</span></p>
+<p><span>vm_params</span> <span class="text_8">=</span> <span
+class="text_7">params</span> <span class="text_8">.</span>
+<span>VM</span> <span class="text_8">(</span> <span>name</span> <span
+class="text_8">=</span> <span>vm_name</span> <span
+class="text_8">,</span></p>
+<p><span>memory</span> <span class="text_8">=</span>
+<span>vm_memory</span> <span class="text_8">,</span></p>
+<p><span>cluster</span> <span class="text_8">=</span>
+<span>vm_cluster</span> <span class="text_8">,</span></p>
+<p><span class="text_7">template</span> <span class="text_8">=</span>
+<span>vm_template</span></p>
+<p><span>os</span> <span class="text_8">=</span> <span>vm_os</span>
+<span class="text_8">)</span></p>
+<p><span class="text_7">try</span> <span class="text_8">:</span></p>
+<p><span>api</span> <span class="text_8">.</span> <span>vms</span> <span
+class="text_8">.</span> <span class="text_7">add</span> <span
+class="text_8">(</span> <span>vm</span> <span class="text_8">=</span>
+<span>vm_params</span> <span class="text_8">)</span></p>
+<p><span class="text_7">print</span> <span class="text_10">"Virtual
+machine '%s' added."</span> <span class="text_8">%</span>
+<span>vm_name</span> <span class="text_9">#output if it is
+successful.</span></p>
+<p><span class="text_7">except</span> <span
+class="text_12">Exception</span> <span class="text_7">as</span>
+<span>ex</span> <span class="text_8">:</span></p>
+<p><span class="text_7">print</span> <span class="text_10">"Adding
+virtual machine '%s' failed: %s"</span> <span class="text_8">%</span>
+<span class="text_8">(</span> <span>vm_name</span> <span
+class="text_8">,</span> <span>ex</span> <span
+class="text_8">)</span></p>
+<p><span>api</span> <span class="text_8">.</span>
+<span>disconnect</span> <span class="text_8">()</span></p>
+<p><span class="text_7">except</span> <span
+class="text_12">Exception</span> <span class="text_7">as</span>
+<span>ex</span> <span class="text_8">:</span></p>
+<p><span class="text_7">print</span> <span class="text_10">"Unexpected
+error: %s"</span> <span class="text_8">%</span> <span>ex</span></p>
+</div>
+<h2 class="block_8">Output</h2>
+<p>Our code will produce the following output −</p>
+<p><img src="OEBPS/Image00012.jpg" class="calibre4" alt="Image" /></p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00010.html"></span></p>
+<h1 class="block_10"><span id="text00010.html_id_Toc67734014"
+class="calibre5">Python Forensics - Network Forensics</span></h1>
+<p>The scenario of modern network environments is such that
+investigating can be fraught due to a number of difficulties. This can
+happen whether you are responding to a breach support, investigating
+insider activities, performing assessments related to vulnerability, or
+validating a regulatory compliance.</p>
+<h2 class="block_8">Concept of Network Programming</h2>
+<p>The following definitions are used in network programming.</p>
+<ul>
+<li><strong>Client</strong>  − Client is a part of client-server
+architecture of network programming which runs on a personal computer
+and workstation.</li>
+<li><strong>Server</strong>  − The server is a part of client-server
+architecture that provides services to other computer programs in the
+same or other computers.</li>
+<li><strong>WebSockets</strong>  − WebSockets provide a protocol between
+the client and the server, which runs over a persistent TCP connection.
+Through this, bi-directional messages can be sent between the TCP socket
+connection (simultaneously).</li>
+</ul>
+<p>WebSockets come after many other technologies that allow the servers
+to send information to the client. Other than handshaking the Upgrade
+Header, WebSockets is independent from HTTP.</p>
+<p><img src="OEBPS/Image00013.jpg" class="calibre4" alt="Image" /></p>
+<p>These protocols are used to validate the information which is sent or
+received by the third party users. As encryption is one of the methods
+used for securing messages, it is also important to secure the channel
+through which the messages have been transferred.</p>
+<p>Consider the following Python program, which the client uses
+for <strong>handshaking</strong> .</p>
+<h3 class="block_18">Example</h3>
+<div class="frame_">
+<p># client.py</p>
+<p><span class="text_7">import</span> <span>socket</span></p>
+<p># create a socket object</p>
+<p><span>s</span> <span class="text_8">=</span> <span>socket</span>
+<span class="text_8">.</span> <span>socket</span> <span
+class="text_8">(</span> <span>socket</span> <span
+class="text_8">.</span> <span>AF_INET</span> <span
+class="text_8">,</span> <span>socket</span> <span
+class="text_8">.</span> <span>SOCK_STREAM</span> <span
+class="text_8">)</span></p>
+<p># get local machine name</p>
+<p><span>host</span> <span class="text_8">=</span> <span>socket</span>
+<span class="text_8">.</span> <span>gethostname</span> <span
+class="text_8">()</span></p>
+<p><span>port</span> <span class="text_8">=</span> <span
+class="text_11">8080</span></p>
+<p># connection to hostname on the port.</p>
+<p><span>s</span> <span class="text_8">.</span> <span>connect</span>
+<span class="text_8">((</span> <span>host</span> <span
+class="text_8">,</span> <span>port</span> <span
+class="text_8">))</span></p>
+<p># Receive no more than 1024 bytes</p>
+<p><span>tm</span> <span class="text_8">=</span> <span>s</span> <span
+class="text_8">.</span> <span>recv</span> <span class="text_8">(</span>
+<span class="text_11">1024</span> <span class="text_8">)</span></p>
+<p><span class="text_7">print</span> <span class="text_8">(</span> <span
+class="text_10">"The client is waiting for connection"</span> <span
+class="text_8">)</span></p>
+<p><span>s</span> <span class="text_8">.</span> <span>close</span> <span
+class="text_8">()</span></p>
+</div>
+<h3 class="block_18">Output</h3>
+<p>It will produce the following output −</p>
+<p><img src="OEBPS/Image00014.jpg" class="calibre4" alt="Image" /></p>
+<p>The server accepting the request for communication channel will
+include the following script.</p>
+<div class="frame_">
+<p># server.py</p>
+<p><span class="text_7">import</span> <span>socket</span></p>
+<p><span class="text_7">import</span> <span>time</span></p>
+<p># create a socket object</p>
+<p><span>serversocket</span> <span class="text_8">=</span>
+<span>socket</span> <span class="text_8">.</span> <span>socket</span>
+<span class="text_8">(</span> <span>socket</span> <span
+class="text_8">.</span> <span>AF_INET</span> <span
+class="text_8">,</span> <span>socket</span> <span
+class="text_8">.</span> <span>SOCK_STREAM</span> <span
+class="text_8">)</span></p>
+<p># get local machine name</p>
+<p><span>host</span> <span class="text_8">=</span> <span>socket</span>
+<span class="text_8">.</span> <span>gethostname</span> <span
+class="text_8">()</span></p>
+<p><span>port</span> <span class="text_8">=</span> <span
+class="text_11">8080</span></p>
+<p># bind to the port</p>
+<p><span>serversocket</span> <span class="text_8">.</span>
+<span>bind</span> <span class="text_8">((</span> <span>host</span> <span
+class="text_8">,</span> <span>port</span> <span
+class="text_8">))</span></p>
+<p># queue up to 5 requests</p>
+<p><span>serversocket</span> <span class="text_8">.</span>
+<span>listen</span> <span class="text_8">(</span> <span
+class="text_11">5</span> <span class="text_8">)</span></p>
+<p><span class="text_7">while</span> <span class="text_7">True</span>
+<span class="text_8">:</span></p>
+<p><span class="text_9"># establish a connection</span></p>
+<p><span>clientsocket</span> <span class="text_8">,</span>
+<span>addr</span> <span class="text_8">=</span>
+<span>serversocket</span> <span class="text_8">.</span>
+<span>accept</span> <span class="text_8">()</span></p>
+<p><span class="text_7">print</span> <span class="text_8">(</span> <span
+class="text_10">"Got a connection from %s"</span> <span
+class="text_8">%</span> <span>str</span> <span class="text_8">(</span>
+<span>addr</span> <span class="text_8">))</span></p>
+<p><span>currentTime</span> <span class="text_8">=</span>
+<span>time</span> <span class="text_8">.</span> <span>ctime</span> <span
+class="text_8">(</span> <span>time</span> <span class="text_8">.</span>
+<span>time</span> <span class="text_8">())</span> <span
+class="text_8">+</span> <span class="text_10">"\r\n"</span></p>
+<p><span>clientsocket</span> <span class="text_8">.</span>
+<span>send</span> <span class="text_8">(</span> <span>currentTime</span>
+<span class="text_8">.</span> <span>encode</span> <span
+class="text_8">(</span> <span class="text_10">'ascii'</span> <span
+class="text_8">))</span></p>
+<p><span>clientsocket</span> <span class="text_8">.</span>
+<span>close</span> <span class="text_8">()</span></p>
+</div>
+<p>The client and server created with the help of Python programming
+listen to the host number. Initially, the client sends a request to the
+server with respect to data sent in the host number and the server
+accepts the request and sends a response immediately. This way, we can
+have a secure channel of communication.</p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00011.html"></span></p>
+<h1 class="block_10"><span id="text00011.html_id_Toc67734015"
+class="calibre5">Python Forensics - Python Modules</span></h1>
+<p>Modules in Python programs help in organizing the code. They help in
+grouping related code into a single module, which makes it easier to
+understand and use. It includes arbitrarily named values, which can be
+used for binding and reference. In simple words, a module is a file
+consisting of Python code which includes functions, classes, and
+variables.</p>
+<p>The Python code for a module (file) is saved
+with <strong>.py</strong>  extension which is compiled as and when
+needed.</p>
+<p>Example</p>
+<div class="frame_">
+<p><span class="text_7">def</span> <span>print_hello_func</span> <span
+class="text_8">(</span> <span>par</span> <span
+class="text_8">):</span></p>
+<p><span class="text_7">print</span> <span class="text_10">"Hello :
+"</span> <span class="text_8">,</span> <span>par</span></p>
+<p><span class="text_7">return</span></p>
+</div>
+<h2 class="block_8">Import Statement</h2>
+<p>The Python source file can be used as a module by executing
+an <strong>import</strong>  statement which imports other packages or
+third-party libraries. The syntax used is as follows −</p>
+<p>import module1[, module2[,... moduleN]</p>
+<p>When the Python interpreter encounters the import statement, it
+imports the module specified which is present in the search path.</p>
+<p>Example</p>
+<p>Consider the following example.</p>
+<div class="frame_">
+<p>#!/usr/bin/python</p>
+<p># Import module support</p>
+<p><span class="text_7">import</span> <span>support</span></p>
+<p># Now you can call defined function that module as follows</p>
+<p><span>support</span> <span class="text_8">.</span>
+<span>print_func</span> <span class="text_8">(</span> <span
+class="text_10">"Radhika"</span> <span class="text_8">)</span></p>
+</div>
+<p>It will produce the following output −</p>
+<p><img src="OEBPS/Image00015.jpg" class="calibre4" alt="Image" /></p>
+<p>A module is loaded only once, regardless of the number of times it
+has been imported by Python code.</p>
+<h2 class="block_8">From...import statement</h2>
+<p><strong>From</strong>  attribute helps to import specific attributes
+from a module into a current namespace. Here is its syntax.</p>
+<p>from modname import name1[, name2[, ... nameN]]</p>
+<p>Example</p>
+<p>To import the function <strong>fibonacci</strong>  from the
+module <strong>fib</strong> , use the following statement.</p>
+<p>from fib import fibonacci</p>
+<h3 class="block_18">Locating Modules</h3>
+<p>When the module is being imported, the Python interpreter searches
+for the following sequences −</p>
+<ul>
+<li>The current directory.</li>
+<li>If the module does not exist, Python then searches each directory in
+the shell variable PYTHONPATH.</li>
+<li>If the shell variable location fails, Python checks the default
+path.</li>
+</ul>
+<p>Computational forensics use Python modules and third-party modules to
+get the information and extract evidence with better ease. Further
+chapters focus on the implementation of modules to get the necessary
+output.</p>
+<h1 class="block_10" id="text00011.html_id_Toc67734016">Python Forensics
+- Dshell and Scapy</h1>
+<h2 class="block_8">DShell</h2>
+<p><strong>Dshell</strong>  is a Python-based network forensic analysis
+toolkit. This toolkit was developed by the US Army Research Laboratory.
+The release of this open source toolkit was in the year 2014. The major
+focus of this toolkit is to make forensic investigations with ease.</p>
+<p>The toolkit consists of large number of decoders which are listed in
+the following table.</p>
+<table class="table_1">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<tbody class="calibre7">
+<tr class="calibre8">
+<td class="td_2"><p>Sr.No.</p></td>
+<td class="td_3"><p>Decoder Name &amp; Description</p></td>
+</tr>
+<tr class="calibre8">
+<td class="td_4"><p>1</p></td>
+<td class="td_5"><p>dns</p>
+<p>This is used to extract DNS related queries</p></td>
+</tr>
+<tr class="calibre8">
+<td class="td_4"><p>2</p></td>
+<td class="td_5"><p>reservedips</p>
+<p>Identifies the solutions for DNS problems</p></td>
+</tr>
+<tr class="calibre8">
+<td class="td_4"><p>3</p></td>
+<td class="td_5"><p>large-flows</p>
+<p>Listing of the netflows</p></td>
+</tr>
+<tr class="calibre8">
+<td class="td_4"><p>4</p></td>
+<td class="td_5"><p>rip-http</p>
+<p>It is used extract the files from the HTTP traffic</p></td>
+</tr>
+<tr class="calibre8">
+<td class="td_4"><p>5</p></td>
+<td class="td_5"><p>Protocols</p>
+<p>Used for identification of non-standard protocols</p></td>
+</tr>
+</tbody>
+</table>
+<p>The US Army Laboratory has maintained the clone repository in GitHub
+in the following link −</p>
+<p>https://github.com/USArmyResearchLab/Dshell</p>
+<p><img src="OEBPS/Image00016.jpg" class="calibre4" alt="Image" /></p>
+<p>The clone consists of a script <strong>install-ubuntu.py ()</strong>
+ used for installation of this toolkit.</p>
+<p>Once the installation is successful, it will automatically build the
+executables and dependencies that will be used later.</p>
+<p>The dependencies are as follows −</p>
+<div class="frame_">
+<p><span>dependencies</span> <span class="text_8">=</span> <span
+class="text_8">{</span></p>
+<p><span class="text_10">"Crypto"</span> <span class="text_8">:</span>
+<span class="text_10">"crypto"</span> <span class="text_8">,</span></p>
+<p><span class="text_10">"dpkt"</span> <span class="text_8">:</span>
+<span class="text_10">"dpkt"</span> <span class="text_8">,</span></p>
+<p><span class="text_10">"IPy"</span> <span class="text_8">:</span>
+<span class="text_10">"ipy"</span> <span class="text_8">,</span></p>
+<p><span class="text_10">"pcap"</span> <span class="text_8">:</span>
+<span class="text_10">"pypcap"</span></p>
+<p>}</p>
+</div>
+<p>This toolkit can be used against the pcap (packet capture) files,
+which is usually recorded during the incidents or during the alert.
+These pcap files is either created by libpcap on Linux platform or
+WinPcap on Windows platform.</p>
+<h2 class="block_8">Scapy</h2>
+<p>Scapy is a Python-based tool used to analyze and manipulate the
+network traffic. Following is the link for Scapy toolkit −</p>
+<p>http://www.secdev.org/projects/scapy/</p>
+<p>This toolkit is used to analyze packet manipulation. It is very
+capable to decode packets of a wide number of protocols and capture
+them. Scapy differs from the Dshell toolkit by providing a detailed
+description to the investigator about network traffic. These
+descriptions have been recorded in real time.</p>
+<p>Scapy has the ability to plot using third-party tools or OS
+fingerprinting.</p>
+<p>Consider the following example.</p>
+<div class="frame_">
+<p><span class="text_7">import</span> <span>scapy</span> <span
+class="text_8">,</span> <span class="text_12">GeoIP</span> <span
+class="text_9">#Imports scapy and GeoIP toolkit</span></p>
+<p><span class="text_7">from</span> <span>scapy</span> <span
+class="text_7">import</span> <span class="text_8">*</span></p>
+<p><span>geoIp</span> <span class="text_8">=</span> <span
+class="text_12">GeoIP</span> <span class="text_8">.</span> <span
+class="text_7">new</span> <span class="text_8">(</span> <span
+class="text_12">GeoIP</span> <span class="text_8">.</span>
+<span>GEOIP_MEMORY_CACHE</span> <span class="text_8">)</span> <span
+class="text_9">#locates the Geo IP address</span></p>
+<p><span class="text_7">def</span> <span>locatePackage</span> <span
+class="text_8">(</span> <span>pkg</span> <span
+class="text_8">):</span></p>
+<p><span>src</span> <span class="text_8">=</span> <span>pkg</span> <span
+class="text_8">.</span> <span>getlayer</span> <span
+class="text_8">(</span> <span>IP</span> <span class="text_8">).</span>
+<span>src</span> <span class="text_9">#gets source IP address</span></p>
+<p><span>dst</span> <span class="text_8">=</span> <span>pkg</span> <span
+class="text_8">.</span> <span>getlayer</span> <span
+class="text_8">(</span> <span>IP</span> <span class="text_8">).</span>
+<span>dst</span> <span class="text_9">#gets destination IP
+address</span></p>
+<p><span>srcCountry</span> <span class="text_8">=</span>
+<span>geoIp</span> <span class="text_8">.</span>
+<span>country_code_by_addr</span> <span class="text_8">(</span>
+<span>src</span> <span class="text_8">)</span> <span
+class="text_9">#gets Country details of source</span></p>
+<p><span>dstCountry</span> <span class="text_8">=</span>
+<span>geoIp</span> <span class="text_8">.</span>
+<span>country_code_by_addr</span> <span class="text_8">(</span>
+<span>dst</span> <span class="text_8">)</span> <span
+class="text_9">#gets country details of destination</span></p>
+<p><span class="text_7">print</span> <span>src</span> <span
+class="text_8">+</span> <span class="text_10">"("</span> <span
+class="text_8">+</span> <span>srcCountry</span> <span
+class="text_8">+</span> <span class="text_10">") &gt;&gt; "</span> <span
+class="text_8">+</span> <span>dst</span> <span class="text_8">+</span>
+<span class="text_10">"("</span> <span class="text_8">+</span>
+<span>dstCountry</span> <span class="text_8">+</span> <span
+class="text_10">")\n"</span></p>
+</div>
+<p>This script gives the detailed description of the country details in
+the network packet, who are communicating with each other.</p>
+<p>The above script will produce the following output.</p>
+<p><img src="OEBPS/Image00017.jpg" class="calibre4" alt="Image" /></p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00012.html"></span></p>
+<h1 class="block_10"><span id="text00012.html_id_Toc67734017"
+class="calibre5">Python Forensics - Searching</span></h1>
+<p><strong>Searching</strong>  is certainly one of the pillars of
+forensic investigation. Nowadays, search is only as good as the
+investigator who is running the evidence.</p>
+<p>Searching a keyword from the message plays a vital role in forensics,
+when we search for an evidence with the help of a keyword. The knowledge
+of what is to be searched in a particular file along with the ones in
+deleted files requires both experience and knowledge.</p>
+<p>Python has various built-in mechanisms with standard library modules
+to support <strong>search</strong>  operation. Fundamentally,
+investigators use the search operation to find answers to questions such
+as "who", "what", "where", "when", etc.</p>
+<h2 class="block_8">Example</h2>
+<p>In the following example, we have declared two strings and then, we
+have used the find function to check whether the first string contains
+the second string or not.</p>
+<div class="frame_">
+<p># Searching a particular word from a message</p>
+<p><span>str1</span> <span class="text_8">=</span> <span
+class="text_10">"This is a string example for Computational forensics of
+gathering evidence!"</span> <span class="text_8">;</span></p>
+<p><span>str2</span> <span class="text_8">=</span> <span
+class="text_10">"string"</span> <span class="text_8">;</span></p>
+<p><span class="text_7">print</span> <span>str1</span> <span
+class="text_8">.</span> <span>find</span> <span class="text_8">(</span>
+<span>str2</span> <span class="text_8">)</span></p>
+<p><span class="text_7">print</span> <span>str1</span> <span
+class="text_8">.</span> <span>find</span> <span class="text_8">(</span>
+<span>str2</span> <span class="text_8">,</span> <span
+class="text_11">10</span> <span class="text_8">)</span></p>
+<p><span class="text_7">print</span> <span>str1</span> <span
+class="text_8">.</span> <span>find</span> <span class="text_8">(</span>
+<span>str2</span> <span class="text_8">,</span> <span
+class="text_11">40</span> <span class="text_8">)</span></p>
+</div>
+<p>The above script will produce the following output.</p>
+<p><img src="OEBPS/Image00018.jpg" class="calibre4" alt="Image" /></p>
+<p><strong>“find”</strong>  function in Python helps in searching a
+keyword in a message or a paragraph. This is critical in collecting
+appropriate evidence.</p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00013.html"></span></p>
+<h1 class="block_10"><span id="text00013.html_id_Toc67734018"
+class="calibre5">Python Forensics - Indexing</span></h1>
+<p><strong>Indexing</strong>  actually provides the investigator have a
+complete look at a file and gather potential evidence from it. The
+evidence could be contained within a file, a disk image, a memory
+snapshot, or a network trace.</p>
+<p>Indexing helps in reducing time for time-consuming tasks such
+as <strong>keyword searching</strong> . Forensic investigation also
+involves interactive searching phase, where the index is used to rapidly
+locate keywords.</p>
+<p>Indexing also helps in listing the keywords in a sorted list.</p>
+<h2 class="block_8">Example</h2>
+<p>The following example shows how you can use <strong>indexing</strong>
+ in Python.</p>
+<div class="frame_">
+<p><span>aList</span> <span class="text_8">=</span> <span
+class="text_8">[</span> <span class="text_11">123</span> <span
+class="text_8">,</span> <span class="text_10">'sample'</span> <span
+class="text_8">,</span> <span class="text_10">'zara'</span> <span
+class="text_8">,</span> <span class="text_10">'indexing'</span> <span
+class="text_8">];</span></p>
+<p><span class="text_7">print</span> <span class="text_10">"Index for
+sample : "</span> <span class="text_8">,</span> <span>aList</span> <span
+class="text_8">.</span> <span>index</span> <span class="text_8">(</span>
+<span class="text_10">'sample'</span> <span class="text_8">)</span></p>
+<p><span class="text_7">print</span> <span class="text_10">"Index for
+indexing : "</span> <span class="text_8">,</span> <span>aList</span>
+<span class="text_8">.</span> <span>index</span> <span
+class="text_8">(</span> <span class="text_10">'indexing'</span> <span
+class="text_8">)</span></p>
+<p><span>str1</span> <span class="text_8">=</span> <span
+class="text_10">"This is sample message for forensic investigation
+indexing"</span> <span class="text_8">;</span></p>
+<p><span>str2</span> <span class="text_8">=</span> <span
+class="text_10">"sample"</span> <span class="text_8">;</span></p>
+<p><span class="text_7">print</span> <span class="text_10">"Index of the
+character keyword found is "</span></p>
+<p><span class="text_7">print</span> <span>str1</span> <span
+class="text_8">.</span> <span>index</span> <span class="text_8">(</span>
+<span>str2</span> <span class="text_8">)</span></p>
+</div>
+<p>The above script will produce the following output.</p>
+<p><img src="OEBPS/Image00019.jpg" class="calibre4" alt="Image" /></p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00014.html"></span></p>
+<h1 class="block_10"><span id="text00014.html_id_Toc67734019"
+class="calibre5">Python Forensics - Python Imaging Library</span></h1>
+<p>Extracting valuable information from the resources available is a
+vital part of digital forensics. Getting access to all the information
+available is essential for an investigation process as it helps in
+retrieving appropriate evidence.</p>
+<p>Resources that contain data can be either simple data structures such
+as databases or complex data structures such as a JPEG image. Simple
+data structures can be easily accessed using simple desktop tools, while
+extracting information from complex data structures require
+sophisticated programming tools.</p>
+<h2 class="block_8">Python Imaging Library</h2>
+<p>The Python Imaging Library (PIL) adds image processing capabilities
+to your Python interpreter. This library supports many file formats, and
+provides powerful image processing and graphics capabilities. You can
+download the source files of PIL
+from: <strong>http://www.pythonware.com/products/pil/</strong></p>
+<p>The following illustration shows the complete flow diagram of
+extracting data from images (complex data structures) in PIL.</p>
+<p><img src="OEBPS/Image00020.gif" class="calibre4" alt="Image" /></p>
+<h3 class="block_18">Example</h3>
+<p>Now, let’s have a programming example to understand how it actually
+works.</p>
+<p><strong>Step 1</strong>  − Suppose we have the following image from
+where we need to extract information.</p>
+<p><img src="OEBPS/Image00021.jpg" class="calibre4" alt="Image" /></p>
+<p><strong>Step 2</strong>  − When we open this image using PIL, it will
+first note the necessary points required for extracting evidence, which
+includes various pixel values. Here is the code to open the image and
+record its pixel values −</p>
+<div class="frame_">
+<p><span class="text_7">from</span> <span>PIL</span> <span
+class="text_7">import</span> <span class="text_12">Image</span></p>
+<p><span>im</span> <span class="text_8">=</span> <span
+class="text_12">Image</span> <span class="text_8">.</span>
+<span>open</span> <span class="text_8">(</span> <span
+class="text_10">'Capture.jpeg'</span> <span class="text_8">,</span>
+<span class="text_10">'r'</span> <span class="text_8">)</span></p>
+<p><span>pix_val</span> <span class="text_8">=</span> <span>list</span>
+<span class="text_8">(</span> <span>im</span> <span
+class="text_8">.</span> <span>getdata</span> <span
+class="text_8">())</span></p>
+<p><span>pix_val_flat</span> <span class="text_8">=</span> <span
+class="text_8">[</span> <span>x</span> <span class="text_7">for</span>
+<span>sets</span> <span class="text_7">in</span> <span>pix_val</span>
+<span class="text_7">for</span> <span>x</span> <span
+class="text_7">in</span> <span>sets</span> <span
+class="text_8">]</span></p>
+<p><span class="text_7">print</span> <span>pix_val_flat</span></p>
+</div>
+<p><strong>Step 3</strong>  − Our code will produce the following
+output, after extracting the pixel values of the image.</p>
+<p><img src="OEBPS/Image00022.jpg" class="calibre4" alt="Image" /></p>
+<p>The output delivered represents the pixel values of RGB combination,
+which gives a better picture of what data is needed for evidence. The
+data fetched is represented in the form of an array.</p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00015.html"></span></p>
+<h1 class="block_10"><span id="text00015.html_id_Toc67734020"
+class="calibre5">Python Forensics - Mobile Forensics</span></h1>
+<p>Forensic investigation and analysis of standard computer hardware
+such as hard disks have developed into a stable discipline and is
+followed with the help of techniques to analyze non-standard hardware or
+transient evidence.</p>
+<p>Although smartphones are increasingly being used in digital
+investigations, they are still considered as non-standard.</p>
+<h2 class="block_8">Forensic Analysis</h2>
+<p>Forensic investigations search for data such as received calls or
+dialed numbers from the smartphone. It can include text messages,
+photos, or any other incriminating evidence. Most smartphones have
+screen-locking features using passwords or alphanumeric characters.</p>
+<p>Here, we will take an example to show how Python can help crack the
+screen-locking password to retrieve data from a smartphone.</p>
+<h2 class="block_8">Manual Examination</h2>
+<p>Android supports password lock with PIN number or alphanumeric
+password. The limit of both passphrases are required to be between 4 and
+16 digits or characters. The password of a smartphone is stored in the
+Android system in a special file called <strong>password.key</strong>
+ in <strong>/data/system</strong> .</p>
+<p>Android stores a salted SHA1-hashsum and MD5-hashsum of the password.
+These passwords can be processed in the following code.</p>
+<div class="frame_">
+<p><span class="text_7">public</span> <span class="text_7">byte</span>
+<span class="text_8">[]</span> <span>passwordToHash</span> <span
+class="text_8">(</span> <span class="text_12">String</span>
+<span>password</span> <span class="text_8">)</span> <span
+class="text_8">{</span></p>
+<p><span class="text_7">if</span> <span class="text_8">(</span>
+<span>password</span> <span class="text_8">==</span> <span
+class="text_7">null</span> <span class="text_8">)</span> <span
+class="text_8">{</span></p>
+<p><span class="text_7">return</span> <span class="text_7">null</span>
+<span class="text_8">;</span></p>
+<p><span class="text_8">}</span></p>
+<p><span class="text_12">String</span> <span>algo</span> <span
+class="text_8">=</span> <span class="text_7">null</span> <span
+class="text_8">;</span></p>
+<p><span class="text_7">byte</span> <span class="text_8">[]</span>
+<span>hashed</span> <span class="text_8">=</span> <span
+class="text_7">null</span> <span class="text_8">;</span></p>
+<p><span class="text_7">try</span> <span class="text_8">{</span></p>
+<p><span class="text_7">byte</span> <span class="text_8">[]</span>
+<span>saltedPassword</span> <span class="text_8">=</span> <span
+class="text_8">(</span> <span>password</span> <span
+class="text_8">+</span> <span>getSalt</span> <span
+class="text_8">()).</span> <span>getBytes</span> <span
+class="text_8">();</span></p>
+<p><span class="text_7">byte</span> <span class="text_8">[]</span>
+<span>sha1</span> <span class="text_8">=</span> <span
+class="text_12">MessageDigest</span> <span class="text_8">.</span>
+<span>getInstance</span> <span class="text_8">(</span> <span>algo</span>
+<span class="text_8">=</span> <span class="text_10">"SHA-1"</span> <span
+class="text_8">).</span> <span>digest</span> <span
+class="text_8">(</span> <span>saltedPassword</span> <span
+class="text_8">);</span></p>
+<p><span class="text_7">byte</span> <span class="text_8">[]</span>
+<span>md5</span> <span class="text_8">=</span> <span
+class="text_12">MessageDigest</span> <span class="text_8">.</span>
+<span>getInstance</span> <span class="text_8">(</span> <span>algo</span>
+<span class="text_8">=</span> <span class="text_10">"MD5"</span> <span
+class="text_8">).</span> <span>digest</span> <span
+class="text_8">(</span> <span>saltedPassword</span> <span
+class="text_8">);</span></p>
+<p><span>hashed</span> <span class="text_8">=</span> <span
+class="text_8">(</span> <span>toHex</span> <span class="text_8">(</span>
+<span>sha1</span> <span class="text_8">)</span> <span
+class="text_8">+</span> <span>toHex</span> <span class="text_8">(</span>
+<span>md5</span> <span class="text_8">)).</span> <span>getBytes</span>
+<span class="text_8">();</span></p>
+<p><span class="text_8">}</span> <span class="text_7">catch</span> <span
+class="text_8">(</span> <span
+class="text_12">NoSuchAlgorithmException</span> <span>e</span> <span
+class="text_8">)</span> <span class="text_8">{</span></p>
+<p><span class="text_12">Log</span> <span class="text_8">.</span>
+<span>w</span> <span class="text_8">(</span> <span>TAG</span> <span
+class="text_8">,</span> <span class="text_10">"Failed to encode string
+because of missing algorithm: "</span> <span class="text_8">+</span>
+<span>algo</span> <span class="text_8">);</span></p>
+<p><span class="text_8">}</span></p>
+<p><span class="text_7">return</span> <span>hashed</span> <span
+class="text_8">;</span></p>
+<p>}</p>
+</div>
+<p>It is not feasible to crack the password with the help
+of <strong>dictionary attack</strong>  as the hashed password is stored
+in a <strong>salt file</strong> . This <strong>salt</strong>  is a
+string of hexadecimal representation of a random integer of 64 bit. It
+is easy to access the <strong>salt</strong>  by using <strong>Rooted
+Smartphone</strong>  or <strong>JTAG Adapter</strong> .</p>
+<h2 class="block_8">Rooted Smartphone</h2>
+<p>The dump of the file <strong>/data/system/password.key</strong>  is
+stored in SQLite database under
+the <strong>lockscreen.password_salt</strong>  key.
+Under <strong>settings.db</strong> , the password is stored and the
+value is clearly visible in the following screenshot.</p>
+<p><img src="OEBPS/Image00023.jpg" class="calibre4" alt="Image" /></p>
+<h2 class="block_8">JTAG Adapter</h2>
+<p>A special hardware known as JTAG (Joint Test Action Group) adapter
+can be used to access the <strong>salt</strong> . Similarly,
+a <strong>Riff-Box</strong>  or a <strong>JIG-Adapter</strong>  can also
+be used for the same functionality.</p>
+<p>Using the information obtained from Riff-box, we can find the
+position of the encrypted data, i.e., the <strong>salt</strong> .
+Following are the rules −</p>
+<ul>
+<li>Search for the associated string "lockscreen.password_salt."</li>
+<li>The byte represents the actual width of the salt, which is
+its <strong>length</strong> .</li>
+<li>This is the length which is actually searched for to get the stored
+password/pin of the smartphones.</li>
+</ul>
+<p>These set of rules help in getting the appropriate salt data.</p>
+<p><img src="OEBPS/Image00024.jpg" class="calibre4" alt="Image" /></p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00016.html"></span></p>
+<h1 class="block_10"><span id="text00016.html_id_Toc67734021"
+class="calibre5">Python Forensics - Network Time Protocol</span></h1>
+<p>The most widely used protocol for synchronizing time and which has
+been widely accepted as a practice is done through Network Time Protocol
+(NTP).</p>
+<p>NTP uses the User Datagram Protocol (UDP) which uses minimum time to
+communicate the packets between the server and the client who wish to
+synchronize with the given time source.</p>
+<p><img src="OEBPS/Image00025.gif" class="calibre4" alt="Image" /></p>
+<p>Features of Network Time Protocol are as follows −</p>
+<ul>
+<li>The default server port is 123.</li>
+<li>This protocol consists of many accessible time servers synchronized
+to national laboratories.</li>
+<li>The NTP protocol standard is governed by the IETF and the Proposed
+Standard is RFC 5905, titled “Network Time Protocol Version 4: Protocol
+and Algorithms Specification” [NTP RFC]</li>
+<li>Operating systems, programs, and applications use NTP to synchronize
+time in a proper way.</li>
+</ul>
+<p>In this chapter, we will focus on the usage of NTP with Python, which
+is feasible from third-party Python Library ntplib. This library
+efficiently handles the heavy lifting, which compares the results to my
+local system clock.</p>
+<h2 class="block_8">Installing the NTP Library</h2>
+<p>The <strong>ntplib</strong>  is available for download
+at <strong>https://pypi.python.org/pypi/ntplib/</strong>  as shown in
+the following figure.</p>
+<p>The library provides a simple interface to NTP servers with the help
+of methods that can translate NTP protocol fields. This helps access
+other key values such as leap seconds.</p>
+<p><img src="OEBPS/Image00026.jpg" class="calibre4" alt="Image" /></p>
+<p>The following Python program helps in understanding the usage of
+NTP.</p>
+<div class="frame_">
+<p><span class="text_7">import</span> <span>ntplib</span></p>
+<p><span class="text_7">import</span> <span>time</span></p>
+<p><span>NIST</span> <span class="text_8">=</span> <span
+class="text_10">'nist1-macon.macon.ga.us'</span></p>
+<p><span>ntp</span> <span class="text_8">=</span> <span>ntplib</span>
+<span class="text_8">.</span> <span class="text_12">NTPClient</span>
+<span class="text_8">()</span></p>
+<p><span>ntpResponse</span> <span class="text_8">=</span>
+<span>ntp</span> <span class="text_8">.</span> <span>request</span>
+<span class="text_8">(</span> <span>NIST</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">if</span> <span class="text_8">(</span>
+<span>ntpResponse</span> <span class="text_8">):</span></p>
+<p><span>now</span> <span class="text_8">=</span> <span>time</span>
+<span class="text_8">.</span> <span>time</span> <span
+class="text_8">()</span></p>
+<p><span>diff</span> <span class="text_8">=</span> <span>now</span>
+<span class="text_8">-</span> <span>ntpResponse</span> <span
+class="text_8">.</span> <span>tx_time</span></p>
+<p><span class="text_7">print</span> <span>diff</span> <span
+class="text_8">;</span></p>
+</div>
+<p>The above program will produce the following output.</p>
+<p><img src="OEBPS/Image00027.jpg" class="calibre4" alt="Image" /></p>
+<p>The difference in time is calculated in the above program. These
+calculations help in forensic investigations. The network data obtained
+is fundamentally different than the analysis of data found on the hard
+drive.</p>
+<p>The difference in time zones or getting accurate time zones can help
+in gathering evidence for capturing the messages through this
+protocol.</p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00017.html"></span></p>
+<h1 class="block_10"><span id="text00017.html_id_Toc67734022"
+class="calibre5">Python Forensics - Multiprocessing Support</span></h1>
+<p>Forensic specialists normally find it difficult to apply digital
+solutions to analyze the mountains of digital evidence in common crimes.
+Most digital investigation tools are single threaded and they can
+execute only one command at a time.</p>
+<p>In this chapter, we will focus on the multiprocessing capabilities of
+Python, which can relate to the common forensic challenges.</p>
+<h2 class="block_8">Multiprocessing</h2>
+<p>Multiprocessing is defined as the computer system's ability to
+support more than one process. The operating systems that support
+multiprocessing enable several programs to run concurrently.</p>
+<p>There are various types of multiprocessing such
+as <strong>symmetric</strong>  and <strong>asymmetric
+processing</strong> . The following diagram refers to a symmetric
+multiprocessing system which is usually followed in forensic
+investigation.</p>
+<p><img src="OEBPS/Image00028.jpg" class="calibre4" alt="Image" /></p>
+<h3 class="block_18">Example</h3>
+<p>The following code shows how different processes are listed
+internally in Python programming.</p>
+<div class="frame_">
+<p><span class="text_7">import</span> <span>random</span></p>
+<p><span class="text_7">import</span> <span>multiprocessing</span></p>
+<p><span class="text_7">def</span> <span>list_append</span> <span
+class="text_8">(</span> <span>count</span> <span class="text_8">,</span>
+<span>id</span> <span class="text_8">,</span> <span>out_list</span>
+<span class="text_8">):</span></p>
+<p><span class="text_9">#appends the count of number of processes which
+takes place at a time</span></p>
+<p><span class="text_7">for</span> <span>i</span> <span
+class="text_7">in</span> <span>range</span> <span
+class="text_8">(</span> <span>count</span> <span
+class="text_8">):</span></p>
+<p><span>out_list</span> <span class="text_8">.</span>
+<span>append</span> <span class="text_8">(</span> <span>random</span>
+<span class="text_8">.</span> <span>random</span> <span
+class="text_8">())</span></p>
+<p><span class="text_7">if</span> <span>__name__</span> <span
+class="text_8">==</span> <span class="text_10">"__main__"</span> <span
+class="text_8">:</span></p>
+<p><span>size</span> <span class="text_8">=</span> <span
+class="text_11">999</span></p>
+<p><span>procs</span> <span class="text_8">=</span> <span
+class="text_11">2</span></p>
+<p><span class="text_9"># Create a list of jobs and then iterate
+through</span></p>
+<p><span class="text_9"># the number of processes appending each process
+to</span></p>
+<p><span class="text_9"># the <span class="calibre9">job list</span>
+</span></p>
+<p><span>jobs</span> <span class="text_8">=</span> <span
+class="text_8">[]</span></p>
+<p><span class="text_7">for</span> <span>i</span> <span
+class="text_7">in</span> <span>range</span> <span
+class="text_8">(</span> <span class="text_11">0</span> <span
+class="text_8">,</span> <span>procs</span> <span
+class="text_8">):</span></p>
+<p><span>out_list</span> <span class="text_8">=</span> <span>list</span>
+<span class="text_8">()</span> <span class="text_9">#list of
+processes</span></p>
+<p><span> <span class="calibre9">process1</span> </span> <span
+class="text_8">=</span> <span>multiprocessing</span> <span
+class="text_8">.</span> <span class="text_12">Process</span> <span
+class="text_8">(</span></p>
+<p><span>target</span> <span class="text_8">=</span>
+<span>list_append</span> <span class="text_8">,</span> <span>args</span>
+<span class="text_8">=</span> <span class="text_8">(</span>
+<span>size</span> <span class="text_8">,</span> <span>i</span> <span
+class="text_8">,</span> <span>out_list</span> <span
+class="text_8">))</span></p>
+<p><span class="text_9"># appends the list of processes</span></p>
+<p><span>jobs</span> <span class="text_8">.</span> <span>append</span>
+<span class="text_8">(</span> <span>process</span> <span
+class="text_8">)</span></p>
+<p><span class="text_9"># Calculate the random number of
+processes</span></p>
+<p><span class="text_7">for</span> <span>j</span> <span
+class="text_7">in</span> <span>jobs</span> <span
+class="text_8">:</span></p>
+<p><span>j</span> <span class="text_8">.</span> <span>start</span> <span
+class="text_8">()</span> <span class="text_9">#initiate the
+process</span></p>
+<p><span class="text_9"># After the processes have finished
+execution</span></p>
+<p><span class="text_7">for</span> <span>j</span> <span
+class="text_7">in</span> <span>jobs</span> <span
+class="text_8">:</span></p>
+<p><span>j</span> <span class="text_8">.</span> <span
+class="text_7">join</span> <span class="text_8">()</span></p>
+<p><span class="text_7">print</span> <span class="text_10">"List
+processing complete."</span></p>
+</div>
+<p>Here, the function <strong>list_append()</strong>  helps in listing
+the set of processes in the system.</p>
+<h3 class="block_18">Output</h3>
+<p>Our code will produce the following output −</p>
+<p><img src="OEBPS/Image00029.jpg" class="calibre4" alt="Image" /></p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00018.html"></span></p>
+<h1 class="block_10"><span id="text00018.html_id_Toc67734023"
+class="calibre5">Python Forensics - Memory and Forensics</span></h1>
+<p>In this chapter, we will focus on investigating the volatile memory
+with the help of <strong>Volatility</strong> , a Python-based forensics
+framework applicable on the following
+platforms: <strong>Android</strong>  and <strong>Linux</strong> .</p>
+<h2 class="block_8">Volatile Memory</h2>
+<p>Volatile memory is a type of storage where the contents get erased
+when the system's power is turned off or interrupted. RAM is the best
+example of a volatile memory. It means, if you were working on a
+document that has not been saved to a non-volatile memory, such as a
+hard drive, and the computer lost power, then all the data will be
+lost.</p>
+<p>In general, volatile memory forensics follow the same pattern as
+other forensic investigations −</p>
+<ul>
+<li>Selecting the target of the investigation</li>
+<li>Acquiring forensic data</li>
+<li>Forensic analysis</li>
+</ul>
+<p>The basic <strong>volatility plugins</strong>  which are used for
+Android gathers <strong>RAM dump</strong>  for analysis. Once the RAM
+dump is gathered for analysis, it is important to start hunting for
+malware in RAM.</p>
+<h2 class="block_8">YARA Rules</h2>
+<p>YARA is a popular tool which provides a robust language, is
+compatible with Perl-based Regular Expressions, and is used to examine
+the suspected files/directories and match strings.</p>
+<p>In this section, we will use YARA based on the pattern matching
+implementation and combine them with utility power. The complete process
+will be beneficial for forensic analysis.</p>
+<h3 class="block_18">Example</h3>
+<p>Consider the following code. This code helps in extracting the
+code.</p>
+<div class="frame_">
+<p><span class="text_7">import</span> <span
+class="text_7">operator</span></p>
+<p><span class="text_7">import</span> <span>os</span></p>
+<p><span class="text_7">import</span> <span>sys</span></p>
+<p><span>sys</span> <span class="text_8">.</span> <span>path</span>
+<span class="text_8">.</span> <span>insert</span> <span
+class="text_8">(</span> <span class="text_11">0</span> <span
+class="text_8">,</span> <span>os</span> <span class="text_8">.</span>
+<span>getcwd</span> <span class="text_8">())</span></p>
+<p><span class="text_7">import</span> <span>plyara</span> <span
+class="text_8">.</span> <span>interp</span> <span
+class="text_7">as</span> <span>interp</span></p>
+<p># Plyara is a script that lexes and parses a file consisting of one
+more Yara</p>
+<p># rules into a python dictionary representation.</p>
+<p><span class="text_7">if</span> <span>__name__</span> <span
+class="text_8">==</span> <span class="text_10">'__main__'</span> <span
+class="text_8">:</span></p>
+<p><span>file_to_analyze</span> <span class="text_8">=</span>
+<span>sys</span> <span class="text_8">.</span> <span>argv</span> <span
+class="text_8">[</span> <span class="text_11">1</span> <span
+class="text_8">]</span></p>
+<p><span>rulesDict</span> <span class="text_8">=</span>
+<span>interp</span> <span class="text_8">.</span>
+<span>parseString</span> <span class="text_8">(</span> <span>open</span>
+<span class="text_8">(</span> <span>file_to_analyze</span> <span
+class="text_8">).</span> <span>read</span> <span
+class="text_8">())</span></p>
+<p><span>authors</span> <span class="text_8">=</span> <span
+class="text_8">{}</span></p>
+<p><span>imps</span> <span class="text_8">=</span> <span
+class="text_8">{}</span></p>
+<p><span>meta_keys</span> <span class="text_8">=</span> <span
+class="text_8">{}</span></p>
+<p><span>max_strings</span> <span class="text_8">=</span> <span
+class="text_8">[]</span></p>
+<p><span>max_string_len</span> <span class="text_8">=</span> <span
+class="text_11">0</span></p>
+<p><span>tags</span> <span class="text_8">=</span> <span
+class="text_8">{}</span></p>
+<p><span>rule_count</span> <span class="text_8">=</span> <span
+class="text_11">0</span></p>
+<p><span class="text_7">for</span> <span>rule</span> <span
+class="text_7">in</span> <span>rulesDict</span> <span
+class="text_8">:</span></p>
+<p><span>rule_count</span> <span class="text_8">+=</span> <span
+class="text_11">1</span></p>
+<p><span class="text_9"># Imports</span></p>
+<p><span class="text_7">if</span> <span class="text_10">'imports'</span>
+<span class="text_7">in</span> <span>rule</span> <span
+class="text_8">:</span></p>
+<p><span class="text_7">for</span> <span>imp</span> <span
+class="text_7">in</span> <span>rule</span> <span class="text_8">[</span>
+<span class="text_10">'imports'</span> <span
+class="text_8">]:</span></p>
+<p><span>imp</span> <span class="text_8">=</span> <span>imp</span> <span
+class="text_8">.</span> <span>replace</span> <span
+class="text_8">(</span> <span class="text_10">'"'</span> <span
+class="text_8">,</span> <span class="text_10">''</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">if</span> <span>imp</span> <span
+class="text_7">in</span> <span>imps</span> <span
+class="text_8">:</span></p>
+<p><span>imps</span> <span class="text_8">[</span> <span>imp</span>
+<span class="text_8">]</span> <span class="text_8">+=</span> <span
+class="text_11">1</span></p>
+<p><span class="text_7">else</span> <span class="text_8">:</span></p>
+<p><span>imps</span> <span class="text_8">[</span> <span>imp</span>
+<span class="text_8">]</span> <span class="text_8">=</span> <span
+class="text_11">1</span></p>
+<p><span class="text_9"># Tags</span></p>
+<p><span class="text_7">if</span> <span class="text_10">'tags'</span>
+<span class="text_7">in</span> <span>rule</span> <span
+class="text_8">:</span></p>
+<p><span class="text_7">for</span> <span>tag</span> <span
+class="text_7">in</span> <span>rule</span> <span class="text_8">[</span>
+<span class="text_10">'tags'</span> <span class="text_8">]:</span></p>
+<p><span class="text_7">if</span> <span>tag</span> <span
+class="text_7">in</span> <span>tags</span> <span
+class="text_8">:</span></p>
+<p><span>tags</span> <span class="text_8">[</span> <span>tag</span>
+<span class="text_8">]</span> <span class="text_8">+=</span> <span
+class="text_11">1</span></p>
+<p><span class="text_7">else</span> <span class="text_8">:</span></p>
+<p><span>tags</span> <span class="text_8">[</span> <span>tag</span>
+<span class="text_8">]</span> <span class="text_8">=</span> <span
+class="text_11">1</span></p>
+<p><span class="text_9"># Metadata</span></p>
+<p><span class="text_7">if</span> <span
+class="text_10">'metadata'</span> <span class="text_7">in</span>
+<span>rule</span> <span class="text_8">:</span></p>
+<p><span class="text_7">for</span> <span>key</span> <span
+class="text_7">in</span> <span>rule</span> <span class="text_8">[</span>
+<span class="text_10">'metadata'</span> <span
+class="text_8">]:</span></p>
+<p><span class="text_7">if</span> <span>key</span> <span
+class="text_7">in</span> <span>meta_keys</span> <span
+class="text_8">:</span></p>
+<p><span>meta_keys</span> <span class="text_8">[</span> <span>key</span>
+<span class="text_8">]</span> <span class="text_8">+=</span> <span
+class="text_11">1</span></p>
+<p><span class="text_7">else</span> <span class="text_8">:</span></p>
+<p><span>meta_keys</span> <span class="text_8">[</span> <span>key</span>
+<span class="text_8">]</span> <span class="text_8">=</span> <span
+class="text_11">1</span></p>
+<p><span class="text_7">if</span> <span>key</span> <span
+class="text_7">in</span> <span class="text_8">[</span> <span
+class="text_10">'Author'</span> <span class="text_8">,</span> <span
+class="text_10">'author'</span> <span class="text_8">]:</span></p>
+<p><span class="text_7">if</span> <span>rule</span> <span
+class="text_8">[</span> <span class="text_10">'metadata'</span> <span
+class="text_8">][</span> <span>key</span> <span class="text_8">]</span>
+<span class="text_7">in</span> <span>authors</span> <span
+class="text_8">:</span></p>
+<p><span>authors</span> <span class="text_8">[</span> <span>rule</span>
+<span class="text_8">[</span> <span class="text_10">'metadata'</span>
+<span class="text_8">][</span> <span>key</span> <span
+class="text_8">]]</span> <span class="text_8">+=</span> <span
+class="text_11">1</span></p>
+<p><span class="text_7">else</span> <span class="text_8">:</span></p>
+<p><span>authors</span> <span class="text_8">[</span> <span>rule</span>
+<span class="text_8">[</span> <span class="text_10">'metadata'</span>
+<span class="text_8">][</span> <span>key</span> <span
+class="text_8">]]</span> <span class="text_8">=</span> <span
+class="text_11">1</span></p>
+<p><span class="text_9">#Strings</span></p>
+<p><span class="text_7">if</span> <span class="text_10">'strings'</span>
+<span class="text_7">in</span> <span>rule</span> <span
+class="text_8">:</span></p>
+<p><span class="text_7">for</span> <span>strr</span> <span
+class="text_7">in</span> <span>rule</span> <span class="text_8">[</span>
+<span class="text_10">'strings'</span> <span
+class="text_8">]:</span></p>
+<p><span class="text_7">if</span> <span>len</span> <span
+class="text_8">(</span> <span>strr</span> <span class="text_8">[</span>
+<span class="text_10">'value'</span> <span class="text_8">])</span>
+<span class="text_8">&gt;</span> <span>max_string_len</span> <span
+class="text_8">:</span></p>
+<p><span>max_string_len</span> <span class="text_8">=</span>
+<span>len</span> <span class="text_8">(</span> <span>strr</span> <span
+class="text_8">[</span> <span class="text_10">'value'</span> <span
+class="text_8">])</span></p>
+<p><span>max_strings</span> <span class="text_8">=</span> <span
+class="text_8">[(</span> <span>rule</span> <span class="text_8">[</span>
+<span class="text_10">'rule_name'</span> <span class="text_8">],</span>
+<span>strr</span> <span class="text_8">[</span> <span
+class="text_10">'name'</span> <span class="text_8">],</span>
+<span>strr</span> <span class="text_8">[</span> <span
+class="text_10">'value'</span> <span class="text_8">])]</span></p>
+<p><span class="text_7">elif</span> <span>len</span> <span
+class="text_8">(</span> <span>strr</span> <span class="text_8">[</span>
+<span class="text_10">'value'</span> <span class="text_8">])</span>
+<span class="text_8">==</span> <span>max_string_len</span> <span
+class="text_8">:</span></p>
+<p><span>max_strings</span> <span class="text_8">.</span>
+<span>append</span> <span class="text_8">((</span> <span>rule</span>
+<span class="text_8">[</span> <span class="text_10">'rule_name'</span>
+<span class="text_8">],</span> <span>strr</span> <span
+class="text_8">[</span> <span class="text_10">'key'</span> <span
+class="text_8">],</span> <span>strr</span> <span class="text_8">[</span>
+<span class="text_10">'value'</span> <span class="text_8">]))</span></p>
+<p><span class="text_7">print</span> <span class="text_8">(</span> <span
+class="text_10">"\nThe number of rules implemented"</span> <span
+class="text_8">+</span> <span>str</span> <span class="text_8">(</span>
+<span>rule_count</span> <span class="text_8">))</span></p>
+<p><span>ordered_meta_keys</span> <span class="text_8">=</span>
+<span>sorted</span> <span class="text_8">(</span> <span>meta_keys</span>
+<span class="text_8">.</span> <span>items</span> <span
+class="text_8">(),</span> <span>key</span> <span class="text_8">=</span>
+<span class="text_7">operator</span> <span class="text_8">.</span>
+<span>itemgetter</span> <span class="text_8">(</span> <span
+class="text_11">1</span> <span class="text_8">),</span></p>
+<p><span>reverse</span> <span class="text_8">=</span> <span
+class="text_7">True</span> <span class="text_8">)</span></p>
+<p><span>ordered_authors</span> <span class="text_8">=</span>
+<span>sorted</span> <span class="text_8">(</span> <span>authors</span>
+<span class="text_8">.</span> <span>items</span> <span
+class="text_8">(),</span> <span>key</span> <span class="text_8">=</span>
+<span class="text_7">operator</span> <span class="text_8">.</span>
+<span>itemgetter</span> <span class="text_8">(</span> <span
+class="text_11">1</span> <span class="text_8">),</span></p>
+<p><span>reverse</span> <span class="text_8">=</span> <span
+class="text_7">True</span> <span class="text_8">)</span></p>
+<p><span>ordered_imps</span> <span class="text_8">=</span>
+<span>sorted</span> <span class="text_8">(</span> <span>imps</span>
+<span class="text_8">.</span> <span>items</span> <span
+class="text_8">(),</span> <span>key</span> <span class="text_8">=</span>
+<span class="text_7">operator</span> <span class="text_8">.</span>
+<span>itemgetter</span> <span class="text_8">(</span> <span
+class="text_11">1</span> <span class="text_8">),</span>
+<span>reverse</span> <span class="text_8">=</span> <span
+class="text_7">True</span> <span class="text_8">)</span></p>
+<p><span>ordered_tags</span> <span class="text_8">=</span>
+<span>sorted</span> <span class="text_8">(</span> <span>tags</span>
+<span class="text_8">.</span> <span>items</span> <span
+class="text_8">(),</span> <span>key</span> <span class="text_8">=</span>
+<span class="text_7">operator</span> <span class="text_8">.</span>
+<span>itemgetter</span> <span class="text_8">(</span> <span
+class="text_11">1</span> <span class="text_8">),</span>
+<span>reverse</span> <span class="text_8">=</span> <span
+class="text_7">True</span> <span class="text_8">)</span></p>
+</div>
+<p>The above code will produce the following output.</p>
+<p><img src="OEBPS/Image00030.jpg" class="calibre4" alt="Image" /></p>
+<p>The number of YARA rules implemented helps in giving a better picture
+of the suspected files. Indirectly, the list of suspected files help in
+gathering appropriate information for forensics.</p>
+<p>Following is the source code in
+github: <strong>https://github.com/radhikascs/Python_yara</strong></p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00019.html"></span></p>
+<h1 class="block_10"><span id="text00019.html_id_Toc67734024"
+class="calibre5">Python Forensics in Linux</span></h1>
+<p>The major concern of digital investigations is to secure important
+evidences or data with encryption or any other format. The basic example
+is storing the passwords. It is therefore necessary to understand the
+usage of Linux operating system for digital forensic implementation to
+secure these valuable data.</p>
+<p>Information for all the local users are mostly stored in the
+following two files −</p>
+<ul>
+<li>/etc/passwd</li>
+<li>etc/shadow</li>
+</ul>
+<p>The first one is mandatory, which stores all the passwords. The
+second file is optional and it stores information about the local users
+including the hashed passwords.</p>
+<p>Issues arise regarding the security issue of storing the password
+information in a file, which is readable by every user. Therefore,
+hashed passwords are stored in <strong>/etc/passwd</strong> , where the
+content is replaced by a special value "<strong>x</strong> ".</p>
+<p>The corresponding hashes have to be looked up
+in <strong>/etc/shadow</strong> . The settings
+in <strong>/etc/passwd</strong>  may override the details
+in <strong>/etc/shadow</strong> .</p>
+<p>Both the text files in Linux include one entry per line and the entry
+consists of multiple fields, separated by colons.</p>
+<p>The format of <strong>/etc/passwd</strong>  is as follows −</p>
+<table class="table_">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<tbody class="calibre7">
+<tr class="calibre8">
+<td class="td_6"><p>Sr.No.</p></td>
+<td class="td_6"><p>Field Name &amp; Description</p></td>
+</tr>
+<tr class="calibre8">
+<td class="td_"><p>1</p></td>
+<td class="td_1"><p>Username</p>
+<p>This field consists of the attributes of human-readable
+format</p></td>
+</tr>
+<tr class="calibre8">
+<td class="td_"><p>2</p></td>
+<td class="td_1"><p>Password hash</p>
+<p>It consists of the password in an encoded form according to the Posix
+crypt function</p></td>
+</tr>
+</tbody>
+</table>
+<p>If the hash password is saved as <strong>empty</strong> , then the
+corresponding user will not require any password to log into the system.
+If this field contains a value that cannot be generated by the hash
+algorithm, such as an exclamation mark, then the user cannot log on
+using a password.</p>
+<p>A user with a locked password can still log on using other
+authentication mechanisms, for example, SSH keys. As mentioned earlier,
+the special value "<strong>x</strong> " means that the password hash has
+to be found in the shadow file.</p>
+<p>The <strong>password hash</strong>  includes the following −</p>
+<ul>
+<li><strong>Encrypted salt</strong>  − The <strong>encrypted
+salt</strong>  helps maintain the screen locks, pins, and
+passwords.</li>
+<li><strong>Numerical user ID</strong>  − This field denotes the ID of
+the user. The Linux kernel assigns this user ID to the system.</li>
+<li><strong>Numerical group ID</strong>  − This field refers to the
+primary group of the user.</li>
+<li><strong>Home directory</strong>  − The new processes are started
+with a reference of this directory.</li>
+<li><strong>Command shell</strong>  − This optional field denotes the
+default shell that is to be started after a successful login to the
+system.</li>
+</ul>
+<p>Digital forensics include collecting the information which is
+relevant to tracking an evidence. Hence, the user ids are useful in
+maintaining the records.</p>
+<p>Using Python, all of this information can be automatically analyzed
+for the Indicators of Analysis, reconstructing the recent system
+activity. Tracking is simple and easy with the implementation of Linux
+Shell.</p>
+<h2 class="block_8">Python Programming with Linux</h2>
+<h3 class="block_18">Example</h3>
+<div class="frame_">
+<p><span class="text_7">import</span> <span>sys</span></p>
+<p><span class="text_7">import</span> <span>hashlib</span></p>
+<p><span class="text_7">import</span> <span>getpass</span></p>
+<p><span class="text_7">def</span> <span>main</span> <span
+class="text_8">(</span> <span>argv</span> <span
+class="text_8">):</span></p>
+<p><span class="text_7">print</span> <span class="text_10">'\nUser &amp;
+Password Storage Program in Linux for forensic detection
+v.01\n'</span></p>
+<p><span class="text_7">if</span> <span>raw_input</span> <span
+class="text_8">(</span> <span class="text_10">'The file '</span> <span
+class="text_8">+</span> <span>sys</span> <span class="text_8">.</span>
+<span>argv</span> <span class="text_8">[</span> <span
+class="text_11">1</span> <span class="text_8">]</span> <span
+class="text_8">+</span> <span class="text_10">' will be erased or
+overwrite if</span></p>
+<p><span class="text_10">it exists .\nDo you wish to continue (Y/n):
+'</span> <span class="text_8">)</span> <span class="text_7">not</span>
+<span class="text_7">in</span> <span class="text_8">(</span> <span
+class="text_10">'Y'</span> <span class="text_8">,</span> <span
+class="text_10">'y'</span> <span class="text_8">)</span> <span
+class="text_8">:</span></p>
+<p><span>sys</span> <span class="text_8">.</span> <span
+class="text_7">exit</span> <span class="text_8">(</span> <span
+class="text_10">'\nChanges were not recorded\n'</span> <span
+class="text_8">)</span></p>
+<p><span>user_name</span> <span class="text_8">=</span>
+<span>raw_input</span> <span class="text_8">(</span> <span
+class="text_10">'Please Enter a User Name: '</span> <span
+class="text_8">)</span></p>
+<p><span>password</span> <span class="text_8">=</span>
+<span>hashlib</span> <span class="text_8">.</span> <span>sha224</span>
+<span class="text_8">(</span> <span>getpass</span> <span
+class="text_8">.</span> <span>getpass</span> <span
+class="text_8">(</span> <span class="text_10">'Please Enter a
+Password:'</span> <span class="text_8">)).</span> <span>hexdigest</span>
+<span class="text_8">()</span></p>
+<p><span class="text_9"> <span class="calibre9"># Passwords which are
+hashed</span> </span></p>
+<p><span class="text_7">try</span> <span class="text_8">:</span></p>
+<p><span>file_conn</span> <span class="text_8">=</span>
+<span>open</span> <span class="text_8">(</span> <span>sys</span> <span
+class="text_8">.</span> <span>argv</span> <span class="text_8">[</span>
+<span class="text_11">1</span> <span class="text_8">],</span> <span
+class="text_10">'w'</span> <span class="text_8">)</span></p>
+<p><span>file_conn</span> <span class="text_8">.</span>
+<span>write</span> <span class="text_8">(</span> <span>user_name</span>
+<span class="text_8">+</span> <span class="text_10">'\n'</span> <span
+class="text_8">)</span></p>
+<p><span>file_conn</span> <span class="text_8">.</span>
+<span>write</span> <span class="text_8">(</span> <span>password</span>
+<span class="text_8">+</span> <span class="text_10">'\n'</span> <span
+class="text_8">)</span></p>
+<p><span>file_conn</span> <span class="text_8">.</span>
+<span>close</span> <span class="text_8">()</span></p>
+<p><span class="text_7">except</span> <span class="text_8">:</span></p>
+<p><span>sys</span> <span class="text_8">.</span> <span
+class="text_7">exit</span> <span class="text_8">(</span> <span
+class="text_10">'There was a problem writing the passwords to
+file!'</span> <span class="text_8">)</span></p>
+<p><span class="text_7">if</span> <span>__name__</span> <span
+class="text_8">==</span> <span class="text_10">"__main__"</span> <span
+class="text_8">:</span></p>
+<p><span>main</span> <span class="text_8">(</span> <span>sys</span>
+<span class="text_8">.</span> <span>argv</span> <span
+class="text_8">[</span> <span class="text_11">1</span> <span
+class="text_8">:])</span></p>
+</div>
+<h3 class="block_18">Output</h3>
+<p>The password is stored in a hexadecimal format
+in <strong>pass_db.txt</strong>  as shown in the following screenshot.
+The text files are saved for further use in computational forensics.</p>
+<p><img src="OEBPS/Image00031.jpg" class="calibre4" alt="Image" /></p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00020.html"></span></p>
+<h1 class="block_10"><span id="text00020.html_id_Toc67734025"
+class="calibre5">Python Forensics - Indicators of Compromise</span></h1>
+<p>Indicators of Compromise (IOC) is defined as "pieces of forensic
+data, which includes data found in system log entries or files, that
+identify potentially malicious activity on a system or network."</p>
+<p>By monitoring for IOC, organizations can detect attacks and act
+quickly to prevent such breaches from occurring or limit damages by
+stopping attacks in earlier stages.</p>
+<p>There are some use-cases, which allow querying the forensic artifacts
+such as −</p>
+<ul>
+<li>Looking for a specific file by MD5</li>
+<li>Searching for a specific entity, which is actually stored in the
+memory</li>
+<li>Specific entry or set of entries, which is stored in Windows
+registry</li>
+</ul>
+<p>The combination of all the above provides better results in searching
+artifacts. As mentioned above, Windows registry gives a perfect platform
+in generating and maintaining IOC, which directly helps in computational
+forensics.</p>
+<h2 class="block_8">Methodology</h2>
+<ul>
+<li>Look for the locations in the file system and specifically for now
+into Windows registry.</li>
+<li>Search for the set of artifacts, which have been designed by
+forensic tools.</li>
+<li>Look for the signs of any adverse activities.</li>
+</ul>
+<h2 class="block_8">Investigative Life Cycle</h2>
+<p>Investigative Life Cycle follows IOC and it searches for specific
+entries in a registry.</p>
+<ul>
+<li><strong>Stage 1: Initial Evidence</strong>  − Evidence of the
+compromise is detected either on a host or on the network. The
+responders will investigate and identify the exact solution, which is a
+concrete forensic indicator.</li>
+<li><strong>Stage 2: Create IOCs for Host &amp; Network</strong>  −
+Following the data collected, the IOC is created, which is easily
+possible with Windows registry. The flexibility of OpenIOC gives
+limitless number of permutations on how an Indicator can be
+crafted.</li>
+<li><strong>Stage 3: Deploy IOCs in the Enterprise</strong>  − Once the
+specified IOC has been created, the investigator will deploy these
+technologies with the help of API in Windows registers.</li>
+<li><strong>Stage 4: Identification of Suspects</strong>  − The
+deployment of IOC helps in the identification of suspects in a normal
+way. Even additional systems will be identified.</li>
+<li><strong>Stage 5: Collect and Analyze Evidence</strong>  − Evidences
+against the suspects are gathered and analyzed accordingly.</li>
+<li><strong>Stage 6: Refine &amp; Create New IOCs</strong>  − The
+investigative team can create new IOCs based of their evidences and data
+found in the enterprise and additional intelligence, and continue to
+refine their cycle.</li>
+</ul>
+<p>The following illustration shows the phases of Investigative Life
+Cycle −</p>
+<p><img src="OEBPS/Image00032.jpg" class="calibre4" alt="Image" /></p>
+<h1 class="block_10"><br />
+</h1>
+<p><span id="text00021.html"></span></p>
+<h1 class="block_10"><span id="text00021.html_id_Toc67734026"
+class="calibre5">Python Forensics - Implementation of Cloud</span></h1>
+<p><strong>Cloud computing</strong>  can be defined as a collection of
+hosted services provided to users over the Internet. It enables
+organizations to consume or even compute the resource, which includes
+Virtual Machines (VMs), storage, or an application as a utility.</p>
+<p>One of the most important advantages of building applications in
+Python programming language is that it includes the ability to deploy
+applications virtually on any platform, which
+includes <strong>cloud</strong>  as well. It implies that Python can be
+executed on cloud servers and can also be launched on handy devices such
+as desktop, tablet, or smartphone.</p>
+<p>One of the interesting perspectives is creating a cloud base with the
+generation of <strong>Rainbow tables</strong> . It helps in integrating
+single and multiprocessing versions of the application, which requires
+some considerations.</p>
+<h2 class="block_8">Pi Cloud</h2>
+<p>Pi Cloud is the cloud computing platform, which integrates Python
+programming language with the computing power of Amazon Web
+Services.</p>
+<p><img src="OEBPS/Image00033.jpg" class="calibre4" alt="Image" /></p>
+<p>Let’s take a look at an example of implementing Pi clouds
+with <strong>rainbow tables</strong> .</p>
+<h2 class="block_8">Rainbow Tables</h2>
+<p>A <strong>rainbow table</strong>  is defined as a listing of all
+possible plain text permutations of encrypted passwords specific to a
+given hash algorithm.</p>
+<ul>
+<li>Rainbow tables follow a standard pattern, which creates a list of
+hashed passwords.</li>
+<li>A text file is used to generate passwords, which include characters
+or plain text of passwords to be encrypted.</li>
+<li>The file is used by Pi cloud, which calls the main function to be
+stored.</li>
+<li>The output of hashed passwords is stored in the text file as
+well.</li>
+</ul>
+<p>This algorithm can be used to save passwords in the database as well
+and have a backup storage in the cloud system.</p>
+<p>The following in-built program creates a list of encrypted passwords
+in a text file.</p>
+<h3 class="block_18">Example</h3>
+<div class="frame_">
+<p><span class="text_7">import</span> <span>os</span></p>
+<p><span class="text_7">import</span> <span>random</span></p>
+<p><span class="text_7">import</span> <span>hashlib</span></p>
+<p><span class="text_7">import</span> <span
+class="text_7">string</span></p>
+<p><span class="text_7">import</span> <span> <span
+class="calibre9">enchant</span> </span> <span class="text_9">#Rainbow
+tables with enchant</span></p>
+<p><span class="text_7">import</span> <span> <span
+class="calibre9">cloud</span> </span> <span class="text_9">#importing
+pi-cloud</span></p>
+<p><span class="text_7">def</span> <span>randomword</span> <span
+class="text_8">(</span> <span>length</span> <span
+class="text_8">):</span></p>
+<p><span class="text_7">return</span> <span class="text_10">''</span>
+<span class="text_8">.</span> <span class="text_7">join</span> <span
+class="text_8">(</span> <span>random</span> <span
+class="text_8">.</span> <span>choice</span> <span
+class="text_8">(</span> <span class="text_7">string</span> <span
+class="text_8">.</span> <span>lowercase</span> <span
+class="text_8">)</span> <span class="text_7">for</span> <span>i</span>
+<span class="text_7">in</span> <span>range</span> <span
+class="text_8">(</span> <span>length</span> <span
+class="text_8">))</span></p>
+<p><span class="text_7">print</span> <span class="text_8">(</span> <span
+class="text_10">'Author- Radhika Subramanian'</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">def</span> <span>mainroutine</span> <span
+class="text_8">():</span></p>
+<p><span>engdict</span> <span class="text_8">=</span>
+<span>enchant</span> <span class="text_8">.</span> <span
+class="text_12">Dict</span> <span class="text_8">(</span> <span
+class="text_10">"en_US"</span> <span class="text_8">)</span></p>
+<p><span>fileb</span> <span class="text_8">=</span> <span>open</span>
+<span class="text_8">(</span> <span
+class="text_10">"password.txt"</span> <span class="text_8">,</span>
+<span class="text_10">"a+"</span> <span class="text_8">)</span></p>
+<p><span class="text_9"># Capture the values from the text file named
+password</span></p>
+<p><span class="text_7">while</span> <span class="text_7">True</span>
+<span class="text_8">:</span></p>
+<p><span> <span class="calibre9">randomword0</span> </span> <span
+class="text_8">=</span> <span>randomword</span> <span
+class="text_8">(</span> <span class="text_11">6</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">if</span> <span>engdict</span> <span
+class="text_8">.</span> <span>check</span> <span class="text_8">(</span>
+<span>randomword0</span> <span class="text_8">)</span> <span
+class="text_8">==</span> <span class="text_7">True</span> <span
+class="text_8">:</span></p>
+<p><span> <span class="calibre9">randomkey0</span> </span> <span
+class="text_8">=</span> <span>randomword0</span> <span
+class="text_8">+</span> <span>str</span> <span class="text_8">(</span>
+<span>random</span> <span class="text_8">.</span> <span>randint</span>
+<span class="text_8">(</span> <span class="text_11">0</span> <span
+class="text_8">,</span> <span class="text_11">99</span> <span
+class="text_8">))</span></p>
+<p><span class="text_7">elif</span> <span>engdict</span> <span
+class="text_8">.</span> <span>check</span> <span class="text_8">(</span>
+<span>randomword0</span> <span class="text_8">)</span> <span
+class="text_8">==</span> <span class="text_7">False</span> <span
+class="text_8">:</span></p>
+<p><span>englist</span> <span class="text_8">=</span>
+<span>engdict</span> <span class="text_8">.</span> <span>suggest</span>
+<span class="text_8">(</span> <span>randomword0</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">if</span> <span>len</span> <span
+class="text_8">(</span> <span>englist</span> <span
+class="text_8">)</span> <span class="text_8">&gt;</span> <span
+class="text_11">0</span> <span class="text_8">:</span></p>
+<p><span> <span class="calibre9">randomkey0</span> </span> <span
+class="text_8">=</span> <span>englist</span> <span
+class="text_8">[</span> <span class="text_11">0</span> <span
+class="text_8">]+</span> <span>str</span> <span class="text_8">(</span>
+<span>random</span> <span class="text_8">.</span> <span>randint</span>
+<span class="text_8">(</span> <span class="text_11">0</span> <span
+class="text_8">,</span> <span class="text_11">99</span> <span
+class="text_8">))</span></p>
+<p><span class="text_7">else</span> <span class="text_8">:</span></p>
+<p><span> <span class="calibre9">randomkey0</span> </span> <span
+class="text_8">=</span> <span>randomword0</span> <span
+class="text_8">+</span> <span>str</span> <span class="text_8">(</span>
+<span>random</span> <span class="text_8">.</span> <span>randint</span>
+<span class="text_8">(</span> <span class="text_11">0</span> <span
+class="text_8">,</span> <span class="text_11">99</span> <span
+class="text_8">))</span></p>
+<p><span> <span class="calibre9">randomword3</span> </span> <span
+class="text_8">=</span> <span>randomword</span> <span
+class="text_8">(</span> <span class="text_11">5</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">if</span> <span>engdict</span> <span
+class="text_8">.</span> <span>check</span> <span class="text_8">(</span>
+<span>randomword3</span> <span class="text_8">)</span> <span
+class="text_8">==</span> <span class="text_7">True</span> <span
+class="text_8">:</span></p>
+<p><span> <span class="calibre9">randomkey3</span> </span> <span
+class="text_8">=</span> <span>randomword3</span> <span
+class="text_8">+</span> <span>str</span> <span class="text_8">(</span>
+<span>random</span> <span class="text_8">.</span> <span>randint</span>
+<span class="text_8">(</span> <span class="text_11">0</span> <span
+class="text_8">,</span> <span class="text_11">99</span> <span
+class="text_8">))</span></p>
+<p><span class="text_7">elif</span> <span>engdict</span> <span
+class="text_8">.</span> <span>check</span> <span class="text_8">(</span>
+<span>randomword3</span> <span class="text_8">)</span> <span
+class="text_8">==</span> <span class="text_7">False</span> <span
+class="text_8">:</span></p>
+<p><span>englist</span> <span class="text_8">=</span>
+<span>engdict</span> <span class="text_8">.</span> <span>suggest</span>
+<span class="text_8">(</span> <span>randomword3</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">if</span> <span>len</span> <span
+class="text_8">(</span> <span>englist</span> <span
+class="text_8">)</span> <span class="text_8">&gt;</span> <span
+class="text_11">0</span> <span class="text_8">:</span></p>
+<p><span> <span class="calibre9">randomkey3</span> </span> <span
+class="text_8">=</span> <span>englist</span> <span
+class="text_8">[</span> <span class="text_11">0</span> <span
+class="text_8">]+</span> <span>str</span> <span class="text_8">(</span>
+<span>random</span> <span class="text_8">.</span> <span>randint</span>
+<span class="text_8">(</span> <span class="text_11">0</span> <span
+class="text_8">,</span> <span class="text_11">99</span> <span
+class="text_8">))</span></p>
+<p><span class="text_7">else</span> <span class="text_8">:</span></p>
+<p><span> <span class="calibre9">randomkey3</span> </span> <span
+class="text_8">=</span> <span>randomword3</span> <span
+class="text_8">+</span> <span>str</span> <span class="text_8">(</span>
+<span>random</span> <span class="text_8">.</span> <span>randint</span>
+<span class="text_8">(</span> <span class="text_11">0</span> <span
+class="text_8">,</span> <span class="text_11">99</span> <span
+class="text_8">))</span></p>
+<p><span class="text_7">if</span> <span
+class="text_10">'randomkey0'</span> <span class="text_7">and</span>
+<span class="text_10">'randomkey3'</span> <span
+class="text_7">and</span> <span class="text_10">'randomkey1'</span>
+<span class="text_7">in</span> <span>locals</span> <span
+class="text_8">():</span></p>
+<p><span> <span class="calibre9">whasher0</span> </span> <span
+class="text_8">=</span> <span>hashlib</span> <span
+class="text_8">.</span> <span class="text_7">new</span> <span
+class="text_8">(</span> <span class="text_10">"md5"</span> <span
+class="text_8">)</span></p>
+<p><span>whasher0</span> <span class="text_8">.</span>
+<span>update</span> <span class="text_8">(</span>
+<span>randomkey0</span> <span class="text_8">)</span></p>
+<p><span> <span class="calibre9">whasher3</span> </span> <span
+class="text_8">=</span> <span>hashlib</span> <span
+class="text_8">.</span> <span class="text_7">new</span> <span
+class="text_8">(</span> <span class="text_10">"md5"</span> <span
+class="text_8">)</span></p>
+<p><span>whasher3</span> <span class="text_8">.</span>
+<span>update</span> <span class="text_8">(</span>
+<span>randomkey3</span> <span class="text_8">)</span></p>
+<p><span> <span class="calibre9">whasher1</span> </span> <span
+class="text_8">=</span> <span>hashlib</span> <span
+class="text_8">.</span> <span class="text_7">new</span> <span
+class="text_8">(</span> <span class="text_10">"md5"</span> <span
+class="text_8">)</span></p>
+<p><span>whasher1</span> <span class="text_8">.</span>
+<span>update</span> <span class="text_8">(</span>
+<span>randomkey1</span> <span class="text_8">)</span></p>
+<p><span class="text_7">print</span> <span class="text_8">(</span>
+<span>randomkey0</span> <span class="text_8">+</span> <span
+class="text_10">" + "</span> <span class="text_8">+</span>
+<span>str</span> <span class="text_8">(</span> <span>whasher0</span>
+<span class="text_8">.</span> <span>hexdigest</span> <span
+class="text_8">())+</span> <span class="text_10">"\n"</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">print</span> <span class="text_8">(</span>
+<span>randomkey3</span> <span class="text_8">+</span> <span
+class="text_10">" + "</span> <span class="text_8">+</span>
+<span>str</span> <span class="text_8">(</span> <span>whasher3</span>
+<span class="text_8">.</span> <span>hexdigest</span> <span
+class="text_8">())+</span> <span class="text_10">"\n"</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">print</span> <span class="text_8">(</span>
+<span>randomkey1</span> <span class="text_8">+</span> <span
+class="text_10">" + "</span> <span class="text_8">+</span>
+<span>str</span> <span class="text_8">(</span> <span>whasher1</span>
+<span class="text_8">.</span> <span>hexdigest</span> <span
+class="text_8">())+</span> <span class="text_10">"\n"</span> <span
+class="text_8">)</span></p>
+<p><span>fileb</span> <span class="text_8">.</span> <span>write</span>
+<span class="text_8">(</span> <span>randomkey0</span> <span
+class="text_8">+</span> <span class="text_10">" + "</span> <span
+class="text_8">+</span> <span>str</span> <span class="text_8">(</span>
+<span>whasher0</span> <span class="text_8">.</span>
+<span>hexdigest</span> <span class="text_8">())+</span> <span
+class="text_10">"\n"</span> <span class="text_8">)</span></p>
+<p><span>fileb</span> <span class="text_8">.</span> <span>write</span>
+<span class="text_8">(</span> <span>randomkey3</span> <span
+class="text_8">+</span> <span class="text_10">" + "</span> <span
+class="text_8">+</span> <span>str</span> <span class="text_8">(</span>
+<span>whasher3</span> <span class="text_8">.</span>
+<span>hexdigest</span> <span class="text_8">())+</span> <span
+class="text_10">"\n"</span> <span class="text_8">)</span></p>
+<p><span>fileb</span> <span class="text_8">.</span> <span>write</span>
+<span class="text_8">(</span> <span>randomkey1</span> <span
+class="text_8">+</span> <span class="text_10">" + "</span> <span
+class="text_8">+</span> <span>str</span> <span class="text_8">(</span>
+<span>whasher1</span> <span class="text_8">.</span>
+<span>hexdigest</span> <span class="text_8">())+</span> <span
+class="text_10">"\n"</span> <span class="text_8">)</span></p>
+<p><span>jid</span> <span class="text_8">=</span> <span>cloud</span>
+<span class="text_8">.</span> <span>call</span> <span
+class="text_8">(</span> <span>randomword</span> <span
+class="text_8">)</span> <span class="text_9">#square(3) evaluated on
+PiCloud</span></p>
+<p><span>cloud</span> <span class="text_8">.</span> <span>result</span>
+<span class="text_8">(</span> <span>jid</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">print</span> <span class="text_8">(</span> <span
+class="text_10">'Value added to cloud'</span> <span
+class="text_8">)</span></p>
+<p><span class="text_7">print</span> <span class="text_8">(</span> <span
+class="text_10">'Password added'</span> <span
+class="text_8">)</span></p>
+<p><span>mainroutine</span> <span class="text_8">()</span></p>
+</div>
+<h3 class="block_18">Output</h3>
+<p>This code will produce the following output −</p>
+<p><img src="OEBPS/Image00034.jpg" class="calibre4" alt="Image" /></p>
+<p>The passwords are stored in the text files, which is visible, as
+shown in the following screenshot.</p>
+<p><img src="OEBPS/Image00035.jpg" class="calibre4" alt="Image" /></p>

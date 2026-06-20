@@ -1,0 +1,3769 @@
+- fmt: " ![](cover.jpeg)\n\nCopyright © All rights reserved\n\nNo part of this book\
+    \ may be reproduced, or stored in a retrieval system, or transmitted in any form\
+    \ or by any means, electronic, mechanical, photocopying, recording, or otherwise,\
+    \ without express written permission of the publisher.\n\nI would like to dedicate\
+    \ the book to the students who will be using it. I wish you future career success\
+    \ and hope you never stop learning.\n\n## TABLE OF CONTENT\n\n[Python Forensics\
+    \ - Introduction](#text00003.html_id_Toc67734007)\n\n[Python Forensics - Installation\
+    \ of Python](#text00004.html_id_Toc67734008)\n\n[Python Forensics - Overview of\
+    \ Python](#text00005.html_id_Toc67734009)\n\n[Python Forensics - Basic Forensic\
+    \ Application](#text00006.html_id_Toc67734010)\n\n[Python Forensics - Hash Function](#text00007.html_id_Toc67734011)\n\
+    \n[Python Forensics - Cracking an Encryption](#text00008.html_id_Toc67734012)\n\
+    \n[Python Forensics - Virtualization](#text00009.html_id_Toc67734013)\n\n[Python\
+    \ Forensics - Network Forensics](#text00010.html_id_Toc67734014)\n\n[Python Forensics\
+    \ - Python Modules](#text00011.html_id_Toc67734015)\n\n[Python Forensics - Dshell\
+    \ and Scapy](#text00011.html_id_Toc67734016)\n\n[Python Forensics - Searching](#text00012.html_id_Toc67734017)\n\
+    \n[Python Forensics - Indexing](#text00013.html_id_Toc67734018)\n\n[Python Forensics\
+    \ - Python Imaging Library](#text00014.html_id_Toc67734019)\n\n[Python Forensics\
+    \ - Mobile Forensics](#text00015.html_id_Toc67734020)\n\n[Python Forensics - Network\
+    \ Time Protocol](#text00016.html_id_Toc67734021)\n\n[Python Forensics - Multiprocessing\
+    \ Support](#text00017.html_id_Toc67734022)\n\n[Python Forensics - Memory and Forensics](#text00018.html_id_Toc67734023)\n\
+    \n[Python Forensics in Linux](#text00019.html_id_Toc67734024)\n\n[Python Forensics\
+    \ - Indicators of Compromise](#text00020.html_id_Toc67734025)\n\n[Python Forensics\
+    \ - Implementation of Cloud](#text00021.html_id_Toc67734026)\n\n# Python Forensics\
+    \ - Introduction\n\nPython is a general-purpose programming language with easy,\
+    \ readable code that can be easily understood by both professional developers\
+    \ as well as novice programmers. Python comprises of many useful libraries that\
+    \ can be used with any stack framework. Many laboratories rely on Python to build\
+    \ basic models for predictions and to run experiments. It also helps to control\
+    \ critical operational systems.\n\nPython has built-in capabilities to support\
+    \ digital investigation and protect the integrity of evidence during an investigation.\
+    \ In this tutorial, we will explain the fundamental concepts of applying Python\
+    \ in digital or computation forensics.\n\n## What is Computational Forensics?\n\
+    \nComputational Forensics is an emerging research domain. It deals with solving\
+    \ forensic problems using digital methods. It uses computational science to study\
+    \ digital evidence.\n\nComputation Forensics includes a broad range of subjects\
+    \ which has objects, substances, and processes investigated, mainly based on pattern\
+    \ evidence, such as toolmarks, fingerprints, shoeprints, documents etc., and also\
+    \ includes physiological and behavioral patterns, DNA, and digital evidence at\
+    \ crime scenes.\n\nThe following diagram shows the broad range of subjects covered\
+    \ under Computational Forensics.\n\n![Image](OEBPS/Image00000.gif)\n\nComputational\
+    \ forensics is implemented with the help of some algorithms. These algorithms\
+    \ are used for signal and image processing, computer vision and graphics. It also\
+    \ includes data mining, machine learning, and robotics.\n\nComputational forensics\
+    \ involves diverse digital methods. The best solution to ease all digital methods\
+    \ in forensics is to use a general-purpose programming language like Python.\n\
+    \n# Python Forensics - Installation of Python\n\nAs we need Python for all the\
+    \ activities of computational forensics, let us move step by step and understand\
+    \ how to install it.\n\n**Step 1** − Go to `https://www.python.org/downloads/`\
+    \ and download the installation files of Python according to the Operating System\
+    \ you have on your system.\n\n![Image](OEBPS/Image00001.jpg)\n\n**Step 2** − After\
+    \ downloading the package/installer, click on the exe file to start the installation\
+    \ process.\n\n![Image](OEBPS/Image00002.jpg)\n\nYou will get to see the following\
+    \ screen after the installation is complete.\n\n Portugal\n\n![Image](OEBPS/Image00003.jpg)\n\
+    \n**Step 3** − The next step is to set the environment variables of Python in\
+    \ your system.\n\n![Image](OEBPS/Image00004.jpg)\n\n**Step 4** − Once the environment\
+    \ variables are set, type the command `python` on the command prompt to verify\
+    \ whether the installation was successful orubin not.\n\nIf the installation was\
+    \ successful, then you will get the following output on the console.\n\n![Image](OEBPS/Image00005.jpg)\n\
+    \n# Python Forensics - Overview of Python\n\nThe codes written in Python look\
+    \ quite similar to the codes written in other conventional programming languages\
+    \ such as C or Pascal. It is also said that the syntax of Python is heavily borrowed\
+    \ from C. This includes many of the Python keywords which are similar to C language.\n\
+    \nPython includes conditional and looping statements, which can be used to extract\
+    \ the data accurately for forensics. For flow control, it provides `if/else`,\
+    \ `while`, and a high-level `for` statement that loops over any \"iterable\" object.\n\
+    \n```\nif a < b :\n    max = b\nelse :\n    max = a\n```\n\nThe major area where\
+    \ Python differs from other programming languages is in its use of `dynamic typing`.\
+    \ It uses variable names that refer to objects. These variables need not be declared.\n\
+    \n## Data Types\n\nPython includes a set of built-in data types such as strings,\
+    \ Boolean, numbers, etc. There are also immutable types, which means the values\
+    \ which cannot be changed during the execution.\n\nPython also has compound built-in\
+    \ data types that includes `tuples` which are immutable arrays, `lists`, and `dictionaries`\
+    \ which are hash tables. All of them are used in digital forensics to store values\
+    \ while gathering evidence.\n\n## Third-party Modules and Packages\n\nPython supports\
+    \ groups of modules and/or packages which are also called `third-party modules`\
+    \ (related code grouped together in a single source file) used for organizing\
+    \ programs.\n\nPython includes an extensive standard library, which is one of\
+    \ the main reasons for its popularity in computational forensics.\n\n## Life Cycle\
+    \ of Python Code\n\n* At first, when you execute a Python code, the interpreter\
+    \ checks the code for syntax errors. If the interpreter discovers any syntax errors,\
+    \ then they are displayed immediately as error messages.\n\n* If there are no\
+    \ syntax errors, then the code is compiled to produce a `bytecode` and sent to\
+    \ PVM (Python Virtual Machine).\n\n* The PVM checks the bytecode for any runtime\
+    \ or logical errors. In case the PVM finds any runtime errors, then they are reported\
+    \ immediately as error messages.\n\n* If the bytecode is error-free, then the\
+    \ code gets processed and you get its output.\n\nThe following illustration shows\
+    \ in a graphical manner how the Python code is first interpreted to produce a\
+    \ bytecode and how the bytecode gets processed by the PVM to produce the output.\n\
+    \n![Image](OEBPS/Image00006.gif)\n\n# Python Forensics - Basic Forensic Application\n\
+    \nFor creating an application as per the Forensic guidelines, it is important\
+    \ to understand and follow its naming conventions and patterns.\n\n## Naming Conventions\n\
+    \nDuring the development of Python forensics applications, the rules and conventions\
+    \ to be followed are described in the following table.\n\n| Constants | Uppercase\
+    \ with underscore separation | `HIGH_TEMPERATURE` |\n| Local variable name | Lowercase\
+    \ with bumpy caps (underscores are optional) | `currentTemperature` |\n| Global\
+    \ variable name | Prefix gl lowercase with bumpy caps (underscores are optional)\
+    \ | `gl_maximumRecordedTemperature` |\n| Functions name | Uppercase with bumpy\
+    \ caps (underscores optional) with active voice | `ConvertFarenheitToCentigrade(...)`\
+    \ |\n| Object name | Prefix ob_ lowercase with bumpy caps | `ob_myTempRecorder`\
+    \ |"
+  raw: '
+
+
+    ![](cover.jpeg)
+
+
+    Copyright © All rights reserved
+
+
+    No part of this book may be reproduced, or stored in a retrieval system, or transmitted
+    in any form or by any means, electronic, mechanical, photocopying, recording,
+    or otherwise, without express written permission of the publisher.
+
+
+    I would like to dedicate the book to the students who will be using it. I wish
+    you future career success and hope you never stop learning.
+
+
+    TABLE OF CONTENT
+
+
+    [Python Forensics - Introduction](#text00003.html_id_Toc67734007)
+
+
+    [Python Forensics - Installation of Python](#text00004.html_id_Toc67734008)
+
+
+    [Python Forensics - Overview of Python](#text00005.html_id_Toc67734009)
+
+
+    [Python Forensics - Basic Forensic Application](#text00006.html_id_Toc67734010)
+
+
+    [Python Forensics - Hash Function](#text00007.html_id_Toc67734011)
+
+
+    [Python Forensics - Cracking an Encryption](#text00008.html_id_Toc67734012)
+
+
+    [Python Forensics - Virtualization](#text00009.html_id_Toc67734013)
+
+
+    [Python Forensics - Network Forensics](#text00010.html_id_Toc67734014)
+
+
+    [Python Forensics - Python Modules](#text00011.html_id_Toc67734015)
+
+
+    [Python Forensics - Dshell and Scapy](#text00011.html_id_Toc67734016)
+
+
+    [Python Forensics - Searching](#text00012.html_id_Toc67734017)
+
+
+    [Python Forensics - Indexing](#text00013.html_id_Toc67734018)
+
+
+    [Python Forensics - Python Imaging Library](#text00014.html_id_Toc67734019)
+
+
+    [Python Forensics - Mobile Forensics](#text00015.html_id_Toc67734020)
+
+
+    [Python Forensics - Network Time Protocol](#text00016.html_id_Toc67734021)
+
+
+    [Python Forensics - Multiprocessing Support](#text00017.html_id_Toc67734022)
+
+
+    [Python Forensics - Memory and Forensics](#text00018.html_id_Toc67734023)
+
+
+    [Python Forensics in Linux](#text00019.html_id_Toc67734024)
+
+
+    [Python Forensics - Indicators of Compromise](#text00020.html_id_Toc67734025)
+
+
+    [Python Forensics - Implementation of Cloud](#text00021.html_id_Toc67734026)
+
+
+    # Python Forensics - Introduction
+
+
+    Python is a general-purpose programming language with easy, readable code that
+    can be easily understood by both professional developers as well as novice programmers.
+    Python comprises of many useful libraries that can be used with any stack framework.
+    Many laboratories rely on Python to build basic models for predictions and to
+    run experiments. It also helps to control critical operational systems.
+
+
+    Python has built-in capabilities to support digital investigation and protect
+    the integrity of evidence during an investigation. In this tutorial, we will explain
+    the fundamental concepts of applying Python in digital or computation forensics.
+
+
+    ## What is Computational Forensics?
+
+
+    Computational Forensics is an emerging research domain. It deals with solving
+    forensic problems using digital methods. It uses computational science to study
+    digital evidence.
+
+
+    Computation Forensics includes a broad range of subjects which has objects, substances,
+    and processes investigated, mainly based on pattern evidence, such as toolmarks,
+    fingerprints, shoeprints, documents etc., and also includes physiological and
+    behavioral patterns, DNA, and digital evidence at crime scenes.
+
+
+    The following diagram shows the broad range of subjects covered under Computational
+    Forensics.
+
+
+    ![Image](OEBPS/Image00000.gif)
+
+
+    Computational forensics is implemented with the help of some algorithms. These
+    algorithms are used for signal and image processing, computer vision and graphics.
+    It also includes data mining, machine learning, and robotics.
+
+
+    Computational forensics involves diverse digital methods. The best solution to
+    ease all digital methods in forensics is to use a general-purpose programming
+    language like Python.
+
+
+    # Python Forensics - Installation of Python
+
+
+    As we need Python for all the activities of computational forensics, let us move
+    step by step and understand how to install it.
+
+
+    **Step 1**  − Go to **https://www.python.org/downloads/**  and download the installation
+    files of Python according to the Operating System you have on your system.
+
+
+    ![Image](OEBPS/Image00001.jpg)
+
+
+    **Step 2**  − After downloading the package/installer, click on the exe file to
+    start the installation process.
+
+
+    ![Image](OEBPS/Image00002.jpg)
+
+
+    You will get to see the following screen after the installation is complete.
+
+
+    ![Image](OEBPS/Image00003.jpg)
+
+
+    **Step 3**  − The next step is to set the environment variables of Python in your
+    system.
+
+
+    ![Image](OEBPS/Image00004.jpg)
+
+
+    **Step 4**  − Once the environment variables are set, type the command "python"
+    on the command prompt to verify whether the installation was successful or not.
+
+
+    If the installation was successful, then you will get the following output on
+    the console.
+
+
+    ![Image](OEBPS/Image00005.jpg)
+
+
+    # Python Forensics - Overview of Python
+
+
+    The codes written in Python look quite similar to the codes written in other conventional
+    programming languages such as C or Pascal. It is also said that the syntax of
+    Python is heavily borrowed from C. This includes many of the Python keywords which
+    are similar to C language.
+
+
+    Python includes conditional and looping statements, which can be used to extract
+    the data accurately for forensics. For flow control, it provides **if/else** , **while**
+    , and a high-level **for**  statement that loops over any "iterable" object.
+
+
+    if a < b :
+
+
+    max = b
+
+
+    else :
+
+
+    max = a
+
+
+    The major area where Python differs from other programming languages is in its
+    use of **dynamic typing** . It uses variable names that refer to objects. These
+    variables need not be declared.
+
+
+    ## Data Types
+
+
+    Python includes a set of built-in data types such as strings, Boolean, numbers,
+    etc. There are also immutable types, which means the values which cannot be changed
+    during the execution.
+
+
+    Python also has compound built-in data types that includes **tuples**  which are
+    immutable arrays, **lists** , and **dictionaries**  which are hash tables. All
+    of them are used in digital forensics to store values while gathering evidence.
+
+
+    ## Third-party Modules and Packages
+
+
+    Python supports groups of modules and/or packages which are also called **third-party
+    modules**  (related code grouped together in a single source file) used for organizing
+    programs.
+
+
+    Python includes an extensive standard library, which is one of the main reasons
+    for its popularity in computational forensics.
+
+
+    ## Life Cycle of Python Code
+
+
+    *   At first, when you execute a Python code, the interpreter checks the code
+    for syntax errors. If the interpreter discovers any syntax errors, then they are
+    displayed immediately as error messages.
+
+
+    *   If there are no syntax errors, then the code is compiled to produce a **bytecode**
+     and sent to PVM (Python Virtual Machine).
+
+
+    *   The PVM checks the bytecode for any runtime or logical errors. In case the
+    PVM finds any runtime errors, then they are reported immediately as error messages.
+
+
+    *   If the bytecode is error-free, then the code gets processed and you get its
+    output.
+
+
+    The following illustration shows in a graphical manner how the Python code is
+    first interpreted to produce a bytecode and how the bytecode gets processed by
+    the PVM to produce the output.
+
+
+    ![Image](OEBPS/Image00006.gif)
+
+
+    # Python Forensics - Basic Forensic Application
+
+
+    For creating an application as per the Forensic guidelines, it is important to
+    understand and follow its naming conventions and patterns.
+
+
+    ## Naming Conventions
+
+
+    During the development of Python forensics applications, the rules and conventions
+    to be followed are described in the following table.
+
+
+    | Constants | Uppercase with underscore separation | HIGH_TEMPERATURE |
+
+
+    | Local variable name | Lowercase with bumpy caps (underscores are optional) |
+    currentTemperature |
+
+
+    | Global variable name | Prefix gl lowercase with bumpy caps (underscores are
+    optional) | gl_maximumRecordedTemperature |
+
+
+    | Functions name | Uppercase with bumpy caps (underscores optional) with active
+    voice | ConvertFarenheitToCentigrade(...) |
+
+
+    | Object name | Prefix ob_ lowercase with bumpy caps | ob_myTempRecorder |'
+  trans: " \n ![](img/cover.jpeg)\n\n版权所有 © 保留所有权利\n\n未经出版商明确书面许可，本书的任何部分不得以任何形式或任何方式复制、存储于检索系统中，或以电子、机械、影印、录音或其他方式传播。\n\
+    \n谨以此书献给即将使用它的学生们。祝你们未来事业成功，希望你们永远不要停止学习。\n\n## 目录\n\nPython 取证 - 简介\n\nPython\
+    \ 取证 - Python 的安装\n\nPython 取证 - Python 概述\n\nPython 取证 - 基础取证应用\n\nPython 取证\
+    \ - 哈希函数\n\nPython 取证 - 破解加密\n\nPython 取证 - 虚拟化\n\nPython 取证 - 网络取证\n\nPython\
+    \ 取证 - Python 模块\n\nPython 取证 - Dshell 和 Scapy\n\nPython 取证 - 搜索\n\nPython 取证\
+    \ - 索引\n\nPython 取证 - Python 图像库\n\nPython 取证 - 移动取证\n\nPython 取证 - 网络时间协议\n\n\
+    Python 取证 - 多进程支持\n\nPython 取证 - 内存与取证\n\nLinux 中的 Python 取证\n\nPython 取证 - 入侵指标\n\
+    \nPython 取证 - 云的实施\n\n# Python 取证 - 简介\n\nPython 是一种通用编程语言，具有简洁、易读的代码，专业开发人员和新手程序员都能轻松理解。Python\
+    \ 包含许多有用的库，可与任何堆栈框架一起使用。许多实验室依靠 Python 来构建预测的基本模型并运行实验。它还有助于控制关键的操作系统。\n\nPython\
+    \ 具有内置功能来支持数字调查，并在调查过程中保护证据的完整性。在本教程中，我们将解释在数字或计算取证中应用 Python 的基本概念。\n\n## 什么是计算取证？\n\
+    \n计算取证是一个新兴的研究领域。它涉及使用数字方法解决取证问题。它利用计算科学来研究数字证据。\n\n计算取证涵盖广泛的学科，其研究对象、物质和过程主要基于模式证据，如工具痕迹、指纹、鞋印、文件等，还包括犯罪现场的生理和行为模式、DNA\
+    \ 和数字证据。\n\n下图展示了计算取证所涵盖的广泛学科范围。\n\n![Image](img/Image00000.gif)\n\n计算取证借助一些算法来实现。这些算法用于信号和图像处理、计算机视觉和图形学。它还包括数据挖掘、机器人和机器人技术。\n\
+    \n计算取证涉及多种数字方法。在取证中整合所有数字方法的最佳解决方案是使用像 Python 这样的通用编程语言。\n\n# Python 取证 - Python\
+    \ 的安装\n\n由于我们在计算取证的所有活动中都需要 Python，让我们逐步了解如何安装它。\n\n**步骤 1** − 访问 `https://www.python.org/downloads/`，根据您系统上的操作系统下载\
+    \ Python 的安装文件。\n\n![Image](img/Image00001.jpg)\n\n**步骤 2** − 下载包/安装程序后，点击 exe\
+    \ 文件开始安装过程。\n\n![Image](img/Image00002.jpg)\n\n安装完成后，您将看到以下屏幕。\n\n Portugal\n\n\
+    ![Image](img/Image00003.jpg)\n\n**步骤 3** − 下一步是在您的系统中设置 Python 的环境变量。\n\n![Image](img/Image00004.jpg)\n\
+    \n**步骤 4** − 设置好环境变量后，在命令提示符中输入命令 `python`，以验证安装是否成功。\n\n如果安装成功，您将在控制台上看到以下输出。\n\
+    \n![Image](img/Image00005.jpg)\n\n# Python 取证 - Python 概述\n\n用 Python 编写的代码看起来与用\
+    \ C 或 Pascal 等其他传统编程语言编写的代码非常相似。据说 Python 的语法大量借鉴了 C 语言。这包括许多与 C 语言相似的 Python\
+    \ 关键字。\n\nPython 包含条件和循环语句，可用于准确提取取证数据。对于流程控制，它提供了 `if/else`、`while` 以及高级的 `for`\
+    \ 语句，可以遍历任何\"可迭代\"对象。\n\n```\nif a < b :\n    max = b\nelse :\n    max = a\n```\n\
+    \nPython 与其他编程语言的主要区别在于其使用**动态类型**。它使用引用对象的变量名。这些变量无需声明。\n\n## 数据类型\n\nPython\
+    \ 包含一组内置数据类型，如字符串、布尔值、数字等。还有不可变类型，即执行期间不能更改的值。\n\nPython 还有复合内置数据类型，包括不可变数组 `tuples`（元组）、`lists`（列表）和作为哈希表的\
+    \ `dictionaries`（字典）。它们都用于数字取证中，在收集证据时存储值。\n\n## 第三方模块和包\n\nPython 支持模块和/或包组，也称为**第三方模块**（相关代码分组在单个源文件中），用于组织程序。\n\
+    \nPython 包含广泛的标准库，这是其在计算取证中流行的主要原因之一。\n\n## Python 代码的生命周期\n\n* 首先，当您执行 Python\
+    \ 代码时，解释器会检查代码中的语法错误。如果解释器发现任何语法错误，则会立即显示为错误消息。\n\n* 如果没有语法错误，则代码被编译生成**字节码**，并发送到\
+    \ PVM（Python 虚拟机）。\n\n* PVM 检查字节码中的任何运行时或逻辑错误。如果 PVM 发现任何运行时错误，则会立即报告为错误消息。\n\n\
+    * 如果字节码没有错误，则代码被处理，您将获得其输出。\n\n下图以图形方式展示了 Python 代码如何首先被解释以生成字节码，以及字节码如何被 PVM\
+    \ 处理以产生输出。\n\n![Image](img/Image00006.gif)\n\n# Python 取证 - 基础取证应用\n\n要按照取证指南创建应用程序，重要的是理解并遵循其命名约定和模式。\n\
+    \n## 命名约定\n\n在开发 Python 取证应用程序期间，需要遵循的规则和约定如下表所示。\n\n| 常量 | 大写，下划线分隔 | `HIGH_TEMPERATURE`\
+    \ |\n| 局部变量名 | 小写，驼峰式（下划线可选） | `currentTemperature` |\n| 全局变量名 | 前缀 gl 小写，驼峰式（下划线可选）\
+    \ | `gl_maximumRecordedTemperature` |\n| 函数名 | 大写，驼峰式（下划线可选），主动语态 | `ConvertFarenheitToCentigrade(...)`\
+    \ |\n| 对象名 | 前缀 ob_ 小写，驼峰式 | `ob_myTempRecorder` |\n"
+- fmt: ' | Module | An underscore followed by lowercase with bumpy caps | `_tempRecorder`
+    |
+
+
+    | Class names | Prefix `class_` then bumpy caps and keep brief | `class_TempSystem`
+    |
+
+
+    Let us take a scenario to understand the importance of naming conventions in Computational
+    Forensics. Suppose we have a hashing algorithm that is normally used for encrypting
+    data. The one-way hashing algorithm takes input as a stream of binary data; this
+    could be a password, a file, binary data, or any digital data. The hashing algorithm
+    then produces a **message digest** (`md`) with respect to the data received in
+    the input.
+
+
+    It is practically impossible to create a new binary input that will generate a
+    given message digest. Even a single bit of the binary input data, if changed,
+    will generate a unique message, which is different than the previous one.
+
+
+    ### Example
+
+
+    Take a look at the following sample program which follows the above-mentioned
+    conventions.
+
+
+    ```
+
+    import sys , string , md5 # necessary libraries
+
+
+    print "Please enter your full name"
+
+
+    line = sys . stdin . readline ()
+
+
+    line = line . rstrip ()
+
+
+    md5_object = md5 . new ()
+
+
+    md5_object . update ( line )
+
+
+    print md5_object . hexdigest () # Prints the output as per the hashing algorithm
+    i.e. md5
+
+
+    exit
+
+    ```
+
+
+    The above program produces the following output.
+
+
+    ![Image](OEBPS/Image00007.jpg)
+
+
+    In this program, the Python script accepts the input (your full name) and converts
+    it as per the `md5` hashing algorithm. It encrypts the data and secures the information,
+    if required. As per forensic guidelines, the name of evidences or any other proofs
+    can be secured in this pattern.
+
+
+    # Python Forensics - Hash Function
+
+
+    A **hash function** is defined as the function that maps on a large amount of
+    data to a fixed value with a specified length. This function ensures that the
+    same input results in the same output, which is actually defined as a hash sum.
+    Hash sum includes a characteristic with specific information.
+
+
+    This function is practically impossible to revert. Thus, any third party attack
+    like brute force attack is practically impossible. Also, this kind of algorithm
+    is called **one-way cryptographic algorithm**.
+
+
+    An ideal cryptographic hash function has four main properties −
+
+
+    * It must be easy to compute the hash value for any given input.
+
+    * It must be infeasible to generate the original input from its hash.
+
+    * It must be infeasible to modify the input without changing the hash.
+
+    * It must be infeasible to find two different inputs with the same hash.
+
+
+    ## Example
+
+
+    Consider the following example which helps in matching passwords using characters
+    in hexadecimal format.
+
+
+    ```
+
+    import uuid
+
+
+    import hashlib
+
+
+    def hash_password ( password ):
+
+
+    # userid is used to generate a random number
+
+
+    salt = uuid . uuid4 (). hex #salt is stored in hexadecimal value
+
+
+    return hashlib . sha256 ( salt . encode () + password . encode ()). hexdigest
+    () + '':'' + salt
+
+
+    def check_password ( hashed_password , user_password ):
+
+
+    # hexdigest is used as an algorithm for storing passwords
+
+
+    password , salt = hashed_password . split ( '':'' )
+
+
+    return password == hashlib . sha256 ( salt . encode ()
+
+
+    + user_password . encode ()). hexdigest ()
+
+
+    new_pass = raw_input ( ''Please enter required password '' )
+
+
+    hashed_password = hash_password ( new_pass )
+
+
+    print ( ''The string to store in the db is: '' + hashed_password )
+
+
+    old_pass = raw_input ( ''Re-enter new password '' )
+
+
+    if check_password ( hashed_password , old_pass ):
+
+
+    print ( ''Yuppie!! You entered the right password'' )
+
+
+    else :
+
+
+    print ( ''Oops! I am sorry but the password does not match'' )
+
+    ```
+
+
+    ## Flowchart
+
+
+    We have explained the logic of this program with the help of the following flowchart
+    −
+
+
+    ![Image](OEBPS/Image00008.gif)
+
+
+    ## Output
+
+
+    Our code will produce the following output −
+
+
+    ![Image](OEBPS/Image00009.jpg)
+
+
+    The password entered twice matches with the hash function. This ensures that the
+    password entered twice is accurate, which helps in gathering useful data and save
+    them in an encrypted format.
+
+
+    # Python Forensics - Cracking an Encryption
+
+
+    In this chapter, we will learn about cracking a text data fetched during analysis
+    and evidence.
+
+
+    A plain text in cryptography is some normal readable text, such as a message.
+    A cipher text, on另一方面, is the output of an encryption algorithm fetched after
+    you enter plain text.
+
+
+    Simple algorithm of how we turn a plain text message into a cipher text is the
+    Caesar cipher, invented by Julius Caesar to keep the plain text secret from his
+    enemies. This cipher involves shifting every letter in the message "forward" by
+    three places in the alphabet.
+
+
+    Following is a demo illustration.
+
+
+    ```
+
+    a → D
+
+
+    b → E
+
+
+    c → F
+
+
+    ....
+
+
+    w → Z
+
+
+    x → A
+
+
+    y → B
+
+
+    z → C
+
+    ```
+
+
+    ## Example
+
+
+    A message entered when you run a Python script gives all the possibilities of
+    characters, which is used for pattern evidence.
+
+
+    The types of pattern evidences used are as follows −
+
+
+    * Tire Tracks and Marks
+
+    * Impressions
+
+    * Fingerprints
+
+
+    Every biometric data comprises of vector data, which we need to crack to gather
+    full-proof evidence.
+
+
+    The following Python code shows how you can produce a cipher text from plain text
+    −
+
+
+    ```
+
+    import sys
+
+
+    def decrypt ( k , cipher ):
+
+
+    plaintext = ''''
+
+
+    for each in cipher :
+
+
+    p = ( ord ( each )- k ) % 126
+
+
+    if p < 32 :
+
+
+    p += 95
+
+
+    plaintext += chr ( p )
+
+
+    print plaintext
+
+
+    def main ( argv ):
+
+
+    if ( len ( sys . argv ) != 1 ):
+
+
+    sys . exit ( ''Usage: cracking.py'' )
+
+
+    cipher = raw_input ( ''Enter message: '' )
+
+
+    for i in range ( 1 , 95 , 1 ):
+
+
+    decrypt ( i , cipher )
+
+
+    if __name__ == "__main__" :
+
+
+    main ( sys . argv [ 1 :])
+
+    ```
+
+
+    ## Output
+
+
+    Now, check the output of this code. When we enter a simple text "Radhika", the
+    program will produce the following cipher text.
+
+
+    ![Image](OEBPS/Image00010.jpg)
+
+
+    # Python Forensics - Virtualization
+
+
+    **Virtualization** is the process of emulating IT systems such as servers, workstations,
+    networks, and storage. It is nothing but the creation of a virtual rather than
+    actual version of any operating system, a server, a storage device or network
+    processes.
+
+
+    The main component which helps in emulation of virtual hardware is defined as
+    a **hyper-visor**.
+
+
+    The following figure explains the two main types of system virtualization used.
+
+
+    ![Image](OEBPS/Image00011.gif)
+
+
+    Virtualization has been used in computational forensics in a number of ways. It
+    helps the analyst in such a way that the workstation can be used in a validated
+    state for each investigation. Data recovery is possible by attaching the `dd`
+    image of a drive as a secondary drive on a virtual machine particularly. The same
+    machine can be used as a recovery software to gather the evidences.
+
+
+    The following example helps in understanding the creation of a virtual machine
+    with the help of Python programming language.
+
+
+    **Step 1** − Let the virtual machine be named `''dummy1''`.
+
+
+    Every virtual machine must have 512 MB of memory in minimum capacity, expressed
+    in bytes.
+
+
+    ```
+
+    vm_memory = 512 * 1024 * 1024
+
+    ```
+
+
+    **Step 2** − The virtual machine must be attached to the default cluster, which
+    has been calculated.
+
+
+    ```
+
+    vm_cluster = api . clusters . get ( name = "Default" )
+
+    ```
+
+
+    **Step 3** − The virtual machine must boot from the virtual hard disk drive.
+
+
+    ```
+
+    vm_os = params . OperatingSystem ( boot = [ params . Boot ( dev = "hd" )])
+
+    ```
+
+
+    All the options are combined into a virtual machine parameter object, before using
+    the add method of the vms collection to the virtual machine.
+
+
+    ## Example
+
+
+    Following is the complete Python script for adding a virtual machine.
+
+
+    ```
+
+    from ovirtsdk . api import API #importing API library
+
+
+    from ovirtsdk . xml import params
+
+
+    try : #Api credentials is required for virtual machine
+
+
+    api = API ( url = "https://HOST" ,
+
+
+    username = "Radhika" ,
+
+
+    password = "a@123" ,
+
+
+    ca_file = "ca.crt" )
+
+
+    vm_name = "dummy1"
+
+
+    vm_memory = 512 * 1024 * 1024 #calculating the memory in bytes
+
+
+    vm_cluster = api . clusters . get ( name = "Default" )
+
+
+    vm_template = api . templates . get ( name = "Blank" )
+
+
+    #assigning the parameters to operating system
+
+
+    vm_os = params . OperatingSystem ( boot = [ params . Boot ( dev = "hd" )])
+
+    ```'
+  raw: '| Module | An underscore followed by lowercase with bumpy caps | _tempRecorder
+    |
+
+
+    | Class names | Prefix class_ then bumpy caps and keep brief | class_TempSystem
+    |
+
+
+    Let us take a scenario to understand the importance of naming conventions in Computational
+    Forensics. Suppose we have a hashing algorithm that is normally used for encrypting
+    data. The one-way hashing algorithm takes input as a stream of binary data; this
+    could be a password, a file, binary data, or any digital data. The hashing algorithm
+    then produces a **message digest**  (md) with respect to the data received in
+    the input.
+
+
+    It is practically impossible to create a new binary input that will generate a
+    given message digest. Even a single bit of the binary input data, if changed,
+    will generate a unique message, which is different than the previous one.
+
+
+    ### Example
+
+
+    Take a look at the following sample program which follows the above-mentioned
+    conventions.
+
+
+    import sys , string , md5 # necessary libraries
+
+
+    print "Please enter your full name"
+
+
+    line = sys . stdin . readline ()
+
+
+    line = line . rstrip ()
+
+
+    md5_object = md5 . new ()
+
+
+    md5_object . update ( line )
+
+
+    print md5_object . hexdigest () # Prints the output as per the hashing algorithm
+    i.e. md5
+
+
+    exit
+
+
+    The above program produces the following output.
+
+
+    ![Image](OEBPS/Image00007.jpg)
+
+
+    In this program, the Python script accepts the input (your full name) and converts
+    it as per the md5 hashing algorithm. It encrypts the data and secures the information,
+    if required. As per forensic guidelines, the name of evidences or any other proofs
+    can be secured in this pattern.
+
+
+    # Python Forensics - Hash Function
+
+
+    A **hash function**  is defined as the function that maps on a large amount of
+    data to a fixed value with a specified length. This function ensures that the
+    same input results in the same output, which is actually defined as a hash sum.
+    Hash sum includes a characteristic with specific information.
+
+
+    This function is practically impossible to revert. Thus, any third party attack
+    like brute force attack is practically impossible. Also, this kind of algorithm
+    is called **one-way cryptographic algorithm** .
+
+
+    An ideal cryptographic hash function has four main properties −
+
+
+    *   It must be easy to compute the hash value for any given input.
+
+
+    *   It must be infeasible to generate the original input from its hash.
+
+
+    *   It must be infeasible to modify the input without changing the hash.
+
+
+    *   It must be infeasible to find two different inputs with the same hash.
+
+
+    ## Example
+
+
+    Consider the following example which helps in matching passwords using characters
+    in hexadecimal format.
+
+
+    import uuid
+
+
+    import hashlib
+
+
+    def hash_password ( password ):
+
+
+    # userid is used to generate a random number
+
+
+    salt = uuid . uuid4 (). hex #salt is stored in hexadecimal value
+
+
+    return hashlib . sha256 ( salt . encode () + password . encode ()). hexdigest
+    () + '':'' + salt
+
+
+    def check_password ( hashed_password , user_password ):
+
+
+    # hexdigest is used as an algorithm for storing passwords
+
+
+    password , salt = hashed_password . split ( '':'' )
+
+
+    return password == hashlib . sha256 ( salt . encode ()
+
+
+    + user_password . encode ()). hexdigest ()
+
+
+    new_pass = raw_input ( ''Please enter required password '' )
+
+
+    hashed_password = hash_password ( new_pass )
+
+
+    print ( ''The string to store in the db is: '' + hashed_password )
+
+
+    old_pass = raw_input ( ''Re-enter new password '' )
+
+
+    if check_password ( hashed_password , old_pass ):
+
+
+    print ( ''Yuppie!! You entered the right password'' )
+
+
+    else :
+
+
+    print ( ''Oops! I am sorry but the password does not match'' )
+
+
+    ## Flowchart
+
+
+    We have explained the logic of this program with the help of the following flowchart
+    −
+
+
+    ![Image](OEBPS/Image00008.gif)
+
+
+    ## Output
+
+
+    Our code will produce the following output −
+
+
+    ![Image](OEBPS/Image00009.jpg)
+
+
+    The password entered twice matches with the hash function. This ensures that the
+    password entered twice is accurate, which helps in gathering useful data and save
+    them in an encrypted format.
+
+
+    # Python Forensics - Cracking an Encryption
+
+
+    In this chapter, we will learn about cracking a text data fetched during analysis
+    and evidence.
+
+
+    A plain text in cryptography is some normal readable text, such as a message.
+    A cipher text, on the other hand, is the output of an encryption algorithm fetched
+    after you enter plain text.
+
+
+    Simple algorithm of how we turn a plain text message into a cipher text is the
+    Caesar cipher, invented by Julius Caesar to keep the plain text secret from his
+    enemies. This cipher involves shifting every letter in the message "forward" by
+    three places in the alphabet.
+
+
+    Following is a demo illustration.
+
+
+    a → D
+
+
+    b → E
+
+
+    c → F
+
+
+    ....
+
+
+    w → Z
+
+
+    x → A
+
+
+    y → B
+
+
+    z → C
+
+
+    ## Example
+
+
+    A message entered when you run a Python script gives all the possibilities of
+    characters, which is used for pattern evidence.
+
+
+    The types of pattern evidences used are as follows −
+
+
+    *   Tire Tracks and Marks
+
+
+    *   Impressions
+
+
+    *   Fingerprints
+
+
+    Every biometric data comprises of vector data, which we need to crack to gather
+    full-proof evidence.
+
+
+    The following Python code shows how you can produce a cipher text from plain text
+    −
+
+
+    import sys
+
+
+    def decrypt ( k , cipher ):
+
+
+    plaintext = ''''
+
+
+    for each in cipher :
+
+
+    p = ( ord ( each )- k ) % 126
+
+
+    if p < 32 :
+
+
+    p += 95
+
+
+    plaintext += chr ( p )
+
+
+    print plaintext
+
+
+    def main ( argv ):
+
+
+    if ( len ( sys . argv ) != 1 ):
+
+
+    sys . exit ( ''Usage: cracking.py'' )
+
+
+    cipher = raw_input ( ''Enter message: '' )
+
+
+    for i in range ( 1 , 95 , 1 ):
+
+
+    decrypt ( i , cipher )
+
+
+    if __name__ == "__main__" :
+
+
+    main ( sys . argv [ 1 :])
+
+
+    ## Output
+
+
+    Now, check the output of this code. When we enter a simple text "Radhika", the
+    program will produce the following cipher text.
+
+
+    ![Image](OEBPS/Image00010.jpg)
+
+
+    # Python Forensics - Virtualization
+
+
+    **Virtualization**  is the process of emulating IT systems such as servers, workstations,
+    networks, and storage. It is nothing but the creation of a virtual rather than
+    actual version of any operating system, a server, a storage device or network
+    processes.
+
+
+    The main component which helps in emulation of virtual hardware is defined as
+    a **hyper-visor** .
+
+
+    The following figure explains the two main types of system virtualization used.
+
+
+    ![Image](OEBPS/Image00011.gif)
+
+
+    Virtualization has been used in computational forensics in a number of ways. It
+    helps the analyst in such a way that the workstation can be used in a validated
+    state for each investigation. Data recovery is possible by attaching the dd image
+    of a drive as a secondary drive on a virtual machine particularly. The same machine
+    can be used as a recovery software to gather the evidences.
+
+
+    The following example helps in understanding the creation of a virtual machine
+    with the help of Python programming language.
+
+
+    **Step 1**  − Let the virtual machine be named ''dummy1''.
+
+
+    Every virtual machine must have 512 MB of memory in minimum capacity, expressed
+    in bytes.
+
+
+    vm_memory = 512 * 1024 * 1024
+
+
+    **Step 2**  − The virtual machine must be attached to the default cluster, which
+    has been calculated.
+
+
+    vm_cluster = api . clusters . get ( name = "Default" )
+
+
+    **Step 3**  − The virtual machine must boot from the virtual hard disk drive.
+
+
+    vm_os = params . OperatingSystem ( boot = [ params . Boot ( dev = "hd" )])
+
+
+    All the options are combined into a virtual machine parameter object, before using
+    the add method of the vms collection to the virtual machine.
+
+
+    ## Example
+
+
+    Following is the complete Python script for adding a virtual machine.
+
+
+    from ovirtsdk . api import API #importing API library
+
+
+    from ovirtsdk . xml import params
+
+
+    try : #Api credentials is required for virtual machine
+
+
+    api = API ( url = "https://HOST" ,
+
+
+    username = "Radhika" ,
+
+
+    password = "a@123" ,
+
+
+    ca_file = "ca.crt" )
+
+
+    vm_name = "dummy1"
+
+
+    vm_memory = 512 * 1024 * 1024 #calculating the memory in bytes
+
+
+    vm_cluster = api . clusters . get ( name = "Default" )
+
+
+    vm_template = api . templates . get ( name = "Blank" )
+
+
+    #assigning the parameters to operating system
+
+
+    vm_os = params . OperatingSystem ( boot = [ params . Boot ( dev = "hd" )])'
+  trans: " \n | 模块 | 下划线后跟小写字母和驼峰式命名 | `_tempRecorder` |\n\n| 类名 | 前缀 `class_` 然后接驼峰式命名，保持简洁\
+    \ | `class_TempSystem` |\n\n让我们通过一个场景来理解命名约定在计算取证中的重要性。假设我们有一个通常用于加密数据的哈希算法。这种单向哈希算法以二进制数据流作为输入；这可以是密码、文件、二进制数据或任何数字数据。哈希算法随后根据接收到的输入数据生成一个**消息摘要**（`md`）。\n\
+    \n实际上不可能创建一个新的二进制输入来生成给定的消息摘要。即使二进制输入数据中只有一位发生变化，也会生成一个与之前不同的唯一消息。\n\n### 示例\n\
+    \n请看下面这个遵循上述约定的示例程序。\n\n```\nimport sys , string , md5 # 必要的库\n\nprint \"Please\
+    \ enter your full name\"\n\nline = sys . stdin . readline ()\n\nline = line .\
+    \ rstrip ()\n\nmd5_object = md5 . new ()\n\nmd5_object . update ( line )\n\nprint\
+    \ md5_object . hexdigest () # 根据哈希算法即 md5 打印输出\n\nexit\n```\n\n上述程序产生以下输出。\n\n\
+    ![Image](img/Image00007.jpg)\n\n在这个程序中，Python 脚本接受输入（您的全名）并按照 `md5` 哈希算法进行转换。它对数据进行加密并在需要时保护信息。根据取证指南，证据或其他证明的名称可以通过这种方式进行保护。\n\
+    \n# Python 取证 - 哈希函数\n\n**哈希函数**被定义为将大量数据映射到具有指定长度的固定值的函数。该函数确保相同的输入产生相同的输出，这实际上被定义为哈希值。哈希值包含具有特定信息的特征。\n\
+    \n该函数实际上是不可逆的。因此，任何第三方攻击如暴力破解攻击实际上都是不可能的。此外，这种算法被称为**单向加密算法**。\n\n理想的加密哈希函数具有四个主要特性\
+    \ −\n\n* 对于任何给定输入，计算哈希值必须很容易。\n* 从其哈希值生成原始输入必须是不可行的。\n* 在不改变哈希值的情况下修改输入必须是不可行的。\n\
+    * 找到两个具有相同哈希值的不同输入必须是不可行的。\n\n## 示例\n\n考虑以下示例，它有助于使用十六进制格式的字符来匹配密码。\n\n```\nimport\
+    \ uuid\n\nimport hashlib\n\ndef hash_password ( password ):\n\n# userid 用于生成随机数\n\
+    \nsalt = uuid . uuid4 (). hex #salt 以十六进制值存储\n\nreturn hashlib . sha256 ( salt\
+    \ . encode () + password . encode ()). hexdigest () + ':' + salt\n\ndef check_password\
+    \ ( hashed_password , user_password ):\n\n# hexdigest 用作存储密码的算法\n\npassword ,\
+    \ salt = hashed_password . split ( ':' )\n\nreturn password == hashlib . sha256\
+    \ ( salt . encode ()\n\n+ user_password . encode ()). hexdigest ()\n\nnew_pass\
+    \ = raw_input ( 'Please enter required password ' )\n\nhashed_password = hash_password\
+    \ ( new_pass )\n\nprint ( 'The string to store in the db is: ' + hashed_password\
+    \ )\n\nold_pass = raw_input ( 'Re-enter new password ' )\n\nif check_password\
+    \ ( hashed_password , old_pass ):\n\nprint ( 'Yuppie!! You entered the right password'\
+    \ )\n\nelse :\n\nprint ( 'Oops! I am sorry but the password does not match' )\n\
+    ```\n\n## 流程图\n\n我们借助以下流程图解释了该程序的逻辑 −\n\n![Image](img/Image00008.gif)\n\n## 输出\n\
+    \n我们的代码将产生以下输出 −\n\n![Image](img/Image00009.jpg)\n\n两次输入的密码与哈希函数匹配。这确保了两次输入的密码是准确的，这有助于收集有用的数据并将其以加密格式保存。\n\
+    \n# Python 取证 - 破解加密\n\n在本章中，我们将学习如何破解在分析和取证过程中获取的文本数据。\n\n密码学中的明文是一些正常的可读文本，例如消息。另一方面，密文是输入明文后从加密算法获取的输出。\n\
+    \n将明文消息转换为密文的简单算法是凯撒密码，由朱利叶斯·凯撒发明，用于向敌人保密明文。该密码涉及将消息中的每个字母在字母表中\"向前\"移动三位。\n\n\
+    以下是演示说明。\n\n```\na → D\n\nb → E\n\nc → F\n\n....\n\nw → Z\n\nx → A\n\ny → B\n\n\
+    z → C\n```\n\n## 示例\n\n运行 Python 脚本时输入的消息会给出所有字符的可能性，这用于模式证据。\n\n使用的模式证据类型如下 −\n\
+    \n* 轮胎痕迹和印记\n* 压痕\n* 指纹\n\n每个生物识别数据都包含矢量数据，我们需要破解这些数据以收集确凿的证据。\n\n以下 Python 代码展示了如何从明文生成密文\
+    \ −\n\n```\nimport sys\n\ndef decrypt ( k , cipher ):\n\nplaintext = ''\n\nfor\
+    \ each in cipher :\n\np = ( ord ( each )- k ) % 126\n\nif p < 32 :\n\np += 95\n\
+    \nplaintext += chr ( p )\n\nprint plaintext\n\ndef main ( argv ):\n\nif ( len\
+    \ ( sys . argv ) != 1 ):\n\nsys . exit ( 'Usage: cracking.py' )\n\ncipher = raw_input\
+    \ ( 'Enter message: ' )\n\nfor i in range ( 1 , 95 , 1 ):\n\ndecrypt ( i , cipher\
+    \ )\n\nif __name__ == \"__main__\" :\n\nmain ( sys . argv [ 1 :])\n```\n\n## 输出\n\
+    \n现在，检查此代码的输出。当我们输入简单文本 \"Radhika\" 时，程序将生成以下密文。\n\n![Image](img/Image00010.jpg)\n\
+    \n# Python 取证 - 虚拟化\n\n**虚拟化**是模拟 IT 系统（如服务器、工作站、网络和存储）的过程。它不过是创建操作系统、服务器、存储设备或网络进程的虚拟版本而非实际版本。\n\
+    \n帮助模拟虚拟硬件的主要组件被定义为**管理程序**。\n\n下图解释了使用的两种主要系统虚拟化类型。\n\n![Image](img/Image00011.gif)\n\
+    \n虚拟化已在计算取证中以多种方式使用。它以这种方式帮助分析师，即工作站可以在每次调查时处于经过验证的状态使用。通过将驱动器的 `dd` 映像作为辅助驱动器附加到虚拟机，数据恢复是可能的。同一台机器可用作恢复软件来收集证据。\n\
+    \n以下示例有助于理解借助 Python 编程语言创建虚拟机的过程。\n\n**步骤 1** − 将虚拟机命名为 `'dummy1'`。\n\n每个虚拟机必须具有最低\
+    \ 512 MB 的内存容量，以字节表示。\n\n```\nvm_memory = 512 * 1024 * 1024\n```\n\n**步骤 2** −\
+    \ 虚拟机必须附加到已计算的默认集群。\n\n```\nvm_cluster = api . clusters . get ( name = \"Default\"\
+    \ )\n```\n\n**步骤 3** − 虚拟机必须从虚拟硬盘驱动器启动。\n\n```\nvm_os = params . OperatingSystem\
+    \ ( boot = [ params . Boot ( dev = \"hd\" )])\n```\n\n在使用 vms 集合的 add 方法添加到虚拟机之前，所有选项都组合到一个虚拟机参数对象中。\n\
+    \n## 示例\n\n以下是添加虚拟机的完整 Python 脚本。\n\n```\nfrom ovirtsdk . api import API #导入 API\
+    \ 库\n\nfrom ovirtsdk . xml import params\n\ntry : #虚拟机需要 API 凭据\n\napi = API (\
+    \ url = \"https://HOST\" ,\n\nusername = \"Radhika\" ,\n\npassword = \"a@123\"\
+    \ ,\n\nca_file = \"ca.crt\" )\n\nvm_name = \"dummy1\"\n\nvm_memory = 512 * 1024\
+    \ * 1024 #以字节计算内存\n\nvm_cluster = api . clusters . get ( name = \"Default\" )\n\
+    \nvm_template = api . templates . get ( name = \"Blank\" )\n\n#将参数分配给操作系统\n\n\
+    vm_os = params . OperatingSystem ( boot = [ params . Boot ( dev = \"hd\" )])\n\
+    ```\n"
+- fmt: " ```python\nvm_params = params.VM(name=vm_name,\nmemory=vm_memory,\ncluster=vm_cluster,\n\
+    template=vm_template\nos = vm_os)\ntry:\napi.vms.add(vm=vm_params)\nprint \"Virtual\
+    \ machine '%s' added.\" % vm_name #output if it is successful.\nexcept Exception\
+    \ as ex:\nprint \"Adding virtual machine '%s' failed: %s\" % (vm_name, ex)\napi.disconnect()\n\
+    except Exception as ex:\nprint \"Unexpected error: %s\" % ex\n```\n\n## Output\n\
+    \nOur code will produce the following output −\n\n![Image](OEBPS/Image00012.jpg)\n\
+    \n# Python Forensics - Network Forensics\n\nThe scenario of modern network environments\
+    \ is such that investigating can be fraught due to a number of difficulties. This\
+    \ can happen whether you are responding<|reserved_token_163620|>I need to continue\
+    \ processing the rest of the content. Let me continue from where I left off.\n\
+    \nThe scenario of modern network environments is such that investigating can be\
+    \ fraught due to a number of difficulties. This can happen whether you are responding\
+    \ to a breach support, investigating insider activities, performing assessments\
+    \ related to vulnerability, or validating a regulatory compliance.\n\n## Concept\
+    \ of Network Programming\n\nThe following definitions are used in network programming.\n\
+    \n* **Client** − Client is a part of client-server architecture of network programming\
+    \ which runs on a personal computer and workstation.\n\n* **Server** − The server\
+    \ is a part of client-server architecture that provides services to other computer\
+    \ programs in the same or other computers.\n\n* **WebSockets** − WebSockets provide\
+    \ a protocol between the client and the server, which runs over a persistent TCP\
+    \ connection. Through this, bi-directional messages can be sent between the TCP\
+    \ socket connection (simultaneously).\n\nWebSockets come after many other technologies\
+    \ that allow the servers to send information to the client. Other than handshaking\
+    \ the Upgrade Header, WebSockets is independent from HTTP.\n\n![Image](OEBPS/Image00013.jpg)\n\
+    \nThese protocols are used to validate the information which is sent or received\
+    \ by the third party users. As encryption is one of the methods used for securing\
+    \ messages, it is also important to secure the channel through which the messages\
+    \ have been transferred.\n\nConsider the following Python program, which the client\
+    \ uses for **handshaking**.\n\n### Example\n\n```python\n# client.py\nimport socket\n\
+    \n# create a socket object\ns = socket.socket(socket.AF_INET, socket.SOCK_STREAM)\n\
+    \n# get local machine name\nhost = socket.gethostname()\nport = 8080\n\n# connection\
+    \ to hostname on the port.\ns.connect((host, port))\n\n# Receive no more than\
+    \ 1024 bytes\ntm = s.recv(1024)\nprint(\"The client is waiting for connection\"\
+    )\ns.close()\n```\n\n### Output\n\nIt will produce the following output −\n\n\
+    ![Image](OEBPS/Image00014.jpg)\n\nThe server accepting the request for communication\
+    \ channel will include the following script.\n\n```python\n# server.py\nimport\
+    \ socket\nimport time\n\n# create a socket object\nserversocket = socket.socket(socket.AF_INET,\
+    \ socket.SOCK_STREAM)\n\n# get local machine name\nhost = socket.gethostname()\n\
+    port = 8080\n\n# bind to the port\nserversocket.bind((host, port))\n\n# queue\
+    \ up to 5 requests\nserversocket.listen(5)\n\nwhile True:\n    # establish a connection\n\
+    \    clientsocket, addr = serversocket.accept()\n    print(\"Got a connection\
+    \ from %s\" % str(addr))\n    currentTime = time.ctime(time.time()) + \"\\r\\\
+    n\"\n    clientsocket.send(currentTime.encode('ascii'))\n    clientsocket.close()\n\
+    ```\n\nThe client and server created with the help of Python programming listen\
+    \ to the host number. Initially, the client sends a request to the server with\
+    \ respect to data sent in the host number and the server accepts the request and\
+    \ sends a response immediately. This way, we can have a secure channel of communication.\n\
+    \n# Python Forensics - Python Modules\n\nModules in Python programs help in organizing\
+    \ the code. They help in grouping related code into a single module, which makes\
+    \ it easier to understand and use. It includes arbitrarily named values, which\
+    \ can be used for binding and reference. In simple words, a module is a file consisting\
+    \ of Python code which includes functions, classes, and variables.\n\nThe Python\
+    \ code for a module (file) is saved with `.py` extension which is compiled as\
+    \ and when needed.\n\nExample\n\n```python\ndef print_hello_func(par):\n    print\
+    \ \"Hello : \", par\n    return\n```\n\n## Import Statement\n\nThe Python source\
+    \ file can be used as a module by executing an `import` statement which imports\
+    \ other packages or third-party libraries. The syntax used is as follows −\n\n\
+    ```\nimport module1[, module2[,... moduleN]\n```\n\nWhen the Python interpreter\
+    \ encounters the import statement, it imports the module specified which is present\
+    \ in the search path.\n\nExample\n\nConsider the following example.\n\n```python\n\
+    #!/usr/bin/python\n\n# Import module support\nimport support\n\n# Now you can\
+    \ call defined function that module as follows\nsupport.print_func(\"Radhika\"\
+    )\n```\n\nIt will produce the following output −\n\n![Image](OEBPS/Image00015.jpg)\n\
+    \nA module is loaded only once, regardless of the number of times it has been\
+    \ imported by Python code.\n\n## From...import statement\n\n`From` attribute helps\
+    \ to import specific attributes from a module into a current namespace. Here is\
+    \ its syntax.\n\n```\nfrom modname import name1[, name2[, ... nameN]]\n```\n\n\
+    Example\n\nTo import the function `fibonacci` from the module `fib`, use the following\
+    \ statement.\n\n```python\nfrom fib import fibonacci\n```\n\n### Locating Modules\n\
+    \nWhen the module is being imported, the Python interpreter searches for the following\
+    \ sequences −\n\n* The current directory.\n\n* If the module does not exist, Python\
+    \ then searches each directory in the shell variable `PYTHONPATH`.\n\n* If the\
+    \ shell variable location fails, Python checks the default path.\n\nComputational\
+    \ forensics use Python modules and third-party modules to get the information\
+    \ and extract evidence with better ease. Further chapters focus on the implementation\
+    \ of modules to get the necessary output.\n\n# Python Forensics - Dshell and Scapy\n\
+    \n## DShell\n\n`Dshell` is a Python-based network forensic analysis toolkit. This\
+    \ toolkit was developed by the US Army Research Laboratory. The release of this\
+    \ open source toolkit was in the year 2014. The major focus of this toolkit is\
+    \ to make forensic investigations with ease.\n\nThe toolkit consists of large\
+    \ number of decoders which are listed in the following table.\n\n| Sr.No. | Decoder\
+    \ Name & Description |\n|--------|---------------------------|\n| 1 | `dns` -\
+    \ This is used to extract DNS related queries |\n| 2 | `reservedips` - Identifies\
+    \ the solutions for DNS problems |\n| 3 | `large-flows` - Listing of the netflows\
+    \ |\n| 4 | `rip-http` - It is used extract家族 the files from the HTTP traffic |\n\
+    | 5 | `Protocols` - Used for identification of non-standard protocols |\n\nThe\
+    \ US Army Laboratory has maintained the clone repository in GitHub in the following\
+    \ link −\n\n`https://github.com/USArmyResearchLab/Dshell`\n\n![Image](OEBPS/Image00016.jpg)\n\
+    \nThe clone consists of a script `install-ubuntu.py()` used for installation of\
+    \ this toolkit.\n\nOnce the installation is successful, it will automatically\
+    \ build the executables and dependencies that will be used later.\n\nThe dependencies\
+    \ are as follows −\n\n```python\ndependencies = {\n    \"Crypto\": \"crypto\"\
+    ,\n    \"dpkt\": \"dpkt\",\n    \"IPy\": \"ipy\",\n    \"pcap\": \"pypcap\"\n\
+    }\n```\n\nThis toolkit can be used against the pcap (packet capture) files, which\
+    \ is usually recorded during the incidents or during the alert. These pcap files\
+    \ is either created by libpcap on Linux platform or WinPcap on Windows platform.\n\
+    \n## Scapy\n\nScapy is a Python-based tool used to analyze and manipulate the\
+    \ network traffic. Following is the link for Scapy toolkit −\n\n`http://www.secdev.org/projects/scapy/`\n\
+    \nThis toolkit is used to analyze packet manipulation. It is very capable to decode\
+    \ packets of a wide number of protocols and capture them. Scapy differs from the\
+    \ Dshell toolkit by providing a detailed description to the investigator about\
+    \ network traffic. These descriptions have been recorded in real time.\n\nScapy\
+    \ has the ability to plot using third-party tools or OS fingerprinting.\n\nConsider\
+    \ the following example.\n\n```python\nimport scapy, GeoIP #Imports scapy and\
+    \ GeoIP toolkit\nfrom scapy import *\n\ngeoIp = GeoIP.new(GeoIP.GEOIP_MEMORY_CACHE)\
+    \ #locates the Geo IP address\n\ndef locatePackage(pkg):\n```"
+  raw: 'vm_params = params . VM ( name = vm_name ,
+
+
+    memory = vm_memory ,
+
+
+    cluster = vm_cluster ,
+
+
+    template = vm_template
+
+
+    os = vm_os )
+
+
+    try :
+
+
+    api . vms . add ( vm = vm_params )
+
+
+    print "Virtual machine ''%s'' added." % vm_name #output if it is successful.
+
+
+    except Exception as ex :
+
+
+    print "Adding virtual machine ''%s'' failed: %s" % ( vm_name , ex )
+
+
+    api . disconnect ()
+
+
+    except Exception as ex :
+
+
+    print "Unexpected error: %s" % ex
+
+
+    ## Output
+
+
+    Our code will produce the following output −
+
+
+    ![Image](OEBPS/Image00012.jpg)
+
+
+    # Python Forensics - Network Forensics
+
+
+    The scenario of modern network environments is such that investigating can be
+    fraught due to a number of difficulties. This can happen whether you are responding
+    to a breach support, investigating insider activities, performing assessments
+    related to vulnerability, or validating a regulatory compliance.
+
+
+    ## Concept of Network Programming
+
+
+    The following definitions are used in network programming.
+
+
+    *   **Client**  − Client is a part of client-server architecture of network programming
+    which runs on a personal computer and workstation.
+
+
+    *   **Server**  − The server is a part of client-server architecture that provides
+    services to other computer programs in the same or other computers.
+
+
+    *   **WebSockets**  − WebSockets provide a protocol between the client and the
+    server, which runs over a persistent TCP connection. Through this, bi-directional
+    messages can be sent between the TCP socket connection (simultaneously).
+
+
+    WebSockets come after many other technologies that allow the servers to send information
+    to the client. Other than handshaking the Upgrade Header, WebSockets is independent
+    from HTTP.
+
+
+    ![Image](OEBPS/Image00013.jpg)
+
+
+    These protocols are used to validate the information which is sent or received
+    by the third party users. As encryption is one of the methods used for securing
+    messages, it is also important to secure the channel through which the messages
+    have been transferred.
+
+
+    Consider the following Python program, which the client uses for **handshaking**
+    .
+
+
+    ### Example
+
+
+    # client.py
+
+
+    import socket
+
+
+    # create a socket object
+
+
+    s = socket . socket ( socket . AF_INET , socket . SOCK_STREAM )
+
+
+    # get local machine name
+
+
+    host = socket . gethostname ()
+
+
+    port = 8080
+
+
+    # connection to hostname on the port.
+
+
+    s . connect (( host , port ))
+
+
+    # Receive no more than 1024 bytes
+
+
+    tm = s . recv ( 1024 )
+
+
+    print ( "The client is waiting for connection" )
+
+
+    s . close ()
+
+
+    ### Output
+
+
+    It will produce the following output −
+
+
+    ![Image](OEBPS/Image00014.jpg)
+
+
+    The server accepting the request for communication channel will include the following
+    script.
+
+
+    # server.py
+
+
+    import socket
+
+
+    import time
+
+
+    # create a socket object
+
+
+    serversocket = socket . socket ( socket . AF_INET , socket . SOCK_STREAM )
+
+
+    # get local machine name
+
+
+    host = socket . gethostname ()
+
+
+    port = 8080
+
+
+    # bind to the port
+
+
+    serversocket . bind (( host , port ))
+
+
+    # queue up to 5 requests
+
+
+    serversocket . listen ( 5 )
+
+
+    while True :
+
+
+    # establish a connection
+
+
+    clientsocket , addr = serversocket . accept ()
+
+
+    print ( "Got a connection from %s" % str ( addr ))
+
+
+    currentTime = time . ctime ( time . time ()) + "\r\n"
+
+
+    clientsocket . send ( currentTime . encode ( ''ascii'' ))
+
+
+    clientsocket . close ()
+
+
+    The client and server created with the help of Python programming listen to the
+    host number. Initially, the client sends a request to the server with respect
+    to data sent in the host number and the server accepts the request and sends a
+    response immediately. This way, we can have a secure channel of communication.
+
+
+    # Python Forensics - Python Modules
+
+
+    Modules in Python programs help in organizing the code. They help in grouping
+    related code into a single module, which makes it easier to understand and use.
+    It includes arbitrarily named values, which can be used for binding and reference.
+    In simple words, a module is a file consisting of Python code which includes functions,
+    classes, and variables.
+
+
+    The Python code for a module (file) is saved with **.py**  extension which is
+    compiled as and when needed.
+
+
+    Example
+
+
+    def print_hello_func ( par ):
+
+
+    print "Hello : " , par
+
+
+    return
+
+
+    ## Import Statement
+
+
+    The Python source file can be used as a module by executing an **import**  statement
+    which imports other packages or third-party libraries. The syntax used is as follows
+    −
+
+
+    import module1[, module2[,... moduleN]
+
+
+    When the Python interpreter encounters the import statement, it imports the module
+    specified which is present in the search path.
+
+
+    Example
+
+
+    Consider the following example.
+
+
+    #!/usr/bin/python
+
+
+    # Import module support
+
+
+    import support
+
+
+    # Now you can call defined function that module as follows
+
+
+    support . print_func ( "Radhika" )
+
+
+    It will produce the following output −
+
+
+    ![Image](OEBPS/Image00015.jpg)
+
+
+    A module is loaded only once, regardless of the number of times it has been imported
+    by Python code.
+
+
+    ## From...import statement
+
+
+    **From**  attribute helps to import specific attributes from a module into a current
+    namespace. Here is its syntax.
+
+
+    from modname import name1[, name2[, ... nameN]]
+
+
+    Example
+
+
+    To import the function **fibonacci**  from the module **fib** , use the following
+    statement.
+
+
+    from fib import fibonacci
+
+
+    ### Locating Modules
+
+
+    When the module is being imported, the Python interpreter searches for the following
+    sequences −
+
+
+    *   The current directory.
+
+
+    *   If the module does not exist, Python then searches each directory in the shell
+    variable PYTHONPATH.
+
+
+    *   If the shell variable location fails, Python checks the default path.
+
+
+    Computational forensics use Python modules and third-party modules to get the
+    information and extract evidence with better ease. Further chapters focus on the
+    implementation of modules to get the necessary output.
+
+
+    # Python Forensics - Dshell and Scapy
+
+
+    ## DShell
+
+
+    **Dshell**  is a Python-based network forensic analysis toolkit. This toolkit
+    was developed by the US Army Research Laboratory. The release of this open source
+    toolkit was in the year 2014\. The major focus of this toolkit is to make forensic
+    investigations with ease.
+
+
+    The toolkit consists of large number of decoders which are listed in the following
+    table.
+
+
+    | Sr.No. | Decoder Name & Description |
+
+
+    | 1 | dnsThis is used to extract DNS related queries |
+
+
+    | 2 | reservedipsIdentifies the solutions for DNS problems |
+
+
+    | 3 | large-flowsListing of the netflows |
+
+
+    | 4 | rip-httpIt is used extract the files from the HTTP traffic |
+
+
+    | 5 | ProtocolsUsed for identification of non-standard protocols |
+
+
+    The US Army Laboratory has maintained the clone repository in GitHub in the following
+    link −
+
+
+    https://github.com/USArmyResearchLab/Dshell
+
+
+    ![Image](OEBPS/Image00016.jpg)
+
+
+    The clone consists of a script **install-ubuntu.py ()**  used for installation
+    of this toolkit.
+
+
+    Once the installation is successful, it will automatically build the executables
+    and dependencies that will be used later.
+
+
+    The dependencies are as follows −
+
+
+    dependencies = {
+
+
+    "Crypto" : "crypto" ,
+
+
+    "dpkt" : "dpkt" ,
+
+
+    "IPy" : "ipy" ,
+
+
+    "pcap" : "pypcap"
+
+
+    }
+
+
+    This toolkit can be used against the pcap (packet capture) files, which is usually
+    recorded during the incidents or during the alert. These pcap files is either
+    created by libpcap on Linux platform or WinPcap on Windows platform.
+
+
+    ## Scapy
+
+
+    Scapy is a Python-based tool used to analyze and manipulate the network traffic.
+    Following is the link for Scapy toolkit −
+
+
+    http://www.secdev.org/projects/scapy/
+
+
+    This toolkit is used to analyze packet manipulation. It is very capable to decode
+    packets of a wide number of protocols and capture them. Scapy differs from the
+    Dshell toolkit by providing a detailed description to the investigator about network
+    traffic. These descriptions have been recorded in real time.
+
+
+    Scapy has the ability to plot using third-party tools or OS fingerprinting.
+
+
+    Consider the following example.
+
+
+    import scapy , GeoIP #Imports scapy and GeoIP toolkit
+
+
+    from scapy import *
+
+
+    geoIp = GeoIP . new ( GeoIP . GEOIP_MEMORY_CACHE ) #locates the Geo IP address
+
+
+    def locatePackage ( pkg ):'
+  trans: " \n ```python\nvm_params = params.VM(name=vm_name,\nmemory=vm_memory,\n\
+    cluster=vm_cluster,\ntemplate=vm_template\nos = vm_os)\ntry:\napi.vms.add(vm=vm_params)\n\
+    print \"Virtual machine '%s' added.\" % vm_name #output if it is successful.\n\
+    except Exception as ex:\nprint \"Adding virtual machine '%s' failed: %s\" % (vm_name,\
+    \ ex)\napi.disconnect()\nexcept Exception as ex:\nprint \"Unexpected error: %s\"\
+    \ % ex\n```\n\n## 输出\n\n我们的代码将产生以下输出 −\n\n![Image](img/Image00012.jpg)\n\n# Python\
+    \ 取证 - 网络取证\n\n现代网络环境的场景使得调查工作可能因诸多困难而充满挑战。无论您是在响应违规支持、调查内部人员活动、执行与漏洞相关的评估，还是验证法规合规性，都可能出现这种情况。\n\
+    \n## 网络编程的概念\n\n以下定义用于网络编程。\n\n* **客户端** − 客户端是网络编程客户端-服务器架构的一部分，运行在个人计算机和工作站上。\n\
+    \n* **服务器** − 服务器是客户端-服务器架构的一部分，为同一台或其他计算机中的其他计算机程序提供服务。\n\n* **WebSockets** −\
+    \ WebSockets 在客户端和服务器之间提供一种协议，该协议在持久的 TCP 连接上运行。通过这种方式，可以在 TCP 套接字连接之间双向发送消息（同时）。\n\
+    \nWebSockets 出现在许多其他允许服务器向客户端发送信息的技术之后。除了握手升级头之外，WebSockets 独立于 HTTP。\n\n![Image](img/Image00013.jpg)\n\
+    \n这些协议用于验证第三方用户发送或接收的信息。由于加密是用于保护消息的方法之一，因此保护消息传输所通过的通道也很重要。\n\n考虑以下 Python 程序，客户端使用它进行**握手**。\n\
+    \n### 示例\n\n```python\n# client.py\nimport socket\n\n# create a socket object\n\
+    s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)\n\n# get local machine name\n\
+    host = socket.gethostname()\nport = 8080\n\n# connection to hostname on the port.\n\
+    s.connect((host, port))\n\n# Receive no more than 1024 bytes\ntm = s.recv(1024)\n\
+    print(\"The client is waiting for connection\")\ns.close()\n```\n\n### 输出\n\n\
+    它将产生以下输出 −\n\n![Image](img/Image00014.jpg)\n\n接受通信通道请求的服务器将包括以下脚本。\n\n```python\n\
+    # server.py\nimport socket\nimport time\n\n# create a socket object\nserversocket\
+    \ = socket.socket(socket.AF_INET, socket.SOCK_STREAM)\n\n# get local machine name\n\
+    host = socket.gethostname()\nport = 8080\n\n# bind to the port\nserversocket.bind((host,\
+    \ port))\n\n# queue up to 5 requests\nserversocket.listen(5)\n\nwhile True:\n\
+    \    # establish a connection\n    clientsocket, addr = serversocket.accept()\n\
+    \    print(\"Got a connection from %s\" % str(addr))\n    currentTime = time.ctime(time.time())\
+    \ + \"\\r\\n\"\n    clientsocket.send(currentTime.encode('ascii'))\n    clientsocket.close()\n\
+    ```\n\n借助 Python 编程创建的客户端和服务器监听主机号。最初，客户端根据主机号中发送的数据向服务器发送请求，服务器接受请求并立即发送响应。这样，我们就可以拥有一个安全的通信通道。\n\
+    \n# Python 取证 - Python 模块\n\nPython 程序中的模块有助于组织代码。它们帮助将相关代码分组到单个模块中，使其更易于理解和使用。它包括任意命名的值，可用于绑定和引用。简单来说，模块是一个由\
+    \ Python 代码组成的文件，其中包含函数、类和变量。\n\n模块（文件）的 Python 代码以 `.py` 扩展名保存，在需要时进行编译。\n\n\
+    示例\n\n```python\ndef print_hello_func(par):\n    print \"Hello : \", par\n   \
+    \ return\n```\n\n## import 语句\n\nPython 源文件可以通过执行 `import` 语句来用作模块，该语句导入其他包或第三方库。使用的语法如下\
+    \ −\n\n```\nimport module1[, module2[,... moduleN]\n```\n\n当 Python 解释器遇到 import\
+    \ 语句时，它会导入搜索路径中存在的指定模块。\n\n示例\n\n考虑以下示例。\n\n```python\n#!/usr/bin/python\n\n#\
+    \ Import module support\nimport support\n\n# Now you can call defined function\
+    \ that module as follows\nsupport.print_func(\"Radhika\")\n```\n\n它将产生以下输出 −\n\
+    \n![Image](img/Image00015.jpg)\n\n无论 Python 代码导入多少次，模块只加载一次。\n\n## From...import\
+    \ 语句\n\n`From` 属性帮助从模块中将特定属性导入到当前命名空间。其语法如下。\n\n```\nfrom modname import name1[,\
+    \ name2[, ... nameN]]\n```\n\n示例\n\n要从模块 `fib` 导入函数 `fibonacci`，请使用以下语句。\n\n```python\n\
+    from fib import fibonacci\n```\n\n### 定位模块\n\n当导入模块时，Python 解释器按以下顺序搜索 −\n\n*\
+    \ 当前目录。\n\n* 如果模块不存在，Python 然后在 shell 变量 `PYTHONPATH` 中的每个目录中搜索。\n\n* 如果 shell\
+    \ 变量位置失败，Python 检查默认路径。\n\n计算取证使用 Python 模块和第三方模块来获取信息并更轻松地提取证据。后续章节重点介绍模块的实现以获取必要的输出。\n\
+    \n# Python 取证 - Dshell 和 Scapy\n\n## DShell\n\n`Dshell` 是一个基于 Python 的网络取证分析工具包。该工具包由美国陆军研究实验室开发。这个开源工具包的发布年份是\
+    \ 2014 年。该工具包的主要重点是简化取证调查。\n\n该工具包包含大量解码器，列于下表中。\n\n| 序号 | 解码器名称及描述 |\n|--------|---------------------------|\n\
+    | 1 | `dns` - 用于提取与 DNS 相关的查询 |\n| 2 | `reservedips` - 识别 DNS 问题的解决方案 |\n| 3 |\
+    \ `large-flows` - 列出网络流 |\n| 4 | `rip-http` - 用于从 HTTP 流量中提取文件 |\n| 5 | `Protocols`\
+    \ - 用于识别非标准协议 |\n\n美国陆军实验室在 GitHub 上维护了克隆仓库，链接如下 −\n\n`https://github.com/USArmyResearchLab/Dshell`\n\
+    \n![Image](img/Image00016.jpg)\n\n克隆包含一个脚本 `install-ubuntu.py()`，用于安装此工具包。\n\n\
+    安装成功后，它将自动构建可执行文件和依赖项，供以后使用。\n\n依赖项如下 −\n\n```python\ndependencies = {\n    \"\
+    Crypto\": \"crypto\",\n    \"dpkt\": \"dpkt\",\n    \"IPy\": \"ipy\",\n    \"\
+    pcap\": \"pypcap\"\n}\n```\n\n此工具包可用于 pcap（数据包捕获）文件，这些文件通常在事件期间或警报期间记录。这些 pcap\
+    \ 文件要么由 Linux 平台上的 libpcap 创建，要么由 Windows 平台上的 WinPcap 创建。\n\n## Scapy\n\nScapy\
+    \ 是一个基于 Python 的工具，用于分析和操纵网络流量。Scapy 工具包的链接如下 −\n\n`http://www.secdev.org/projects/scapy/`\n\
+    \n该工具包用于分析数据包操纵。它能够解码和捕获多种协议的包。Scapy 与 Dshell 工具包的不同之处在于，它为调查人员提供了有关网络流量的详细描述。这些描述是实时记录的。\n\
+    \nScapy 能够使用第三方工具或操作系统指纹识别进行绘图。\n\n考虑以下示例。\n\n```python\nimport scapy, GeoIP #Imports\
+    \ scapy and GeoIP toolkit\nfrom scapy import *\n\ngeoIp = GeoIP.new(GeoIP.GEOIP_MEMORY_CACHE)\
+    \ #locates the Geo IP address\n\ndef locatePackage(pkg):\n```\n"
+- fmt: " ```markdown\n`src = pkg.getlayer(IP).src` #gets source IP address\n\n`dst\
+    \ = pkg.getlayer(IP).dst` #gets destination IP address\n\n`srcCountry = geoIp.country_code_by_addr(src)`\
+    \ #gets Country details of source\n\n`dstCountry = geoIp.country_code_by_addr(dst)`\
+    \ #gets country details of destination\n\n`print src + \"(\" + srcCountry + \"\
+    ) >> \" + dst + \"(\" + dstCountry + \")\\n\"`\n\nThis script gives the detailed\
+    \ description of the country details in the network packet, who are communicating\
+    \ with each other.\n\nThe above script will produce the following output.\n\n\
+    ![Image](OEBPS/Image00017.jpg)\n\n# Python Forensics - Searching\n\n`Searching`\
+    \ is certainly one of the pillars of forensic investigation. Nowadays, search\
+    \ is only as good as the investigator who is running the evidence.\n\nSearching\
+    \ a keyword from the message plays a vital role in forensics, when we search for\
+    \ an evidence with the help of a keyword. The knowledge of what is to be searched\
+    \ in a particular file along with the ones in deleted files requires both experience\
+    \ and knowledge.\n\nPython has various built-in mechanisms with standard library\
+    \ modules to support `search` operation. Fundraising, investigators use the search\
+    \ operation to find answers to questions such as \"who\", \"what\", \"where\"\
+    , \"when\", etc.\n\n## Example\n\nIn the following example, we have declared two\
+    \ strings and then, we have used the find function to check whether the first\
+    \ string contains the second string or not.\n\n# Searching a particular word from\
+    \ a message\n\n`str1 = \"This is a string example for Computational forensics\
+    \ of gathering evidence!\";`\n\n`str2 = \"string\";`\n\n`print str1.find(str2)`\n\
+    \n`print str1.find(str2, 10)`\n\n`print str1.find(str2, 40)`\n\nThe above script\
+    \ will produce the following output.\n\n![Image](OEBPS/Image00018.jpg)\n\n`\"\
+    find\"` function in Python helps in searching a keyword in a message or a paragraph.\
+    \ This is critical in collecting appropriate evidence.\n\n# Python Forensics -\
+    \ Indexing\n\n`Indexing` actually provides the investigator have a complete look\
+    \ at a file and gather potential evidence from it. The evidence could be contained\
+    \ within a file, a disk image, a memory snapshot, or a network trace.\n\nIndexing\
+    \ helps in reducing time for time-consuming tasks such as `keyword searching`.\
+    \ Forensic investigation also involves interactive searching phase, where the\
+    \ index is used to rapidly locate keywords.\n\nIndexing also helps in listing\
+    \ the keywords in a sorted list.\n\n## Example\n\nThe following example shows\
+    \ how you can use `indexing` in Python.\n\n`aList = [123, 'sample', 'zara', 'indexing'];`\n\
+    \n`print \"Index for sample : \", aList.index('sample')`\n\n`print \"Index for\
+    \ indexing : \", aList.index('indexing')`\n\n`str1 = \"This is sample message\
+    \ for forensic investigation indexing\";`\n\n`str2 = \"sample\";`\n\n`print \"\
+    Index of the character keyword found is \"`\n\n`print str1.index(str2)`\n\nThe\
+    \ above script will produce the following output.\n\n![Image](OEBPS/Image00019.jpg)\n\
+    \n# Python Forensics - Python Imaging Library\n\nExtracting valuable information\
+    \ from the resources available is a vital part of digital forensics. Getting access\
+    \ to all the information available is essential for an investigation process as\
+    \ it helps in retrieving appropriate evidence.\n\nResources that contain data\
+    \ can be either simple data structures such as databases or complex data structures\
+    \ such as a JPEG image. Simple data structures can be easily accessed using simple\
+    \ desktop tools, while extracting information from complex data structures require\
+    \ sophisticated programming tools.\n\n## Python Imaging Library\n\nThe Python\
+    \ Imaging Library (PIL) adds image processing capabilities to your Python interpreter.\
+    \ This library supports many file formats, and provides powerful image processing\
+    \ and graphics capabilities. You can download the source files of PIL from: `http://www.pythonware.com/products/pil/`\n\
+    \nThe following illustration shows the complete flow diagram of extracting data\
+    \ from images (complex data structures) in PIL.\n\n![Image](OEBPS/Image00020.gif)\n\
+    \n### Example\n\nNow, let's have a programming example to understand how it actually\
+    \ works.\n\n`Step 1` − Suppose we have the following image from where we need\
+    \ to extract information.\n\n![Image](OEBPS/Image00021.jpg)\n\n`Step 2` − When\
+    \ we open this image using PIL, it will first note the necessary points required\
+    \ for extracting evidence, which includes various pixel values. Here is the code\
+    \ to open the image and record its pixel values −\n\n```\nfrom PIL import Image\n\
+    im = Image.open('Capture.jpeg', 'r')\npix_val = list(im.getdata())\npix_val_flat\
+    \ = [x for sets in pix_val for x in sets]\nprint pix_val_flat\n```\n\n`Step 3`\
+    \ − Our code will produce the following output, after extracting the pixel values\
+    \ of the image.\n\n![Image](OEBPS/Image00022.jpg)\n\nThe output delivered represents\
+    \ the pixel values of RGB combination, which gives a better picture of what data\
+    \ is needed for evidence. The data fetched is represented in the form of an array.\n\
+    \n# Python Forensics - Mobile Forensics\n\nForensic investigation and analysis\
+    \ of standard computer hardware such as hard disks have developed into a stable\
+    \ discipline and is followed with the help of techniques to analyze nonDestructive\
+    \ hardware or transient evidence.\n\nAlthough smartphones are increasingly being\
+    \ used in digital investigations, they are still considered as non-standard.\n\
+    \n## Forensic Analysis\n\nForensic investigations search for data such as received\
+    \ calls or dialed numbers from the smartphone. It can include text messages, photos,\
+    \ or any other incriminating evidence. Most smartphones have screen-locking features\
+    \ using passwords or alphanumeric characters.\n\nHere, we will take an example\
+    \ to show how Python can help crack the screen-locking password to retrieve data\
+    \ from a smartphone.\n\n## Manual Examination\n\nAndroid supports password lock\
+    \ with PIN number or alphanumeric password. The limit of both passphrases are\
+    \ required to be between 4 and 16 digits or characters. The password of a smartphone\
+    \ is stored in the Android system in a special file called `password.key` in `/data/system`.\n\
+    \nAndroid stores a salted SHA1-hashsum and MD5-hashsum of the password. These\
+    \ passwords can be processed in the following code.\n\n```\npublic byte[] passwordToHash(String\
+    \ password) {\n    if (password == null) {\n        return null;\n    }\n    String\
+    \ algo = null;\n    byte[] hashed = null;\n    try {\n        byte[] saltedPassword\
+    \ = (password + getSalt()).getBytes();\n        byte[] sha1 = MessageDigest.getInstance(algo\
+    \ = \"SHA-1\").digest(saltedPassword);\n        byte[] md5 = MessageDigest.getInstance(algo\
+    \ = \"MD5\").digest(saltedPassword);\n        hashed = (toHex(sha1) + toHex(md5)).getBytes();\n\
+    \    } catch (NoSuchAlgorithmException e) {\n        Log.w(TAG, \"Failed to encode\
+    \ string because of missing algorithm: \" + algo);\n    }\n    return hashed;\n\
+    }\n```\n\nIt is not feasible to crack the password with the help of `dictionary\
+    \ attack` as the hashed password is stored in a `salt file`. This `salt` is a\
+    \ string of hexadecimal representation of a random integer of 64 bit. It is easy\
+    \ to access the `salt` by using `Rooted Smartphone` or `JTAG Adapter`.\n\n## Rooted\
+    \ Smartphone\n\nThe dump of the file `/data/system/password.key` is stored in\
+    \ SQLite database under the `lockscreen.password_salt` key. Under `settings.db`,\
+    \ the password is stored and the value is clearly visible in the following screenshot.\n\
+    \n![Image](OEBPS/Image00023.jpg)\n\n## JTAG Adapter\n\nA special hardware known\
+    \ as JTAG (Joint Test Action Group) adapter can be used to access the `salt`.\
+    \ Similarly, a `Riff-Box` or a `JIG-Adapter` can also be used for the same functionality.\n\
+    \nUsing the information obtained from Riff-box, we can find the position of the\
+    \ encrypted data, i.e., the `salt`. Following are the rules −\n\n* Search for\
+    \ the associated string `\"lockscreen.password_salt.\"`\n* The byte represents\
+    \ the actual width of the salt, which is its `length`.\n```"
+  raw: 'src = pkg . getlayer ( IP ). src #gets source IP address
+
+
+    dst = pkg . getlayer ( IP ). dst #gets destination IP address
+
+
+    srcCountry = geoIp . country_code_by_addr ( src ) #gets Country details of source
+
+
+    dstCountry = geoIp . country_code_by_addr ( dst ) #gets country details of destination
+
+
+    print src + "(" + srcCountry + ") >> " + dst + "(" + dstCountry + ")\n"
+
+
+    This script gives the detailed description of the country details in the network
+    packet, who are communicating with each other.
+
+
+    The above script will produce the following output.
+
+
+    ![Image](OEBPS/Image00017.jpg)
+
+
+    # Python Forensics - Searching
+
+
+    **Searching**  is certainly one of the pillars of forensic investigation. Nowadays,
+    search is only as good as the investigator who is running the evidence.
+
+
+    Searching a keyword from the message plays a vital role in forensics, when we
+    search for an evidence with the help of a keyword. The knowledge of what is to
+    be searched in a particular file along with the ones in deleted files requires
+    both experience and knowledge.
+
+
+    Python has various built-in mechanisms with standard library modules to support **search**
+     operation. Fundamentally, investigators use the search operation to find answers
+    to questions such as "who", "what", "where", "when", etc.
+
+
+    ## Example
+
+
+    In the following example, we have declared two strings and then, we have used
+    the find function to check whether the first string contains the second string
+    or not.
+
+
+    # Searching a particular word from a message
+
+
+    str1 = "This is a string example for Computational forensics of gathering evidence!"
+    ;
+
+
+    str2 = "string" ;
+
+
+    print str1 . find ( str2 )
+
+
+    print str1 . find ( str2 , 10 )
+
+
+    print str1 . find ( str2 , 40 )
+
+
+    The above script will produce the following output.
+
+
+    ![Image](OEBPS/Image00018.jpg)
+
+
+    **“find”**  function in Python helps in searching a keyword in a message or a
+    paragraph. This is critical in collecting appropriate evidence.
+
+
+    # Python Forensics - Indexing
+
+
+    **Indexing**  actually provides the investigator have a complete look at a file
+    and gather potential evidence from it. The evidence could be contained within
+    a file, a disk image, a memory snapshot, or a network trace.
+
+
+    Indexing helps in reducing time for time-consuming tasks such as **keyword searching**
+    . Forensic investigation also involves interactive searching phase, where the
+    index is used to rapidly locate keywords.
+
+
+    Indexing also helps in listing the keywords in a sorted list.
+
+
+    ## Example
+
+
+    The following example shows how you can use **indexing**  in Python.
+
+
+    aList = [ 123 , ''sample'' , ''zara'' , ''indexing'' ];
+
+
+    print "Index for sample : " , aList . index ( ''sample'' )
+
+
+    print "Index for indexing : " , aList . index ( ''indexing'' )
+
+
+    str1 = "This is sample message for forensic investigation indexing" ;
+
+
+    str2 = "sample" ;
+
+
+    print "Index of the character keyword found is "
+
+
+    print str1 . index ( str2 )
+
+
+    The above script will produce the following output.
+
+
+    ![Image](OEBPS/Image00019.jpg)
+
+
+    # Python Forensics - Python Imaging Library
+
+
+    Extracting valuable information from the resources available is a vital part of
+    digital forensics. Getting access to all the information available is essential
+    for an investigation process as it helps in retrieving appropriate evidence.
+
+
+    Resources that contain data can be either simple data structures such as databases
+    or complex data structures such as a JPEG image. Simple data structures can be
+    easily accessed using simple desktop tools, while extracting information from
+    complex data structures require sophisticated programming tools.
+
+
+    ## Python Imaging Library
+
+
+    The Python Imaging Library (PIL) adds image processing capabilities to your Python
+    interpreter. This library supports many file formats, and provides powerful image
+    processing and graphics capabilities. You can download the source files of PIL
+    from: **http://www.pythonware.com/products/pil/**
+
+
+    The following illustration shows the complete flow diagram of extracting data
+    from images (complex data structures) in PIL.
+
+
+    ![Image](OEBPS/Image00020.gif)
+
+
+    ### Example
+
+
+    Now, let’s have a programming example to understand how it actually works.
+
+
+    **Step 1**  − Suppose we have the following image from where we need to extract
+    information.
+
+
+    ![Image](OEBPS/Image00021.jpg)
+
+
+    **Step 2**  − When we open this image using PIL, it will first note the necessary
+    points required for extracting evidence, which includes various pixel values.
+    Here is the code to open the image and record its pixel values −
+
+
+    from PIL import Image
+
+
+    im = Image . open ( ''Capture.jpeg'' , ''r'' )
+
+
+    pix_val = list ( im . getdata ())
+
+
+    pix_val_flat = [ x for sets in pix_val for x in sets ]
+
+
+    print pix_val_flat
+
+
+    **Step 3**  − Our code will produce the following output, after extracting the
+    pixel values of the image.
+
+
+    ![Image](OEBPS/Image00022.jpg)
+
+
+    The output delivered represents the pixel values of RGB combination, which gives
+    a better picture of what data is needed for evidence. The data fetched is represented
+    in the form of an array.
+
+
+    # Python Forensics - Mobile Forensics
+
+
+    Forensic investigation and analysis of standard computer hardware such as hard
+    disks have developed into a stable discipline and is followed with the help of
+    techniques to analyze non-standard hardware or transient evidence.
+
+
+    Although smartphones are increasingly being used in digital investigations, they
+    are still considered as non-standard.
+
+
+    ## Forensic Analysis
+
+
+    Forensic investigations search for data such as received calls or dialed numbers
+    from the smartphone. It can include text messages, photos, or any other incriminating
+    evidence. Most smartphones have screen-locking features using passwords or alphanumeric
+    characters.
+
+
+    Here, we will take an example to show how Python can help crack the screen-locking
+    password to retrieve data from a smartphone.
+
+
+    ## Manual Examination
+
+
+    Android supports password lock with PIN number or alphanumeric password. The limit
+    of both passphrases are required to be between 4 and 16 digits or characters.
+    The password of a smartphone is stored in the Android system in a special file
+    called **password.key**  in **/data/system** .
+
+
+    Android stores a salted SHA1-hashsum and MD5-hashsum of the password. These passwords
+    can be processed in the following code.
+
+
+    public byte [] passwordToHash ( String password ) {
+
+
+    if ( password == null ) {
+
+
+    return null ;
+
+
+    }
+
+
+    String algo = null ;
+
+
+    byte [] hashed = null ;
+
+
+    try {
+
+
+    byte [] saltedPassword = ( password + getSalt ()). getBytes ();
+
+
+    byte [] sha1 = MessageDigest . getInstance ( algo = "SHA-1" ). digest ( saltedPassword
+    );
+
+
+    byte [] md5 = MessageDigest . getInstance ( algo = "MD5" ). digest ( saltedPassword
+    );
+
+
+    hashed = ( toHex ( sha1 ) + toHex ( md5 )). getBytes ();
+
+
+    } catch ( NoSuchAlgorithmException e ) {
+
+
+    Log . w ( TAG , "Failed to encode string because of missing algorithm: " + algo
+    );
+
+
+    }
+
+
+    return hashed ;
+
+
+    }
+
+
+    It is not feasible to crack the password with the help of **dictionary attack**
+     as the hashed password is stored in a **salt file** . This **salt**  is a string
+    of hexadecimal representation of a random integer of 64 bit. It is easy to access
+    the **salt**  by using **Rooted Smartphone**  or **JTAG Adapter** .
+
+
+    ## Rooted Smartphone
+
+
+    The dump of the file **/data/system/password.key**  is stored in SQLite database
+    under the **lockscreen.password_salt**  key. Under **settings.db** , the password
+    is stored and the value is clearly visible in the following screenshot.
+
+
+    ![Image](OEBPS/Image00023.jpg)
+
+
+    ## JTAG Adapter
+
+
+    A special hardware known as JTAG (Joint Test Action Group) adapter can be used
+    to access the **salt** . Similarly, a **Riff-Box**  or a **JIG-Adapter**  can
+    also be used for the same functionality.
+
+
+    Using the information obtained from Riff-box, we can find the position of the
+    encrypted data, i.e., the **salt** . Following are the rules −
+
+
+    *   Search for the associated string "lockscreen.password_salt."
+
+
+    *   The byte represents the actual width of the salt, which is its **length**
+    .'
+  trans: " \n ```markdown\n`src = pkg.getlayer(IP).src` #获取源 IP 地址\n\n`dst = pkg.getlayer(IP).dst`\
+    \ #获取目的 IP 地址\n\n`srcCountry = geoIp.country_code_by_addr(src)` #获取源国家/地区详情\n\n\
+    `dstCountry = geoIp.country_code_by_addr(dst)` #获取目的国家/地区详情\n\n`print src + \"\
+    (\" + srcCountry + \") >> \" + dst + \"(\" + dstCountry + \")\\n\"`\n\n该脚本提供了网络数据包中国家/地区详情的详细描述，以及彼此通信的双方。\n\
+    \n上述脚本将产生以下输出。\n\n![Image](img/Image00017.jpg)\n\n# Python 取证 - 搜索\n\n`搜索`无疑是取证调查的支柱之一。如今，搜索的效果取决于执行证据调查的分析师。\n\
+    \n当我们借助关键词搜索证据时，从消息中搜索关键词在取证中起着至关重要的作用。了解在特定文件中搜索什么内容，以及在已删除文件中搜索什么内容，既需要经验也需要知识。\n\
+    \nPython 具有各种内置机制和标准库模块来支持`搜索`操作。在筹款和调查中，分析师使用搜索操作来回答诸如\"谁\"、\"什么\"、\"在哪里\"、\"\
+    何时\"等问题。\n\n## 示例\n\n在以下示例中，我们声明了两个字符串，然后使用 find 函数检查第一个字符串是否包含第二个字符串。\n\n# 从消息中搜索特定单词\n\
+    \n`str1 = \"This is a string example for Computational forensics of gathering\
+    \ evidence!\";`\n\n`str2 = \"string\";`\n\n`print str1.find(str2)`\n\n`print str1.find(str2,\
+    \ 10)`\n\n`print str1.find(str2, 40)`\n\n上述脚本将产生以下输出。\n\n![Image](img/Image00018.jpg)\n\
+    \nPython 中的`\"find\"`函数有助于在消息或段落中搜索关键词。这对于收集适当的证据至关重要。\n\n# Python 取证 - 索引\n\n\
+    `索引`实际上使调查人员能够完整查看文件并从中收集潜在证据。证据可能包含在文件、磁盘镜像、内存快照或网络跟踪中。\n\n索引有助于减少`关键词搜索`等耗时任务的时间。取证调查还包括交互式搜索阶段，其中索引用于快速定位关键词。\n\
+    \n索引还有助于在排序列表中列出关键词。\n\n## 示例\n\n以下示例展示了如何在 Python 中使用`索引`。\n\n`aList = [123,\
+    \ 'sample', 'zara', 'indexing'];`\n\n`print \"Index for sample : \", aList.index('sample')`\n\
+    \n`print \"Index for indexing : \", aList.index('indexing')`\n\n`str1 = \"This\
+    \ is sample message for forensic investigation indexing\";`\n\n`str2 = \"sample\"\
+    ;`\n\n`print \"Index of the character keyword found is \"`\n\n`print str1.index(str2)`\n\
+    \n上述脚本将产生以下输出。\n\n![Image](img/Image00019.jpg)\n\n# Python 取证 - Python 图像库\n\n\
+    从可用资源中提取有价值的信息是数字取证的重要组成部分。获取所有可用信息对于调查过程至关重要，因为它有助于检索适当的证据。\n\n包含数据的资源可以是简单的数据结构（如数据库），也可以是复杂的数据结构（如\
+    \ JPEG 图像）。简单的数据结构可以使用简单的桌面工具轻松访问，而从复杂数据结构中提取信息则需要复杂的编程工具。\n\n## Python 图像库\n\n\
+    Python 图像库（PIL）为您的 Python 解释器添加了图像处理能力。该库支持多种文件格式，并提供强大的图像处理和图形功能。您可以从以下网址下载 PIL\
+    \ 的源文件：`http://www.pythonware.com/products/pil/`\n\n下图展示了在 PIL 中从图像（复杂数据结构）提取数据的完整流程图。\n\
+    \n![Image](img/Image00020.gif)\n\n### 示例\n\n现在，让我们通过一个编程示例来了解它的实际工作原理。\n\n`步骤\
+    \ 1` − 假设我们有以下图像，需要从中提取信息。\n\n![Image](img/Image00021.jpg)\n\n`步骤 2` − 当我们使用 PIL\
+    \ 打开此图像时，它将首先记录提取证据所需的要点，包括各种像素值。以下是打开图像并记录其像素值的代码 −\n\n```\nfrom PIL import Image\n\
+    im = Image.open('Capture.jpeg', 'r')\npix_val = list(im.getdata())\npix_val_flat\
+    \ = [x for sets in pix_val for x in sets]\nprint pix_val_flat\n```\n\n`步骤 3` −\
+    \ 我们的代码在提取图像的像素值后，将产生以下输出。\n\n![Image](img/Image00022.jpg)\n\n所输出的结果代表了 RGB 组合的像素值，这能更好地说明证据需要哪些数据。获取的数据以数组形式表示。\n\
+    \n# Python 取证 - 移动取证\n\n对硬盘等标准计算机硬件进行取证调查和分析已发展成为一门稳定的学科，并借助相关技术分析非破坏性硬件或易失性证据。\n\
+    \n尽管智能手机在数字调查中的使用日益增多，但它们仍被视为非标准设备。\n\n## 取证分析\n\n取证调查搜索智能手机中的数据，如接听的电话或拨打的号码。它可以包括短信、照片或任何其他有罪证据。大多数智能手机都使用密码或字母数字字符的屏幕锁定功能。\n\
+    \n在这里，我们将通过一个示例来展示 Python 如何帮助破解屏幕锁定密码以从智能手机中检索数据。\n\n## 手动检查\n\nAndroid 支持使用\
+    \ PIN 码或字母数字密码进行密码锁定。两种密码的限制都要求在 4 到 16 位数字或字符之间。智能手机的密码存储在 Android 系统中一个名为 `password.key`\
+    \ 的特殊文件中，位于 `/data/system`。\n\nAndroid 存储密码的加盐 SHA1 哈希和 MD5 哈希。这些密码可以在以下代码中处理。\n\
+    \n```\npublic byte[] passwordToHash(String password) {\n    if (password == null)\
+    \ {\n        return null;\n    }\n    String algo = null;\n    byte[] hashed =\
+    \ null;\n    try {\n        byte[] saltedPassword = (password + getSalt()).getBytes();\n\
+    \        byte[] sha1 = MessageDigest.getInstance(algo = \"SHA-1\").digest(saltedPassword);\n\
+    \        byte[] md5 = MessageDigest.getInstance(algo = \"MD5\").digest(saltedPassword);\n\
+    \        hashed = (toHex(sha1) + toHex(md5)).getBytes();\n    } catch (NoSuchAlgorithmException\
+    \ e) {\n        Log.w(TAG, \"Failed to encode string because of missing algorithm:\
+    \ \" + algo);\n    }\n    return hashed;\n}\n```\n\n由于哈希密码存储在`salt 文件`中，因此借助`字典攻击`来破解密码是不可行的。该`salt`是一个\
+    \ 64 位随机整数的十六进制表示字符串。通过使用`Rooted 智能手机`或`JTAG 适配器`可以轻松访问`salt`。\n\n## Rooted 智能手机\n\
+    \n文件 `/data/system/password.key` 的转储存储在 SQLite 数据库的 `lockscreen.password_salt`\
+    \ 键下。在 `settings.db` 下，密码被存储，其值在以下截图中清晰可见。\n\n![Image](img/Image00023.jpg)\n\n\
+    ## JTAG 适配器\n\n一种称为 JTAG（联合测试行动组）适配器的特殊硬件可用于访问`salt`。同样，`Riff-Box`或`JIG-Adapter`也可用于相同的功能。\n\
+    \n使用从 Riff-box 获取的信息，我们可以找到加密数据的位置，即`salt`。以下是相关规则 −\n\n* 搜索相关字符串`\"lockscreen.password_salt.\"\
+    `\n* 该字节表示 salt 的实际宽度，即其`长度`。\n```\n"
+- fmt: " *   This is the length which is actually searched for to get the stored password/pin\
+    \ of the smartphones.\n\nThese set of rules help in getting the appropriate salt\
+    \ data.\n\n![Image](OEBPS/Image00024.jpg)\n\n# Python Forensics - Network Time\
+    \ Protocol\n\nThe most widely used protocol for synchronizing time and which has\
+    \ been widely accepted as a practice is done through Network Time Protocol (NTP).\n\
+    \nNTP uses the User Datagram Protocol (UDP) which uses minimum time to communicate\
+    \ the packets between the server and the client who wish to synchronize with the\
+    \ given time source.\n\n![Image](OEBPS/Image00025.gif)\n\nFeatures of Network\
+    \ Time Protocol are as follows −\n\n*   The default server port is 123.\n\n* \
+    \  This protocol consists of many accessible time servers synchronized to national\
+    \ laboratories.\n\n*   The NTP protocol standard is governed by the IETF and the\
+    \ Proposed Standard is RFC 5905, titled \"Network Time Protocol Version 4: Protocol\
+    \ and Algorithms Specification\" [NTP RFC]\n\n*   Operating systems, programs,\
+    \ and applications use NTP to synchronize time in a proper way.\n\nIn this chapter,\
+    \ we will focus on the usage of NTP with Python, which is feasible from third-party\
+    \ Python Library `ntplib`. This library efficiently handles the heavy lifting,\
+    \ which compares the results to my local system clock.\n\n## Installing the NTP\
+    \ Library\n\nThe `ntplib` is available for download at `https://pypi.python.org/pypi/ntplib/`\
+    \ as shown in the following figure.\n\nThe library provides a simple interface\
+    \ to NTP servers with the help of methods that can translate NTP protocol fields.\
+    \ This helps access other key values such as leap seconds.\n\n![Image](OEBPS/Image00026.jpg)\n\
+    \nThe following Python program helps in understanding the usage of NTP.\n\n```\n\
+    import ntplib\nimport time\n\nNIST = 'nist1-macon.macon.ga.us'\nntp = ntplib.NTPClient()\n\
+    ntpResponse = ntp.request(NIST)\n\nif (ntpResponse):\n    now = time.time()\n\
+    \    diff = now - ntpResponse.tx_time\n    print diff;\n```\n\nThe above program\
+    \ will produce the following output.\n\n![Image](OEBPS/Image00027.jpg)\n\nThe\
+    \ difference in time is calculated in the above program. These calculations help\
+    \ in forensic investigations. The network data obtained is fundamentally different\
+    \ than the analysis of data found on the hard drive.\n\nThe difference in time\
+    \ zones or getting accurate time zones can help in gathering evidence for capturing\
+    \ the messages through this protocol.\n\n# Python Forensics - Multiprocessing\
+    \ Support\n\nForensic specialists normally find it difficult to apply digital\
+    \ solutions to analyze the mountains of digital evidence in common crimes. Most\
+    \ digital investigation tools are single threaded and they can execute only one\
+    \ command at a time.\n\nIn this chapter, we will focus on the multiprocessing\
+    \ capabilities of Python, which can relate to the common forensic challenges.\n\
+    \n## Multiprocessing\n\nMultiprocessing is defined as the computer system's ability\
+    \ to support more than one process. The operating systems that support multiprocessing\
+    \ enable several programs to run concurrently.\n\nThere are various types of multiprocessing\
+    \ such as `symmetric` and `asymmetric processing`. The following diagram refers\
+    \ to a symmetric multiprocessing system which is usually followed in forensic\
+    \ investigation.\n\n![Image](OEBPS/Image00028.jpg)\n\n### Example\n\nThe following\
+    \ code shows how different processes are listed internally in Python programming.\n\
+    \n```\nimport random\nimport multiprocessing\n\ndef list_append(count, id, out_list):\n\
+    \    #appends the count of number of processes which takes place at a time\n \
+    \   for i in range(count):\n        out_list.append(random.random())\n\nif __name__\
+    \ == \"__main__\":\n    size = 999\n    procs = 2\n\n    # Create a list of jobs\
+    \ and then iterate through\n    # the number of processes appending each process\
+    \ to\n    # the job list\n    jobs = []\n    for i in range(0, procs):\n     \
+    \   out_list = list() #list of processes\n        process1 = multiprocessing.Process(\n\
+    \            target=list_append, args=(size, i, out_list))\n        # appends\
+    \ the list of processes\n        jobs.append(process)\n\n    # Calculate the random\
+    \ number of processes\n    for j in jobs:\n        j.start() #initiate the process\n\
+    \n    # After the processes have finished execution\n    for j in jobs:\n    \
+    \    j.join()\n\n    print \"List processing complete.\"\n```\n\nHere, the function\
+    \ `list_append()` helps in listing the set of processes in the system.\n\n###\
+    \ Output\n\nOur code will produce the following output −\n\n![Image](OEBPS/Image00029.jpg)\n\
+    \n# Python Forensics - Memory and Forensics\n\nIn this chapter, we will focus\
+    \ on investigating the volatile memory with the help of `Volatility`, a Python-based\
+    \ forensics framework applicable on the following platforms: `Android` and `Linux`.\n\
+    \n## Volatile Memory\n\nVolatile memory is a type of storage where the contents\
+    \ get erased when the system's power is turned off or interrupted. RAM is the\
+    \ best example of a volatile memory. It means, if you were working on a document\
+    \ that has not been saved to a non-volatile memory, such as a hard drive, and\
+    \ the computer lost power, then all the data will be lost.\n\nIn general, volatile\
+    \ memory forensics follow the same pattern as other forensic investigations −\n\
+    \n*   Selecting the target of the investigation\n\n*   Acquiring forensic data\n\
+    \n*   Forensic analysis\n\nThe basic `volatility plugins` which are used for Android\
+    \ gathers `RAM dump` for analysis. Once the RAM dump is gathered for analysis,\
+    \ it is important to start hunting for malware in RAM.\n\n## YARA Rules\n\nYARA\
+    \ is a popular tool which provides a robust language, is compatible with Perl-based\
+    \ Regular Expressions, and is used to examine the suspected files/directories\
+    \ and match strings.\n\nIn this section, we will use YARA based on the pattern\
+    \ matching implementation and combine them with utility power. The complete process\
+    \ will be beneficial for forensic analysis.\n\n### Example\n\nConsider the following\
+    \ code. This code helps in extracting the code.\n\n```\nimport operator\nimport\
+    \ os\nimport sys\n\nsys.path.insert(0, os.getcwd())\n\nimport plyara.interp as\
+    \ interp\n\n# Plyara is a script that lexes and parses a file consisting of one\
+    \ more Yara\n# rules into a python dictionary representation.\n\nif __name__ ==\
+    \ '__main__':\n    file_to_analyze = sys.argv[1]\n    rulesDict = interp.parseString(open(file_to_analyze).read())\n\
+    \n    authors = {}\n    imps = {}\n    meta_keys = {}\n    max_strings = []\n\
+    \    max_string_len = 0\n    tags = {}\n    rule_count = 0\n\n    for rule in\
+    \ rulesDict:\n        rule_count += 1\n\n        # Imports\n        if 'imports'\
+    \ in rule:\n            for imp in rule['imports']:\n                imp = imp.replace('\"\
+    ', '')\n                if imp in imps:\n                    imps[imp] += 1\n\
+    \                else:\n                    imps[imp] = 1\n\n        # Tags\n\
+    \        if 'tags' in rule:\n            for tag in rule['tags']:\n          \
+    \      if tag in tags:\n                    tags[tag] += 1\n                else:\n\
+    \                    tags[tag] = 1\n\n        # Metadata\n        if 'metadata'\
+    \ in rule:\n            for key in rule['metadata']:\n                if key in\
+    \ meta_keys:\n                    meta_keys[key] += 1\n                else:\n\
+    \                    meta_keys[key] = 1\n\n                if key in ['Author',\
+    \ 'author']:\n                    if rule['metadata'][key] in authors:\n     \
+    \                   authors[rule['metadata'][key]] += 1\n                    else:\n\
+    \                        authors[rule['metadata'][key]] = 1\n\n        #Strings\n\
+    \        if 'strings' in rule:\n            for strr in rule['strings']:\n   \
+    \             if len(strr['value']) > max_string_len:\n                    max_string_len\
+    \ = len(strr['value'])\n                    max_strings = [(rule['rule_name'],\
+    \ strr['name'], strr['value'])]\n                elif len(strr['value']) == max_string_len:\n\
+    \                    max_strings.append((rule['rule_name'], strr['key'], strr['value']))\n\
+    \n    print(\"\\nThe number of rules implemented\" + str(rule_count))\n\n    ordered_meta_keys\
+    \ = sorted(meta_keys.items(), key=operator.itemgetter(1),\n        reverse=True)\n\
+    \    ordered_authors = sorted(authors.items(), key=operator.itemgetter(1),\n \
+    \       reverse=True)\n    ordered_imps = sorted(imps.items(), key=operator.itemgetterUNSORTED(1),\
+    \ reverse=True)\n    ordered_tags = sorted(tags.items(), key=operator.itemgetter(1),\
+    \ reverse=True)\n```\n\nThe above code will produce the following output.\n\n\
+    ![Image](OEBPS/Image00030.jpg)"
+  raw: '*   This is the length which is actually searched for to get the stored password/pin
+    of the smartphones.
+
+
+    These set of rules help in getting the appropriate salt data.
+
+
+    ![Image](OEBPS/Image00024.jpg)
+
+
+    # Python Forensics - Network Time Protocol
+
+
+    The most widely used protocol for synchronizing time and which has been widely
+    accepted as a practice is done through Network Time Protocol (NTP).
+
+
+    NTP uses the User Datagram Protocol (UDP) which uses minimum time to communicate
+    the packets between the server and the client who wish to synchronize with the
+    given time source.
+
+
+    ![Image](OEBPS/Image00025.gif)
+
+
+    Features of Network Time Protocol are as follows −
+
+
+    *   The default server port is 123.
+
+
+    *   This protocol consists of many accessible time servers synchronized to national
+    laboratories.
+
+
+    *   The NTP protocol standard is governed by the IETF and the Proposed Standard
+    is RFC 5905, titled “Network Time Protocol Version 4: Protocol and Algorithms
+    Specification” [NTP RFC]
+
+
+    *   Operating systems, programs, and applications use NTP to synchronize time
+    in a proper way.
+
+
+    In this chapter, we will focus on the usage of NTP with Python, which is feasible
+    from third-party Python Library ntplib. This library efficiently handles the heavy
+    lifting, which compares the results to my local system clock.
+
+
+    ## Installing the NTP Library
+
+
+    The **ntplib**  is available for download at **https://pypi.python.org/pypi/ntplib/**
+     as shown in the following figure.
+
+
+    The library provides a simple interface to NTP servers with the help of methods
+    that can translate NTP protocol fields. This helps access other key values such
+    as leap seconds.
+
+
+    ![Image](OEBPS/Image00026.jpg)
+
+
+    The following Python program helps in understanding the usage of NTP.
+
+
+    import ntplib
+
+
+    import time
+
+
+    NIST = ''nist1-macon.macon.ga.us''
+
+
+    ntp = ntplib . NTPClient ()
+
+
+    ntpResponse = ntp . request ( NIST )
+
+
+    if ( ntpResponse ):
+
+
+    now = time . time ()
+
+
+    diff = now - ntpResponse . tx_time
+
+
+    print diff ;
+
+
+    The above program will produce the following output.
+
+
+    ![Image](OEBPS/Image00027.jpg)
+
+
+    The difference in time is calculated in the above program. These calculations
+    help in forensic investigations. The network data obtained is fundamentally different
+    than the analysis of data found on the hard drive.
+
+
+    The difference in time zones or getting accurate time zones can help in gathering
+    evidence for capturing the messages through this protocol.
+
+
+    # Python Forensics - Multiprocessing Support
+
+
+    Forensic specialists normally find it difficult to apply digital solutions to
+    analyze the mountains of digital evidence in common crimes. Most digital investigation
+    tools are single threaded and they can execute only one command at a time.
+
+
+    In this chapter, we will focus on the multiprocessing capabilities of Python,
+    which can relate to the common forensic challenges.
+
+
+    ## Multiprocessing
+
+
+    Multiprocessing is defined as the computer system''s ability to support more than
+    one process. The operating systems that support multiprocessing enable several
+    programs to run concurrently.
+
+
+    There are various types of multiprocessing such as **symmetric**  and **asymmetric
+    processing** . The following diagram refers to a symmetric multiprocessing system
+    which is usually followed in forensic investigation.
+
+
+    ![Image](OEBPS/Image00028.jpg)
+
+
+    ### Example
+
+
+    The following code shows how different processes are listed internally in Python
+    programming.
+
+
+    import random
+
+
+    import multiprocessing
+
+
+    def list_append ( count , id , out_list ):
+
+
+    #appends the count of number of processes which takes place at a time
+
+
+    for i in range ( count ):
+
+
+    out_list . append ( random . random ())
+
+
+    if __name__ == "__main__" :
+
+
+    size = 999
+
+
+    procs = 2
+
+
+    # Create a list of jobs and then iterate through
+
+
+    # the number of processes appending each process to
+
+
+    # the job list
+
+
+    jobs = []
+
+
+    for i in range ( 0 , procs ):
+
+
+    out_list = list () #list of processes
+
+
+    process1 = multiprocessing . Process (
+
+
+    target = list_append , args = ( size , i , out_list ))
+
+
+    # appends the list of processes
+
+
+    jobs . append ( process )
+
+
+    # Calculate the random number of processes
+
+
+    for j in jobs :
+
+
+    j . start () #initiate the process
+
+
+    # After the processes have finished execution
+
+
+    for j in jobs :
+
+
+    j . join ()
+
+
+    print "List processing complete."
+
+
+    Here, the function **list_append()**  helps in listing the set of processes in
+    the system.
+
+
+    ### Output
+
+
+    Our code will produce the following output −
+
+
+    ![Image](OEBPS/Image00029.jpg)
+
+
+    # Python Forensics - Memory and Forensics
+
+
+    In this chapter, we will focus on investigating the volatile memory with the help
+    of **Volatility** , a Python-based forensics framework applicable on the following
+    platforms: **Android**  and **Linux** .
+
+
+    ## Volatile Memory
+
+
+    Volatile memory is a type of storage where the contents get erased when the system''s
+    power is turned off or interrupted. RAM is the best example of a volatile memory.
+    It means, if you were working on a document that has not been saved to a non-volatile
+    memory, such as a hard drive, and the computer lost power, then all the data will
+    be lost.
+
+
+    In general, volatile memory forensics follow the same pattern as other forensic
+    investigations −
+
+
+    *   Selecting the target of the investigation
+
+
+    *   Acquiring forensic data
+
+
+    *   Forensic analysis
+
+
+    The basic **volatility plugins**  which are used for Android gathers **RAM dump**
+     for analysis. Once the RAM dump is gathered for analysis, it is important to
+    start hunting for malware in RAM.
+
+
+    ## YARA Rules
+
+
+    YARA is a popular tool which provides a robust language, is compatible with Perl-based
+    Regular Expressions, and is used to examine the suspected files/directories and
+    match strings.
+
+
+    In this section, we will use YARA based on the pattern matching implementation
+    and combine them with utility power. The complete process will be beneficial for
+    forensic analysis.
+
+
+    ### Example
+
+
+    Consider the following code. This code helps in extracting the code.
+
+
+    import operator
+
+
+    import os
+
+
+    import sys
+
+
+    sys . path . insert ( 0 , os . getcwd ())
+
+
+    import plyara . interp as interp
+
+
+    # Plyara is a script that lexes and parses a file consisting of one more Yara
+
+
+    # rules into a python dictionary representation.
+
+
+    if __name__ == ''__main__'' :
+
+
+    file_to_analyze = sys . argv [ 1 ]
+
+
+    rulesDict = interp . parseString ( open ( file_to_analyze ). read ())
+
+
+    authors = {}
+
+
+    imps = {}
+
+
+    meta_keys = {}
+
+
+    max_strings = []
+
+
+    max_string_len = 0
+
+
+    tags = {}
+
+
+    rule_count = 0
+
+
+    for rule in rulesDict :
+
+
+    rule_count += 1
+
+
+    # Imports
+
+
+    if ''imports'' in rule :
+
+
+    for imp in rule [ ''imports'' ]:
+
+
+    imp = imp . replace ( ''"'' , '''' )
+
+
+    if imp in imps :
+
+
+    imps [ imp ] += 1
+
+
+    else :
+
+
+    imps [ imp ] = 1
+
+
+    # Tags
+
+
+    if ''tags'' in rule :
+
+
+    for tag in rule [ ''tags'' ]:
+
+
+    if tag in tags :
+
+
+    tags [ tag ] += 1
+
+
+    else :
+
+
+    tags [ tag ] = 1
+
+
+    # Metadata
+
+
+    if ''metadata'' in rule :
+
+
+    for key in rule [ ''metadata'' ]:
+
+
+    if key in meta_keys :
+
+
+    meta_keys [ key ] += 1
+
+
+    else :
+
+
+    meta_keys [ key ] = 1
+
+
+    if key in [ ''Author'' , ''author'' ]:
+
+
+    if rule [ ''metadata'' ][ key ] in authors :
+
+
+    authors [ rule [ ''metadata'' ][ key ]] += 1
+
+
+    else :
+
+
+    authors [ rule [ ''metadata'' ][ key ]] = 1
+
+
+    #Strings
+
+
+    if ''strings'' in rule :
+
+
+    for strr in rule [ ''strings'' ]:
+
+
+    if len ( strr [ ''value'' ]) > max_string_len :
+
+
+    max_string_len = len ( strr [ ''value'' ])
+
+
+    max_strings = [( rule [ ''rule_name'' ], strr [ ''name'' ], strr [ ''value'' ])]
+
+
+    elif len ( strr [ ''value'' ]) == max_string_len :
+
+
+    max_strings . append (( rule [ ''rule_name'' ], strr [ ''key'' ], strr [ ''value''
+    ]))
+
+
+    print ( "\nThe number of rules implemented" + str ( rule_count ))
+
+
+    ordered_meta_keys = sorted ( meta_keys . items (), key = operator . itemgetter
+    ( 1 ),
+
+
+    reverse = True )
+
+
+    ordered_authors = sorted ( authors . items (), key = operator . itemgetter ( 1
+    ),
+
+
+    reverse = True )
+
+
+    ordered_imps = sorted ( imps . items (), key = operator . itemgetter ( 1 ), reverse
+    = True )
+
+
+    ordered_tags = sorted ( tags . items (), key = operator . itemgetter ( 1 ), reverse
+    = True )
+
+
+    The above code will produce the following output.
+
+
+    ![Image](OEBPS/Image00030.jpg)'
+  trans: " \n *   这是实际搜索以获取智能手机中存储的密码/PIN 的长度。\n\n这组规则有助于获取适当的盐值数据。\n\n![Image](img/Image00024.jpg)\n\
+    \n# Python 取证 - 网络时间协议\n\n用于同步时间且已被广泛接受为实践的最广泛使用的协议是通过网络时间协议（NTP）完成的。\n\nNTP 使用用户数据报协议（UDP），该协议在服务器和希望与给定时间源同步的客户端之间传输数据包时使用最少的时间。\n\
+    \n![Image](img/Image00025.gif)\n\n网络时间协议的特点如下 −\n\n*   默认服务器端口是 123。\n\n*   该协议由许多与国家实验室同步的可访问时间服务器组成。\n\
+    \n*   NTP 协议标准由 IETF 管理，拟议标准是 RFC 5905，标题为\"网络时间协议版本 4：协议和算法规范\"[NTP RFC]\n\n\
+    *   操作系统、程序和应用程序使用 NTP 以适当的方式同步时间。\n\n在本章中，我们将重点介绍 Python 中 NTP 的使用，这可以通过第三方 Python\
+    \ 库 `ntplib` 实现。该库高效地处理了繁重的工作，将结果与我的本地系统时钟进行比较。\n\n## 安装 NTP 库\n\n`ntplib` 可在\
+    \ `https://pypi.python.org/pypi/ntplib/` 下载，如下图所示。\n\n该库借助能够翻译 NTP 协议字段的方法，提供了与\
+    \ NTP 服务器的简单接口。这有助于访问其他关键值，如闰秒。\n\n![Image](img/Image00026.jpg)\n\n以下 Python 程序有助于理解\
+    \ NTP 的使用。\n\n```\nimport ntplib\nimport time\n\nNIST = 'nist1-macon.macon.ga.us'\n\
+    ntp = ntplib.NTPClient()\nntpResponse = ntp.request(NIST)\n\nif (ntpResponse):\n\
+    \    now = time.time()\n    diff = now - ntpResponse.tx_time\n    print diff;\n\
+    ```\n\n上述程序将产生以下输出。\n\n![Image](img/Image00027.jpg)\n\n在上述程序中计算了时间差。这些计算有助于取证调查。获取的网络数据与硬盘上发现的数据分析根本不同。\n\
+    \n时区差异或获取准确的时区可以帮助收集通过此协议捕获消息的证据。\n\n# Python 取证 - 多进程支持\n\n取证专家通常发现很难应用数字解决方案来分析普通犯罪中大量的数字证据。大多数数字调查工具是单线程的，它们一次只能执行一个命令。\n\
+    \n在本章中，我们将重点介绍 Python 的多进程能力，这可以与常见的取证挑战相关联。\n\n## 多进程\n\n多进程被定义为计算机系统支持多个进程的能力。支持多进程的操作系统使多个程序能够同时运行。\n\
+    \n有多种类型的多进程，如`对称`和`非对称处理`。下图指的是对称多进程系统，这通常在取证调查中使用。\n\n![Image](img/Image00028.jpg)\n\
+    \n### 示例\n\n以下代码显示了不同进程在 Python 编程中是如何在内部列出的。\n\n```\nimport random\nimport multiprocessing\n\
+    \ndef list_append(count, id, out_list):\n    #appends the count of number of processes\
+    \ which takes place at a time\n    for i in range(count):\n        out_list.append(random.random())\n\
+    \nif __name__ == \"__main__\":\n    size = 999\n    procs = 2\n\n    # Create\
+    \ a list of jobs and then iterate through\n    # the number of processes appending\
+    \ each process to\n    # the job list\n    jobs = []\n    for i in range(0, procs):\n\
+    \        out_list = list() #list of processes\n        process1 = multiprocessing.Process(\n\
+    \            target=list_append, args=(size, i, out_list))\n        # appends\
+    \ the list of processes\n        jobs.append(process)\n\n    # Calculate the random\
+    \ number of processes\n    for j in jobs:\n        j.start() #initiate the process\n\
+    \n    # After the processes have finished execution\n    for j in jobs:\n    \
+    \    j.join()\n\n    print \"List processing complete.\"\n```\n\n这里，函数 `list_append()`\
+    \ 有助于列出系统中的进程集合。\n\n### 输出\n\n我们的代码将产生以下输出 −\n\n![Image](img/Image00029.jpg)\n\
+    \n# Python 取证 - 内存与取证\n\n在本章中，我们将重点介绍借助 `Volatility` 调查易失性内存，这是一个基于 Python 的取证框架，适用于以下平台：`Android`\
+    \ 和 `Linux`。\n\n## 易失性内存\n\n易失性内存是一种存储类型，当系统电源关闭或中断时，其内容会被擦除。RAM 是易失性内存的最佳例子。这意味着，如果您正在处理一个尚未保存到非易失性内存（如硬盘）的文档，而计算机断电，那么所有数据都将丢失。\n\
+    \n一般来说，易失性内存取证遵循与其他取证调查相同的模式 −\n\n*   选择调查目标\n\n*   获取取证数据\n\n*   取证分析\n\n用于 Android\
+    \ 的基本 `volatility 插件` 收集 `RAM 转储` 进行分析。一旦收集到 RAM 转储进行分析，重要的是开始寻找 RAM 中的恶意软件。\n\
+    \n## YARA 规则\n\nYARA 是一个流行的工具，它提供了一种强大的语言，与基于 Perl 的正则表达式兼容，用于检查可疑的文件/目录并匹配字符串。\n\
+    \n在本节中，我们将使用基于模式匹配实现的 YARA，并将其与实用功能相结合。整个过程将对取证分析有益。\n\n### 示例\n\n考虑以下代码。此代码有助于提取代码。\n\
+    \n```\nimport operator\nimport os\nimport sys\n\nsys.path.insert(0, os.getcwd())\n\
+    \nimport plyara.interp as interp\n\n# Plyara is a script that lexes and parses\
+    \ a file consisting of one more Yara\n# rules into a python dictionary representation.\n\
+    \nif __name__ == '__main__':\n    file_to_analyze = sys.argv[1]\n    rulesDict\
+    \ = interp.parseString(open(file_to_analyze).read())\n\n    authors = {}\n   \
+    \ imps = {}\n    meta_keys = {}\n    max_strings = []\n    max_string_len = 0\n\
+    \    tags = {}\n    rule_count = 0\n\n    for rule in rulesDict:\n        rule_count\
+    \ += 1\n\n        # Imports\n        if 'imports' in rule:\n            for imp\
+    \ in rule['imports']:\n                imp = imp.replace('\"', '')\n         \
+    \       if imp in imps:\n                    imps[imp] += 1\n                else:\n\
+    \                    imps[imp] = 1\n\n        # Tags\n        if 'tags' in rule:\n\
+    \            for tag in rule['tags']:\n                if tag in tags:\n     \
+    \               tags[tag] += 1\n                else:\n                    tags[tag]\
+    \ = 1\n\n        # Metadata\n        if 'metadata' in rule:\n            for key\
+    \ in rule['metadata']:\n                if key in meta_keys:\n               \
+    \     meta_keys[key] += 1\n                else:\n                    meta_keys[key]\
+    \ = 1\n\n                if key in ['Author', 'author']:\n                   \
+    \ if rule['metadata'][key] in authors:\n                        authors[rule['metadata'][key]]\
+    \ += 1\n                    else:\n                        authors[rule['metadata'][key]]\
+    \ = 1\n\n        #Strings\n        if 'strings' in rule:\n            for strr\
+    \ in rule['strings']:\n                if len(strr['value']) > max_string_len:\n\
+    \                    max_string_len = len(strr['value'])\n                   \
+    \ max_strings = [(rule['rule_name'], strr['name'], strr['value'])]\n         \
+    \       elif len(strr['value']) == max_string_len:\n                    max_strings.append((rule['rule_name'],\
+    \ strr['key'], strr['value']))\n\n    print(\"\\nThe number of rules implemented\"\
+    \ + str(rule_count))\n\n    ordered_meta_keys = sorted(meta_keys.items(), key=operator.itemgetter(1),\n\
+    \        reverse=True)\n    ordered_authors = sorted(authors.items(), key=operator.itemgetter(1),\n\
+    \        reverse=True)\n    ordered_imps = sorted(imps.items(), key=operator.itemgetterUNSORTED(1),\
+    \ reverse=True)\n    ordered_tags = sorted(tags.items(), key=operator.itemgetter(1),\
+    \ reverse=True)\n```\n\n上述代码将产生以下输出。\n\n![Image](img/Image00030.jpg)\n"
+- fmt: " The number of YARA rules implemented helps in giving a better picture of\
+    \ the suspected files. Indirectly, the list of suspected files help in gathering\
+    \ appropriate information for forensics.\n\nFollowing is the source code in github:\
+    \ `https://github.com/radhikascs/Python_yara`\n\n# Python Forensics in Linux\n\
+    \nThe major concern of digital investigations is to secure important evidences\
+    \ or data with encryption or any other format. The basic example is storing the\
+    \ passwords. It is therefore necessary to understand the usage of Linux operating\
+    \ system for digital forensic implementation to secure these valuable data.\n\n\
+    Information for all the local users are mostly stored in the following two files\
+    \ −\n\n* `/etc/passwd`\n* `etc/shadow`\n\nThe first one is mandatory, which stores\
+    \ all the passwords. The second file is optional and it stores information about\
+    \ the local users including the hashed passwords.\n\nIssues arise regarding the\
+    \ security issue of storing the password information in a file, which is readable\
+    \ by every user. Therefore, hashed passwords are stored in `/etc/passwd`, where\
+    \ the content is replaced by a special value `\"x\"`.\n\nThe corresponding hashes\
+    \ have to be looked up in `/etc/shadow`. The settings in `/etc/passwd` may override\
+    \ the details in `/etc/shadow`.\n\nBoth the text files in Linux include one entry\
+    \ per line and the entry consists of multiple fields, separated by colons.\n\n\
+    The format of `/etc/passwd` is as follows −\n\n| Sr.No. | Field Name & Description\
+    \ |\n|---|---|\n| 1 | UsernameThis field consists of the attributes of human-readable\
+    \ format |\n| 2 | Password hashIt consists of the password in an encoded form\
+    \ according to the Posix crypt function |\n\nIf the hash password is saved as\
+    \ `empty`, then the corresponding user will not require any password to log into\
+    \ the system. If this field contains a value that cannot be generated by the hash\
+    \ algorithm, such as an exclamation mark, then the user cannot log on using a\
+    \ password.\n\nA user with a locked password can still log on using other authentication\
+    \ mechanisms, for example, SSH keys. As mentioned earlier, the special value `\"\
+    x\"` means that the password hash has to be found in the shadow file.\n\nThe `password\
+    \ hash` includes the following −\n\n* `Encrypted salt` − The `encrypted salt`\
+    \ helps maintain the screen locks, pins, and passwords.\n* `Numerical user ID`\
+    \ − This field denotes the ID of the user. The Linux kernel assigns this user\
+    \ ID to the system.\n* `Numerical group ID` − This field refers to the primary\
+    \ group of the user.\n* `Home directory` − The new processes are started with\
+    \ a reference of this directory.\n* `Command shell` − This optional field denotes\
+    \ the default shell that is to be started after a successful login to the system.\n\
+    \nDigital forensics include collecting the information which is relevant to tracking\
+    \ an evidence. Hence, the user ids are useful in maintaining the records.\n\n\
+    Using Python, all of this information can be automatically analyzed for the Indicators\
+    \ of Analysis, reconstructing the recent system activity. Tracking is simple and\
+    \ easy with the implementation of Linux Shell.\n\n## Python Programming with Linux\n\
+    \n### Example\n\n```\nimport sys\nimport hashlib\nimport getpass\n\ndef main (\
+    \ argv ):\n    print '\\nUser & Password Storage Program in Linux for forensic\
+    \ detection v.01\\n'\n    if raw_input ( 'The file ' + sys . argv [ 1 ] + ' will\
+    \ be erased or overwrite if it exists .\\nDo you wish to continue (Y/n): ' ) not\
+    \ in ( 'Y' , 'y' ) :\n        sys . exit ( '\\nChanges were not recorded\\n' )\n\
+    \    user_name = raw_input ( 'Please Enter a User Name: ' )\n    password = hashlib\
+    \ . sha224 ( getpass . getpass ( 'Please Enter a Password:' )). hexdigest ()\n\
+    \    # Passwords which are hashed\n    try :\n        file_conn = open ( sys .\
+    \ argv [ 1 ], 'w' )\n        file_conn . write ( user_name + '\\n' )\n       \
+    \ file_conn . write ( password + '\\n' )\n        file_conn . close ()\n    except\
+    \ :\n        sys . exit ( 'There was a problem writing the passwords to file!'\
+    \ )\n\nif __name__ == \"__main__\" :\n    main ( sys . argv [ 1 :])\n```\n\n###\
+    \ Output\n\nThe password is stored in a hexadecimal format in `pass_db.txt` as\
+    \ shown in the following screenshot. The text files are saved for further use\
+    \ in computational forensics.\n\n![Image](OEBPS/Image00031.jpg)\n\n# Python Forensics\
+    \ - Indicators of Compromise\n\nIndicators of Compromise (IOC) is defined as \"\
+    pieces of forensic data, which includes data found in system log entries or files,\
+    \ that identify potentially malicious activity on a system or network.\"\n\nBy\
+    \ monitoring for IOC, organizations can detect attacks and act quickly to prevent\
+    \ such breaches from occurring or limit damages by stopping attacks in earlier\
+    \ stages.\n\nThere are some use-cases, which allow querying the forensic artifacts\
+    \ such as −\n\n* Looking for a specific file by MD5\n* Searching for a specific\
+    \ entity, which is actually stored in the memory\n* Specific entry or set of entries,\
+    \ which is stored in Windows registry\n\nThe combination of all the above provides\
+    \ better results in searching artifacts. As mentioned above, Windows registry\
+    \ gives a perfect platform in generating and maintaining IOC, which directly helps\
+    \ in computational forensics.\n\n## Methodology\n\n* Look for the locations in\
+    \ the file system and specifically for now into Windows registry.\n* Search for\
+    \ the set of artifacts, which have been designed by forensic tools.\n* Look for\
+    \ the signs of any adverse activities.\n\n## Investigative Life Cycle\n\nInvestigative\
+    \ Life Cycle follows IOC and it searches for specific entries in a registry.\n\
+    \n* `Stage 1: Initial Evidence` − Evidence of the compromise is detected either\
+    \ on a host or on the network. The responders will investigate and identify the\
+    \ exact solution, which is a concrete forensic indicator.\n* `Stage 2: Create\
+    \ IOCs for Host & Network` − Following the data collected, the IOC is created,\
+    \ which is easily possible with Windows registry. The flexibility of OpenIOC gives\
+    \ limitless number of permutations on how an Indicator can be crafted.\n* `Stage\
+    \ 3: Deploy IOCs in the Enterprise` − Once the specified IOC has been created,\
+    \ the investigator will deploy these technologies with the help of API in Windows\
+    \ registers.\n* `Stage 4: Identification of Suspects` − The deployment of IOC\
+    \ helps in the identification of suspects in a normal way. Even additional systems\
+    \ will be identified.\n* `Stage 5: Collect and Analyze Evidence` − Evidences against\
+    \ the suspects are gathered and analyzed accordingly.\n* `Stage 6: Refine & Create\
+    \ New IOCs` − The investigative team can create new IOCs based of their evidences\
+    \ and data found in the enterprise and additional intelligence, and continue to\
+    \ refine their cycle.\n\nThe following illustration shows the phases of Investigative\
+    \ Life Cycle −\n\n![Image](OEBPS/Image00032.jpg)\n\n# Python Forensics - Implementation\
+    \ of Cloud\n\n`Cloud computing` can be defined as a collection of hosted services\
+    \ provided to users over the Internet. It enables organizations to consume or\
+    \ even compute the resource, which includes Virtual Machines (VMs), storage, or\
+    \ an application as a utility.\n\nOne of the most important advantages of building\
+    \ applications in Python programming language is that it includes the ability\
+    \ to deploy applications virtually on any platform, which includes `cloud` as\
+    \ well. It implies that Python can be executed on cloud servers and can also be\
+    \ launched on handy devices such as desktop, tablet, or smartphone.\n\nOne of\
+    \ the interesting perspectives is creating a cloud base with the generation of\
+    \ `Rainbow tables`. It helps in integrating single and multiprocessing versions\
+    \ of the application, which requires some considerations.\n\n## Pi Cloud\n\nPi\
+    \ Cloud is the cloud computing platform, which integrates Python programming language\
+    \ with the computing power of Amazon Web Services.\n\n![Image](OEBPS/Image00033.jpg)\n\
+    \nLet's take a look at an example of implementing Pi clouds with `rainbow tables`.\n\
+    \n## Rainbow Tables"
+  raw: 'The number of YARA rules implemented helps in giving a better picture of the
+    suspected files. Indirectly, the list of suspected files help in gathering appropriate
+    information for forensics.
+
+
+    Following is the source code in github: **https://github.com/radhikascs/Python_yara**
+
+
+    # Python Forensics in Linux
+
+
+    The major concern of digital investigations is to secure important evidences or
+    data with encryption or any other format. The basic example is storing the passwords.
+    It is therefore necessary to understand the usage of Linux operating system for
+    digital forensic implementation to secure these valuable data.
+
+
+    Information for all the local users are mostly stored in the following two files
+    −
+
+
+    *   /etc/passwd
+
+
+    *   etc/shadow
+
+
+    The first one is mandatory, which stores all the passwords. The second file is
+    optional and it stores information about the local users including the hashed
+    passwords.
+
+
+    Issues arise regarding the security issue of storing the password information
+    in a file, which is readable by every user. Therefore, hashed passwords are stored
+    in **/etc/passwd** , where the content is replaced by a special value "**x** ".
+
+
+    The corresponding hashes have to be looked up in **/etc/shadow** . The settings
+    in **/etc/passwd**  may override the details in **/etc/shadow** .
+
+
+    Both the text files in Linux include one entry per line and the entry consists
+    of multiple fields, separated by colons.
+
+
+    The format of **/etc/passwd**  is as follows −
+
+
+    | Sr.No. | Field Name & Description |
+
+
+    | 1 | UsernameThis field consists of the attributes of human-readable format |
+
+
+    | 2 | Password hashIt consists of the password in an encoded form according to
+    the Posix crypt function |
+
+
+    If the hash password is saved as **empty** , then the corresponding user will
+    not require any password to log into the system. If this field contains a value
+    that cannot be generated by the hash algorithm, such as an exclamation mark, then
+    the user cannot log on using a password.
+
+
+    A user with a locked password can still log on using other authentication mechanisms,
+    for example, SSH keys. As mentioned earlier, the special value "**x** " means
+    that the password hash has to be found in the shadow file.
+
+
+    The **password hash**  includes the following −
+
+
+    *   **Encrypted salt**  − The **encrypted salt**  helps maintain the screen locks,
+    pins, and passwords.
+
+
+    *   **Numerical user ID**  − This field denotes the ID of the user. The Linux
+    kernel assigns this user ID to the system.
+
+
+    *   **Numerical group ID**  − This field refers to the primary group of the user.
+
+
+    *   **Home directory**  − The new processes are started with a reference of this
+    directory.
+
+
+    *   **Command shell**  − This optional field denotes the default shell that is
+    to be started after a successful login to the system.
+
+
+    Digital forensics include collecting the information which is relevant to tracking
+    an evidence. Hence, the user ids are useful in maintaining the records.
+
+
+    Using Python, all of this information can be automatically analyzed for the Indicators
+    of Analysis, reconstructing the recent system activity. Tracking is simple and
+    easy with the implementation of Linux Shell.
+
+
+    ## Python Programming with Linux
+
+
+    ### Example
+
+
+    import sys
+
+
+    import hashlib
+
+
+    import getpass
+
+
+    def main ( argv ):
+
+
+    print ''\nUser & Password Storage Program in Linux for forensic detection v.01\n''
+
+
+    if raw_input ( ''The file '' + sys . argv [ 1 ] + '' will be erased or overwrite
+    if
+
+
+    it exists .\nDo you wish to continue (Y/n): '' ) not in ( ''Y'' , ''y'' ) :
+
+
+    sys . exit ( ''\nChanges were not recorded\n'' )
+
+
+    user_name = raw_input ( ''Please Enter a User Name: '' )
+
+
+    password = hashlib . sha224 ( getpass . getpass ( ''Please Enter a Password:''
+    )). hexdigest ()
+
+
+    # Passwords which are hashed
+
+
+    try :
+
+
+    file_conn = open ( sys . argv [ 1 ], ''w'' )
+
+
+    file_conn . write ( user_name + ''\n'' )
+
+
+    file_conn . write ( password + ''\n'' )
+
+
+    file_conn . close ()
+
+
+    except :
+
+
+    sys . exit ( ''There was a problem writing the passwords to file!'' )
+
+
+    if __name__ == "__main__" :
+
+
+    main ( sys . argv [ 1 :])
+
+
+    ### Output
+
+
+    The password is stored in a hexadecimal format in **pass_db.txt**  as shown in
+    the following screenshot. The text files are saved for further use in computational
+    forensics.
+
+
+    ![Image](OEBPS/Image00031.jpg)
+
+
+    # Python Forensics - Indicators of Compromise
+
+
+    Indicators of Compromise (IOC) is defined as "pieces of forensic data, which includes
+    data found in system log entries or files, that identify potentially malicious
+    activity on a system or network."
+
+
+    By monitoring for IOC, organizations can detect attacks and act quickly to prevent
+    such breaches from occurring or limit damages by stopping attacks in earlier stages.
+
+
+    There are some use-cases, which allow querying the forensic artifacts such as
+    −
+
+
+    *   Looking for a specific file by MD5
+
+
+    *   Searching for a specific entity, which is actually stored in the memory
+
+
+    *   Specific entry or set of entries, which is stored in Windows registry
+
+
+    The combination of all the above provides better results in searching artifacts.
+    As mentioned above, Windows registry gives a perfect platform in generating and
+    maintaining IOC, which directly helps in computational forensics.
+
+
+    ## Methodology
+
+
+    *   Look for the locations in the file system and specifically for now into Windows
+    registry.
+
+
+    *   Search for the set of artifacts, which have been designed by forensic tools.
+
+
+    *   Look for the signs of any adverse activities.
+
+
+    ## Investigative Life Cycle
+
+
+    Investigative Life Cycle follows IOC and it searches for specific entries in a
+    registry.
+
+
+    *   **Stage 1: Initial Evidence**  − Evidence of the compromise is detected either
+    on a host or on the network. The responders will investigate and identify the
+    exact solution, which is a concrete forensic indicator.
+
+
+    *   **Stage 2: Create IOCs for Host & Network**  − Following the data collected,
+    the IOC is created, which is easily possible with Windows registry. The flexibility
+    of OpenIOC gives limitless number of permutations on how an Indicator can be crafted.
+
+
+    *   **Stage 3: Deploy IOCs in the Enterprise**  − Once the specified IOC has been
+    created, the investigator will deploy these technologies with the help of API
+    in Windows registers.
+
+
+    *   **Stage 4: Identification of Suspects**  − The deployment of IOC helps in
+    the identification of suspects in a normal way. Even additional systems will be
+    identified.
+
+
+    *   **Stage 5: Collect and Analyze Evidence**  − Evidences against the suspects
+    are gathered and analyzed accordingly.
+
+
+    *   **Stage 6: Refine & Create New IOCs**  − The investigative team can create
+    new IOCs based of their evidences and data found in the enterprise and additional
+    intelligence, and continue to refine their cycle.
+
+
+    The following illustration shows the phases of Investigative Life Cycle −
+
+
+    ![Image](OEBPS/Image00032.jpg)
+
+
+    # Python Forensics - Implementation of Cloud
+
+
+    **Cloud computing**  can be defined as a collection of hosted services provided
+    to users over the Internet. It enables organizations to consume or even compute
+    the resource, which includes Virtual Machines (VMs), storage, or an application
+    as a utility.
+
+
+    One of the most important advantages of building applications in Python programming
+    language is that it includes the ability to deploy applications virtually on any
+    platform, which includes **cloud**  as well. It implies that Python can be executed
+    on cloud servers and can also be launched on handy devices such as desktop, tablet,
+    or smartphone.
+
+
+    One of the interesting perspectives is creating a cloud base with the generation
+    of **Rainbow tables** . It helps in integrating single and multiprocessing versions
+    of the application, which requires some considerations.
+
+
+    ## Pi Cloud
+
+
+    Pi Cloud is the cloud computing platform, which integrates Python programming
+    language with the computing power of Amazon Web Services.
+
+
+    ![Image](OEBPS/Image00033.jpg)
+
+
+    Let’s take a look at an example of implementing Pi clouds with **rainbow tables**
+    .
+
+
+    ## Rainbow Tables'
+  trans: " \n 已实现的 YARA 规则数量有助于更清晰地了解可疑文件。间接地，可疑文件列表有助于收集适当的取证信息。\n\n以下是 GitHub 上的源代码：`https://github.com/radhikascs/Python_yara`\n\
+    \n# Linux 中的 Python 取证\n\n数字调查的主要关注点是通过加密或其他格式来保护重要证据或数据。基本示例是存储密码。因此，有必要了解 Linux\
+    \ 操作系统在数字取证实施中的使用，以保护这些宝贵的数据。\n\n所有本地用户的信息大多存储在以下两个文件中：\n\n* `/etc/passwd`\n*\
+    \ `etc/shadow`\n\n第一个是必需的，它存储所有密码。第二个文件是可选的，它存储有关本地用户的信息，包括哈希密码。\n\n关于将密码信息存储在每个用户都可读取的文件中存在安全问题。因此，哈希密码存储在\
+    \ `/etc/passwd` 中，其中内容被特殊值 `\"x\"` 替换。\n\n相应的哈希值必须在 `/etc/shadow` 中查找。`/etc/passwd`\
+    \ 中的设置可能会覆盖 `/etc/shadow` 中的详细信息。\n\nLinux 中的两个文本文件每行包含一个条目，条目由多个字段组成，以冒号分隔。\n\
+    \n`/etc/passwd` 的格式如下：\n\n| 序号 | 字段名称及描述 |\n|---|---|\n| 1 | 用户名该字段包含人类可读格式的属性\
+    \ |\n| 2 | 密码哈希它包含根据 Posix crypt 函数编码形式的密码 |\n\n如果哈希密码保存为 `empty`，则相应用户将不需要任何密码即可登录系统。如果此字段包含哈希算法无法生成的值，例如感叹号，则用户无法使用密码登录。\n\
+    \n密码被锁定的用户仍可以使用其他身份验证机制登录，例如 SSH 密钥。如前所述，特殊值 `\"x\"` 表示密码哈希必须在 shadow 文件中查找。\n\
+    \n`password hash` 包括以下内容：\n\n* `Encrypted salt` — `encrypted salt` 有助于维护屏幕锁定、PIN\
+    \ 码和密码。\n* `Numerical user ID` — 此字段表示用户的 ID。Linux 内核将此用户 ID 分配给系统。\n* `Numerical\
+    \ group ID` — 此字段指用户的主要组。\n* `Home directory` — 新进程以此目录为参考启动。\n* `Command shell`\
+    \ — 此可选字段表示成功登录系统后要启动的默认 shell。\n\n数字取证包括收集与追踪证据相关的信息。因此，用户 ID 有助于维护记录。\n\n使用\
+    \ Python，所有这些信息都可以自动分析以获取分析指标，重建最近的系统活动。通过实施 Linux Shell，追踪变得简单且容易。\n\n## 与 Linux\
+    \ 的 Python 编程\n\n### 示例\n\n```\nimport sys\nimport hashlib\nimport getpass\n\n\
+    def main ( argv ):\n    print '\\nUser & Password Storage Program in Linux for\
+    \ forensic detection v.01\\n'\n    if raw_input ( 'The file ' + sys . argv [ 1\
+    \ ] + ' will be erased or overwrite if it exists .\\nDo you wish to continue (Y/n):\
+    \ ' ) not in ( 'Y' , 'y' ) :\n        sys . exit ( '\\nChanges were not recorded\\\
+    n' )\n    user_name = raw_input ( 'Please Enter a User Name: ' )\n    password\
+    \ = hashlib . sha224 ( getpass . getpass ( 'Please Enter a Password:' )). hexdigest\
+    \ ()\n    # Passwords which are hashed\n    try :\n        file_conn = open (\
+    \ sys . argv [ 1 ], 'w' )\n        file_conn . write ( user_name + '\\n' )\n \
+    \       file_conn . write ( password + '\\n' )\n        file_conn . close ()\n\
+    \    except :\n        sys . exit ( 'There was a problem writing the passwords\
+    \ to file!' )\n\nif __name__ == \"__main__\" :\n    main ( sys . argv [ 1 :])\n\
+    ```\n\n### 输出\n\n密码以十六进制格式存储在 `pass_db.txt` 中，如下截图所示。文本文件被保存以供计算取证进一步使用。\n\n![Image](img/Image00031.jpg)\n\
+    \n# Python 取证 - 入侵指标\n\n入侵指标（IOC）被定义为\"取证数据的片段，包括系统日志条目或文件中发现的数据，用于识别系统或网络上的潜在恶意活动。\"\
+    \n\n通过监控 IOC，组织可以检测攻击并迅速采取行动，防止此类漏洞发生，或在早期阶段阻止攻击以限制损害。\n\n有一些用例允许查询取证工件，例如：\n\n\
+    * 通过 MD5 查找特定文件\n* 搜索实际存储在内存中的特定实体\n* 存储在 Windows 注册表中的特定条目或一组条目\n\n以上所有组合在搜索工件时提供了更好的结果。如上所述，Windows\
+    \ 注册表为生成和维护 IOC 提供了完美的平台，这直接有助于计算取证。\n\n## 方法论\n\n* 在文件系统中查找位置，特别是现在进入 Windows\
+    \ 注册表。\n* 搜索由取证工具设计的一组工件。\n* 查找任何不利活动的迹象。\n\n## 调查生命周期\n\n调查生命周期遵循 IOC，并在注册表中搜索特定条目。\n\
+    \n* `第一阶段：初始证据` — 在主机或网络上检测到入侵证据。调查人员将调查并确定确切的解决方案，这是一个具体的取证指标。\n* `第二阶段：为主机和网络创建\
+    \ IOC` — 根据收集的数据，创建 IOC，这在 Windows 注册表中很容易实现。OpenIOC 的灵活性为如何构建指标提供了无限数量的排列组合。\n\
+    * `第三阶段：在企业中部署 IOC` — 一旦创建了指定的 IOC，调查人员将通过 Windows 注册表中的 API 部署这些技术。\n* `第四阶段：识别嫌疑人`\
+    \ — IOC 的部署有助于以正常方式识别嫌疑人。甚至额外的系统也会被识别。\n* `第五阶段：收集和分析证据` — 针对嫌疑人的证据被收集并相应分析。\n\
+    * `第六阶段：完善和创建新的 IOC` — 调查团队可以根据他们在企业中找到的证据和数据以及额外的情报创建新的 IOC，并继续完善他们的周期。\n\n下图显示了调查生命周期的各个阶段：\n\
+    \n![Image](img/Image00032.jpg)\n\n# Python 取证 - 云的实施\n\n`云计算` 可以定义为一组通过 Internet\
+    \ 提供给用户的托管服务。它使组织能够像使用实用程序一样消费甚至计算资源，包括虚拟机（VM）、存储或应用程序。\n\n使用 Python 编程语言构建应用程序的最重要优势之一是它包括将应用程序虚拟部署到任何平台的能力，包括\
+    \ `云`。这意味着 Python 可以在云服务器上执行，也可以在台式机、平板电脑或智能手机等便携设备上启动。\n\n一个有趣的观点是创建具有 `Rainbow\
+    \ tables` 生成的云基础。它有助于集成应用程序的单进程和多进程版本，这需要一些考虑。\n\n## Pi Cloud\n\nPi Cloud 是云计算平台，它将\
+    \ Python 编程语言与 Amazon Web Services 的计算能力集成在一起。\n\n![Image](img/Image00033.jpg)\n\
+    \n让我们看一下使用 `rainbow tables` 实现 Pi Cloud 的示例。\n\n## Rainbow Tables\n"
+- fmt: " A `rainbow table` is defined as a listing of all possible plain text permutations\
+    \ of encrypted passwords specific to a given hash algorithm.\n\n- Rainbow tables\
+    \ follow a standard pattern, which creates a list of hashed passwords.\n- A text\
+    \ file is used to generate passwords, which include characters or plain text of\
+    \ passwords to be encrypted.\n- The file is used by `Pi` cloud, which calls the\
+    \ main function to be stored.\n- The output of hashed passwords is stored in the\
+    \ text file as well.\n\nThis algorithm can be used to save passwords in the database\
+    \ as well and have a backup storage in the cloud system.\n\nThe following in-built\
+    \ program creates a list of encrypted passwords in a text file.\n\n### Example\n\
+    \n```\nimport os\n\nimport random\n\nimport hashlib\n\nimport string\n\nimport\
+    \ enchant #Rainbow tables with enchant\n\nimport cloud #importing pi-cloud\n\n\
+    \ defin randomword ( length ):\n\nreturn '' . join ( random . choice ( string\
+    \ . lowercase ) for i in range ( length ))\n\nprint ( 'Author- Radhika Subramanian'\
+    \ )\n\ndef mainroutine ():\n\nengdict = enchant . Dict ( \"en_US\" )\n\nfileb\
+    \ = open ( \"password.txt\" , \"a+\" )\n\n# Capture the values from the text file\
+    \ named password\n\nwhile True :\n\nrandomword0 = randomword ( 6 )\n\nif engdict\
+    \ . check ( randomword0 ) == True :\n\nrandomkey0 = randomword0 + str ( random\
+    \ . randint ( 0 , 99 ))\n\nelif engdict . check ( randomword0 ) == False :\n\n\
+    englist = engdict . suggest ( randomword0 )\n\nif len ( englist ) > 0 :\n\nrandomkey0\
+    \ = englist [ 0 ]+ str ( random . randint ( 0 , 99 ))\n\nelse :\n\nrandomkey0\
+    \ = randomword0 + str ( random . randint ( 0 , 99 ))\n\nrandomword3 = randomword\
+    \ ( 5 )\n\nif engdict . check ( randomword3 ) == True :\n\nrandomkey3 = randomword3\
+    \ + str ( random . randint ( 0 , 99 ))\n\nelif engdict . check ( randomword3 )\
+    \ == False :\n\nenglist = engdict . suggest ( randomword3 )\n\nif len ( englist\
+    \ ) > 0 :\n\nrandomkey3 = englist [ 0 ]+ str ( random . randint ( 0 , 99 ))\n\n\
+    else :\n\nrandomkey3 = randomword3 + str ( randomization ( 0 , 99 ))\n\nif 'randomkey0'\
+    \ and 'randomkey3' and 'randomkey1' in locals ():\n\nwhasher0 = hashlib . new\
+    \ ( \"md5\" )\n\nwhasher0 . update ( randomkey0 )\n\nwhasher3 = hashlib . new\
+    \ ( \"md5\" )\n\nwhasher3 . update ( randomkey3 )\n\nwhasher1 = hashlib . new\
+    \ ( \"md5\" )\n\nwhasher1 . update ( randomkey1 )\n\nprint ( randomkey0 + \" +\
+    \ \" + str ( whasher0 . hexdigest ())+ \"\\n\" )\n\nprint ( randomkey3 + \" +\
+    \ \" + str ( whasher3 . hexdigest ())+ \"\\n\" )\n\nprint ( randomkey1 + \" +\
+    \ \" + str ( whasher1 . hexdigest ())+ \"\\n\" )\n\nfileb . write ( randomkey0\
+    \ + \" + \" + str ( whasher0 . hexdigest ())+ \"\\n\" )\n\nfileb . write ( randomkey3\
+    \ + \" + \" + str ( whasher3 . hexdigest ())+ \"\\n\" )\n\nfileb . write ( randomkey1\
+    \ + \" + \" + str ( whasher1 . hexdigest ())+ \"\\n\" )\n\njid = cloud . call\
+    \ ( randomword ) #square(3) evaluated on PiCloud\n\ncloud . result ( jid )\n\n\
+    print ( 'Value added to cloud' )\n\nprint ( 'Password added' )\n\nmainroutine\
+    \ ()\n```\n\n### Output\n\nThis code will produce the following output −\n\n![Image](OEBPS/Image00034.jpg)\n\
+    \nThe passwords are stored in the text files, which is visible, as shown in the\
+    \ following screenshot.\n\n![Image](OEBPS/Image00035.jpg)"
+  raw: 'A **rainbow table**  is defined as a listing of all possible plain text permutations
+    of encrypted passwords specific to a given hash algorithm.
+
+
+    *   Rainbow tables follow a standard pattern, which creates a list of hashed passwords.
+
+
+    *   A text file is used to generate passwords, which include characters or plain
+    text of passwords to be encrypted.
+
+
+    *   The file is used by Pi cloud, which calls the main function to be stored.
+
+
+    *   The output of hashed passwords is stored in the text file as well.
+
+
+    This algorithm can be used to save passwords in the database as well and have
+    a backup storage in the cloud system.
+
+
+    The following in-built program creates a list of encrypted passwords in a text
+    file.
+
+
+    ### Example
+
+
+    import os
+
+
+    import random
+
+
+    import hashlib
+
+
+    import string
+
+
+    import enchant #Rainbow tables with enchant
+
+
+    import cloud #importing pi-cloud
+
+
+    def randomword ( length ):
+
+
+    return '''' . join ( random . choice ( string . lowercase ) for i in range ( length
+    ))
+
+
+    print ( ''Author- Radhika Subramanian'' )
+
+
+    def mainroutine ():
+
+
+    engdict = enchant . Dict ( "en_US" )
+
+
+    fileb = open ( "password.txt" , "a+" )
+
+
+    # Capture the values from the text file named password
+
+
+    while True :
+
+
+    randomword0 = randomword ( 6 )
+
+
+    if engdict . check ( randomword0 ) == True :
+
+
+    randomkey0 = randomword0 + str ( random . randint ( 0 , 99 ))
+
+
+    elif engdict . check ( randomword0 ) == False :
+
+
+    englist = engdict . suggest ( randomword0 )
+
+
+    if len ( englist ) > 0 :
+
+
+    randomkey0 = englist [ 0 ]+ str ( random . randint ( 0 , 99 ))
+
+
+    else :
+
+
+    randomkey0 = randomword0 + str ( random . randint ( 0 , 99 ))
+
+
+    randomword3 = randomword ( 5 )
+
+
+    if engdict . check ( randomword3 ) == True :
+
+
+    randomkey3 = randomword3 + str ( random . randint ( 0 , 99 ))
+
+
+    elif engdict . check ( randomword3 ) == False :
+
+
+    englist = engdict . suggest ( randomword3 )
+
+
+    if len ( englist ) > 0 :
+
+
+    randomkey3 = englist [ 0 ]+ str ( random . randint ( 0 , 99 ))
+
+
+    else :
+
+
+    randomkey3 = randomword3 + str ( random . randint ( 0 , 99 ))
+
+
+    if ''randomkey0'' and ''randomkey3'' and ''randomkey1'' in locals ():
+
+
+    whasher0 = hashlib . new ( "md5" )
+
+
+    whasher0 . update ( randomkey0 )
+
+
+    whasher3 = hashlib . new ( "md5" )
+
+
+    whasher3 . update ( randomkey3 )
+
+
+    whasher1 = hashlib . new ( "md5" )
+
+
+    whasher1 . update ( randomkey1 )
+
+
+    print ( randomkey0 + " + " + str ( whasher0 . hexdigest ())+ "\n" )
+
+
+    print ( randomkey3 + " + " + str ( whasher3 . hexdigest ())+ "\n" )
+
+
+    print ( randomkey1 + " + " + str ( whasher1 . hexdigest ())+ "\n" )
+
+
+    fileb . write ( randomkey0 + " + " + str ( whasher0 . hexdigest ())+ "\n" )
+
+
+    fileb . write ( randomkey3 + " + " + str ( whasher3 . hexdigest ())+ "\n" )
+
+
+    fileb . write ( randomkey1 + " + " + str ( whasher1 . hexdigest ())+ "\n" )
+
+
+    jid = cloud . call ( randomword ) #square(3) evaluated on PiCloud
+
+
+    cloud . result ( jid )
+
+
+    print ( ''Value added to cloud'' )
+
+
+    print ( ''Password added'' )
+
+
+    mainroutine ()
+
+
+    ### Output
+
+
+    This code will produce the following output −
+
+
+    ![Image](OEBPS/Image00034.jpg)
+
+
+    The passwords are stored in the text files, which is visible, as shown in the
+    following screenshot.
+
+
+    ![Image](OEBPS/Image00035.jpg)'
+  trans: " \n `rainbow table`（彩虹表）被定义为针对特定哈希算法，列出所有可能的明文密码排列的表格。\n\n- 彩虹表遵循标准模式，生成一个哈希密码列表。\n\
+    - 使用文本文件生成密码，其中包含待加密的字符或明文密码。\n- 该文件由 `Pi` cloud 使用，调用主函数进行存储。\n- 哈希密码的输出结果也存储在文本文件中。\n\
+    \n该算法还可用于将密码保存在数据库中，并在云系统中进行备份存储。\n\n以下内置程序在文本文件中创建加密密码列表。\n\n### 示例\n\n```\n\
+    import os\n\nimport random\n\nimport hashlib\n\nimport string\n\nimport enchant\
+    \ #Rainbow tables with enchant\n\nimport cloud #importing pi-cloud\n\n defin randomword\
+    \ ( length ):\n\nreturn '' . join ( random . choice ( string . lowercase ) for\
+    \ i in range ( length ))\n\nprint ( 'Author- Radhika Subramanian' )\n\ndef mainroutine\
+    \ ():\n\nengdict = enchant . Dict ( \"en_US\" )\n\nfileb = open ( \"password.txt\"\
+    \ , \"a+\" )\n\n# Capture the values from the text file named password\n\nwhile\
+    \ True :\n\nrandomword0 = randomword ( 6 )\n\nif engdict . check ( randomword0\
+    \ ) == True :\n\nrandomkey0 = randomword0 + str ( random . randint ( 0 , 99 ))\n\
+    \nelif engdict . check ( randomword0 ) == False :\n\nenglist = engdict . suggest\
+    \ ( randomword0 )\n\nif len ( englist ) > 0 :\n\nrandomkey0 = englist [ 0 ]+ str\
+    \ ( random . randint ( 0 , 99 ))\n\nelse :\n\nrandomkey0 = randomword0 + str (\
+    \ random . randint ( 0 , 99 ))\n\nrandomword3 = randomword ( 5 )\n\nif engdict\
+    \ . check ( randomword3 ) == True :\n\nrandomkey3 = randomword3 + str ( random\
+    \ . randint ( 0 , 99 ))\n\nelif engdict . check ( randomword3 ) == False :\n\n\
+    englist = engdict . suggest ( randomword3 )\n\nif len ( englist ) > 0 :\n\nrandomkey3\
+    \ = englist [ 0 ]+ str ( random . randint ( 0 , 99 ))\n\nelse :\n\nrandomkey3\
+    \ = randomword3 + str ( randomization ( 0 , 99 ))\n\nif 'randomkey0' and 'randomkey3'\
+    \ and 'randomkey1' in Mueller ():\n\nwhasher0 = hashlib . new ( \"md5\" )\n\n\
+    whasher0 . update ( randomkey0 )\n\nwhasher3 = hashlib . new ( \"md5\" )\n\nwhasher3\
+    \ . update ( randomkey3 )\n\nwhasher1 = hashlib . new ( \"md5\" )\n\nwhasher1\
+    \ . update ( randomkey1 )\n\nprint ( randomkey0 + \" + \" + str ( whasher0 . hexdigest\
+    \ ())+ \"\\n\" )\n\nprint ( randomkey3 + \" + \" + str ( whasher3 . hexdigest\
+    \ ())+ \"\\n\" )\n\nprint ( randomkey1 + \" + \" + str ( whasher1 . hexdigest\
+    \ ())+ \"\\n\" )\n\nfileb . write ( randomkey0 + \" + \" + str ( whasher0 . hexdigest\
+    \ ())+ \"\\n\" )\n\nfileb . write ( randomkey3 + \" + \" + str ( whasher3 . hexdigest\
+    \ ())+ \"\\n\" )\n\nfileb . write ( randomkey1 + \" + \" + str ( whasher1 . hexdigest\
+    \ ())+ \"\\n\" )\n\njid = cloud . call ( randomword ) #square(3) evaluated on\
+    \ PiCloud\n\ncloud . result ( jid )\n\nprint ( 'Value added to cloud' )\n\nprint\
+    \ ( 'Password added' )\n\nmainroutine ()\n```\n\n### 输出\n\n此代码将产生以下输出 −\n\n![Image](img/Image00034.jpg)\n\
+    \n密码存储在文本文件中，如下图所示。\n\n![Image](img/Image00035.jpg)\n"

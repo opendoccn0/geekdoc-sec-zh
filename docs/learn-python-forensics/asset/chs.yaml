@@ -1,0 +1,320 @@
+- " \n ![](img/cover.jpeg)\n\n版权所有 © 保留所有权利\n\n未经出版商明确书面许可，本书的任何部分不得以任何形式或任何方式复制、存储于检索系统中，或以电子、机械、影印、录音或其他方式传播。\n\
+  \n谨以此书献给即将使用它的学生们。祝你们未来事业成功，希望你们永远不要停止学习。\n\n## 目录\n\nPython 取证 - 简介\n\nPython 取证\
+  \ - Python 的安装\n\nPython 取证 - Python 概述\n\nPython 取证 - 基础取证应用\n\nPython 取证 - 哈希函数\n\
+  \nPython 取证 - 破解加密\n\nPython 取证 - 虚拟化\n\nPython 取证 - 网络取证\n\nPython 取证 - Python\
+  \ 模块\n\nPython 取证 - Dshell 和 Scapy\n\nPython 取证 - 搜索\n\nPython 取证 - 索引\n\nPython\
+  \ 取证 - Python 图像库\n\nPython 取证 - 移动取证\n\nPython 取证 - 网络时间协议\n\nPython 取证 - 多进程支持\n\
+  \nPython 取证 - 内存与取证\n\nLinux 中的 Python 取证\n\nPython 取证 - 入侵指标\n\nPython 取证 - 云的实施\n\
+  \n# Python 取证 - 简介\n\nPython 是一种通用编程语言，具有简洁、易读的代码，专业开发人员和新手程序员都能轻松理解。Python 包含许多有用的库，可与任何堆栈框架一起使用。许多实验室依靠\
+  \ Python 来构建预测的基本模型并运行实验。它还有助于控制关键的操作系统。\n\nPython 具有内置功能来支持数字调查，并在调查过程中保护证据的完整性。在本教程中，我们将解释在数字或计算取证中应用\
+  \ Python 的基本概念。\n\n## 什么是计算取证？\n\n计算取证是一个新兴的研究领域。它涉及使用数字方法解决取证问题。它利用计算科学来研究数字证据。\n\
+  \n计算取证涵盖广泛的学科，其研究对象、物质和过程主要基于模式证据，如工具痕迹、指纹、鞋印、文件等，还包括犯罪现场的生理和行为模式、DNA 和数字证据。\n\n\
+  下图展示了计算取证所涵盖的广泛学科范围。\n\n![Image](img/Image00000.gif)\n\n计算取证借助一些算法来实现。这些算法用于信号和图像处理、计算机视觉和图形学。它还包括数据挖掘、机器人和机器人技术。\n\
+  \n计算取证涉及多种数字方法。在取证中整合所有数字方法的最佳解决方案是使用像 Python 这样的通用编程语言。\n\n# Python 取证 - Python\
+  \ 的安装\n\n由于我们在计算取证的所有活动中都需要 Python，让我们逐步了解如何安装它。\n\n**步骤 1** − 访问 `https://www.python.org/downloads/`，根据您系统上的操作系统下载\
+  \ Python 的安装文件。\n\n![Image](img/Image00001.jpg)\n\n**步骤 2** − 下载包/安装程序后，点击 exe 文件开始安装过程。\n\
+  \n![Image](img/Image00002.jpg)\n\n安装完成后，您将看到以下屏幕。\n\n Portugal\n\n![Image](img/Image00003.jpg)\n\
+  \n**步骤 3** − 下一步是在您的系统中设置 Python 的环境变量。\n\n![Image](img/Image00004.jpg)\n\n**步骤\
+  \ 4** − 设置好环境变量后，在命令提示符中输入命令 `python`，以验证安装是否成功。\n\n如果安装成功，您将在控制台上看到以下输出。\n\n![Image](img/Image00005.jpg)\n\
+  \n# Python 取证 - Python 概述\n\n用 Python 编写的代码看起来与用 C 或 Pascal 等其他传统编程语言编写的代码非常相似。据说\
+  \ Python 的语法大量借鉴了 C 语言。这包括许多与 C 语言相似的 Python 关键字。\n\nPython 包含条件和循环语句，可用于准确提取取证数据。对于流程控制，它提供了\
+  \ `if/else`、`while` 以及高级的 `for` 语句，可以遍历任何\"可迭代\"对象。\n\n```\nif a < b :\n    max\
+  \ = b\nelse :\n    max = a\n```\n\nPython 与其他编程语言的主要区别在于其使用**动态类型**。它使用引用对象的变量名。这些变量无需声明。\n\
+  \n## 数据类型\n\nPython 包含一组内置数据类型，如字符串、布尔值、数字等。还有不可变类型，即执行期间不能更改的值。\n\nPython 还有复合内置数据类型，包括不可变数组\
+  \ `tuples`（元组）、`lists`（列表）和作为哈希表的 `dictionaries`（字典）。它们都用于数字取证中，在收集证据时存储值。\n\n##\
+  \ 第三方模块和包\n\nPython 支持模块和/或包组，也称为**第三方模块**（相关代码分组在单个源文件中），用于组织程序。\n\nPython 包含广泛的标准库，这是其在计算取证中流行的主要原因之一。\n\
+  \n## Python 代码的生命周期\n\n* 首先，当您执行 Python 代码时，解释器会检查代码中的语法错误。如果解释器发现任何语法错误，则会立即显示为错误消息。\n\
+  \n* 如果没有语法错误，则代码被编译生成**字节码**，并发送到 PVM（Python 虚拟机）。\n\n* PVM 检查字节码中的任何运行时或逻辑错误。如果\
+  \ PVM 发现任何运行时错误，则会立即报告为错误消息。\n\n* 如果字节码没有错误，则代码被处理，您将获得其输出。\n\n下图以图形方式展示了 Python\
+  \ 代码如何首先被解释以生成字节码，以及字节码如何被 PVM 处理以产生输出。\n\n![Image](img/Image00006.gif)\n\n# Python\
+  \ 取证 - 基础取证应用\n\n要按照取证指南创建应用程序，重要的是理解并遵循其命名约定和模式。\n\n## 命名约定\n\n在开发 Python 取证应用程序期间，需要遵循的规则和约定如下表所示。\n\
+  \n| 常量 | 大写，下划线分隔 | `HIGH_TEMPERATURE` |\n| 局部变量名 | 小写，驼峰式（下划线可选） | `currentTemperature`\
+  \ |\n| 全局变量名 | 前缀 gl 小写，驼峰式（下划线可选） | `gl_maximumRecordedTemperature` |\n| 函数名 |\
+  \ 大写，驼峰式（下划线可选），主动语态 | `ConvertFarenheitToCentigrade(...)` |\n| 对象名 | 前缀 ob_ 小写，驼峰式\
+  \ | `ob_myTempRecorder` |\n\n\n \n | 模块 | 下划线后跟小写字母和驼峰式命名 | `_tempRecorder` |\n\n\
+  | 类名 | 前缀 `class_` 然后接驼峰式命名，保持简洁 | `class_TempSystem` |\n\n让我们通过一个场景来理解命名约定在计算取证中的重要性。假设我们有一个通常用于加密数据的哈希算法。这种单向哈希算法以二进制数据流作为输入；这可以是密码、文件、二进制数据或任何数字数据。哈希算法随后根据接收到的输入数据生成一个**消息摘要**（`md`）。\n\
+  \n实际上不可能创建一个新的二进制输入来生成给定的消息摘要。即使二进制输入数据中只有一位发生变化，也会生成一个与之前不同的唯一消息。\n\n### 示例\n\n\
+  请看下面这个遵循上述约定的示例程序。\n\n```\nimport sys , string , md5 # 必要的库\n\nprint \"Please enter\
+  \ your full name\"\n\nline = sys . stdin . readline ()\n\nline = line . rstrip ()\n\
+  \nmd5_object = md5 . new ()\n\nmd5_object . update ( line )\n\nprint md5_object\
+  \ . hexdigest () # 根据哈希算法即 md5 打印输出\n\nexit\n```\n\n上述程序产生以下输出。\n\n![Image](img/Image00007.jpg)\n\
+  \n在这个程序中，Python 脚本接受输入（您的全名）并按照 `md5` 哈希算法进行转换。它对数据进行加密并在需要时保护信息。根据取证指南，证据或其他证明的名称可以通过这种方式进行保护。\n\
+  \n# Python 取证 - 哈希函数\n\n**哈希函数**被定义为将大量数据映射到具有指定长度的固定值的函数。该函数确保相同的输入产生相同的输出，这实际上被定义为哈希值。哈希值包含具有特定信息的特征。\n\
+  \n该函数实际上是不可逆的。因此，任何第三方攻击如暴力破解攻击实际上都是不可能的。此外，这种算法被称为**单向加密算法**。\n\n理想的加密哈希函数具有四个主要特性\
+  \ −\n\n* 对于任何给定输入，计算哈希值必须很容易。\n* 从其哈希值生成原始输入必须是不可行的。\n* 在不改变哈希值的情况下修改输入必须是不可行的。\n\
+  * 找到两个具有相同哈希值的不同输入必须是不可行的。\n\n### 示例\n\n考虑以下示例，它有助于使用十六进制格式的字符来匹配密码。\n\n```\nimport\
+  \ uuid\n\nimport hashlib\n\ndef hash_password ( password ):\n\n## userid 用于生成随机数\n\
+  \nsalt = uuid . uuid4 (). hex #salt 以十六进制值存储\n\nreturn hashlib . sha256 ( salt .\
+  \ encode () + password . encode ()). hexdigest () + ':' + salt\n\ndef check_password\
+  \ ( hashed_password , user_password ):\n\n## hexdigest 用作存储密码的算法\n\npassword , salt\
+  \ = hashed_password . split ( ':' )\n\nreturn password == hashlib . sha256 ( salt\
+  \ . encode ()\n\n+ user_password . encode ()). hexdigest ()\n\nnew_pass = raw_input\
+  \ ( 'Please enter required password ' )\n\nhashed_password = hash_password ( new_pass\
+  \ )\n\nprint ( 'The string to store in the db is: ' + hashed_password )\n\nold_pass\
+  \ = raw_input ( 'Re-enter new password ' )\n\nif check_password ( hashed_password\
+  \ , old_pass ):\n\nprint ( 'Yuppie!! You entered the right password' )\n\nelse :\n\
+  \nprint ( 'Oops! I am sorry but the password does not match' )\n```\n\n### 流程图\n\
+  \n我们借助以下流程图解释了该程序的逻辑 −\n\n![Image](img/Image00008.gif)\n\n### 输出\n\n我们的代码将产生以下输出\
+  \ −\n\n![Image](img/Image00009.jpg)\n\n两次输入的密码与哈希函数匹配。这确保了两次输入的密码是准确的，这有助于收集有用的数据并将其以加密格式保存。\n\
+  \n# Python 取证 - 破解加密\n\n在本章中，我们将学习如何破解在分析和取证过程中获取的文本数据。\n\n密码学中的明文是一些正常的可读文本，例如消息。另一方面，密文是输入明文后从加密算法获取的输出。\n\
+  \n将明文消息转换为密文的简单算法是凯撒密码，由朱利叶斯·凯撒发明，用于向敌人保密明文。该密码涉及将消息中的每个字母在字母表中\"向前\"移动三位。\n\n以下是演示说明。\n\
+  \n```\na → D\n\nb → E\n\nc → F\n\n....\n\nw → Z\n\nx → A\n\ny → B\n\nz → C\n```\n\
+  \n### 示例\n\n运行 Python 脚本时输入的消息会给出所有字符的可能性，这用于模式证据。\n\n使用的模式证据类型如下 −\n\n* 轮胎痕迹和印记\n\
+  * 压痕\n* 指纹\n\n每个生物识别数据都包含矢量数据，我们需要破解这些数据以收集确凿的证据。\n\n以下 Python 代码展示了如何从明文生成密文 −\n\
+  \n```\nimport sys\n\ndef decrypt ( k , cipher ):\n\nplaintext = ''\n\nfor each in\
+  \ cipher :\n\np = ( ord ( each )- k ) % 126\n\nif p < 32 :\n\np += 95\n\nplaintext\
+  \ += chr ( p )\n\nprint plaintext\n\ndef main ( argv ):\n\nif ( len ( sys . argv\
+  \ ) != 1 ):\n\nsys . exit ( 'Usage: cracking.py' )\n\ncipher = raw_input ( 'Enter\
+  \ message: ' )\n\nfor i in range ( 1 , 95 , 1 ):\n\ndecrypt ( i , cipher )\n\nif\
+  \ __name__ == \"__main__\" :\n\nmain ( sys . argv [ 1 :])\n```\n\n### 输出\n\n现在，检查此代码的输出。当我们输入简单文本\
+  \ \"Radhika\" 时，程序将生成以下密文。\n\n![Image](img/Image00010.jpg)\n\n# Python 取证 - 虚拟化\n\
+  \n**虚拟化**是模拟 IT 系统（如服务器、工作站、网络和存储）的过程。它不过是创建操作系统、服务器、存储设备或网络进程的虚拟版本而非实际版本。\n\n帮助模拟虚拟硬件的主要组件被定义为**管理程序**。\n\
+  \n下图解释了使用的两种主要系统虚拟化类型。\n\n![Image](img/Image00011.gif)\n\n虚拟化已在计算取证中以多种方式使用。它以这种方式帮助分析师，即工作站可以在每次调查时处于经过验证的状态使用。通过将驱动器的\
+  \ `dd` 映像作为辅助驱动器附加到虚拟机，数据恢复是可能的。同一台机器可用作恢复软件来收集证据。\n\n以下示例有助于理解借助 Python 编程语言创建虚拟机的过程。\n\
+  \n**步骤 1** − 将虚拟机命名为 `'dummy1'`。\n\n每个虚拟机必须具有最低 512 MB 的内存容量，以字节表示。\n\n```\nvm_memory\
+  \ = 512 * 1024 * 1024\n```\n\n**步骤 2** − 虚拟机必须附加到已计算的默认集群。\n\n```\nvm_cluster =\
+  \ api . clusters . get ( name = \"Default\" )\n```\n\n**步骤 3** − 虚拟机必须从虚拟硬盘驱动器启动。\n\
+  \n```\nvm_os = params . OperatingSystem ( boot = [ params . Boot ( dev = \"hd\"\
+  \ )])\n```\n\n在使用 vms 集合的 add 方法添加到虚拟机之前，所有选项都组合到一个虚拟机参数对象中。\n\n### 示例\n\n以下是添加虚拟机的完整\
+  \ Python 脚本。\n\n```\nfrom ovirtsdk . api import API #导入 API 库\n\nfrom ovirtsdk .\
+  \ xml import params\n\ntry : #虚拟机需要 API 凭据\n\napi = API ( url = \"https://HOST\"\
+  \ ,\n\nusername = \"Radhika\" ,\n\npassword = \"a@123\" ,\n\nca_file = \"ca.crt\"\
+  \ )\n\nvm_name = \"dummy1\"\n\nvm_memory = 512 * 1024 * 1024 #以字节计算内存\n\nvm_cluster\
+  \ = api . clusters . get ( name = \"Default\" )\n\nvm_template = api . templates\
+  \ . get ( name = \"Blank\" )\n\n#将参数分配给操作系统\n\nvm_os = params . OperatingSystem\
+  \ ( boot = [ params . Boot ( dev = \"hd\" )])\n```\n\n\n \n ```python\nvm_params\
+  \ = params.VM(name=vm_name,\nmemory=vm_memory,\ncluster=vm_cluster,\ntemplate=vm_template\n\
+  os = vm_os)\ntry:\napi.vms.add(vm=vm_params)\nprint \"Virtual machine '%s' added.\"\
+  \ % vm_name #output if it is successful.\nexcept Exception as ex:\nprint \"Adding\
+  \ virtual machine '%s' failed: %s\" % (vm_name, ex)\napi.disconnect()\nexcept Exception\
+  \ as ex:\nprint \"Unexpected error: %s\" % ex\n```\n\n### 输出\n\n我们的代码将产生以下输出 −\n\
+  \n![Image](img/Image00012.jpg)\n\n# Python 取证 - 网络取证\n\n现代网络环境的场景使得调查工作可能因诸多困难而充满挑战。无论您是在响应违规支持、调查内部人员活动、执行与漏洞相关的评估，还是验证法规合规性，都可能出现这种情况。\n\
+  \n## 网络编程的概念\n\n以下定义用于网络编程。\n\n* **客户端** − 客户端是网络编程客户端-服务器架构的一部分，运行在个人计算机和工作站上。\n\
+  \n* **服务器** − 服务器是客户端-服务器架构的一部分，为同一台或其他计算机中的其他计算机程序提供服务。\n\n* **WebSockets** − WebSockets\
+  \ 在客户端和服务器之间提供一种协议，该协议在持久的 TCP 连接上运行。通过这种方式，可以在 TCP 套接字连接之间双向发送消息（同时）。\n\nWebSockets\
+  \ 出现在许多其他允许服务器向客户端发送信息的技术之后。除了握手升级头之外，WebSockets 独立于 HTTP。\n\n![Image](img/Image00013.jpg)\n\
+  \n这些协议用于验证第三方用户发送或接收的信息。由于加密是用于保护消息的方法之一，因此保护消息传输所通过的通道也很重要。\n\n考虑以下 Python 程序，客户端使用它进行**握手**。\n\
+  \n### 示例\n\n```python\n# client.py\nimport socket\n\n# create a socket object\n\
+  s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)\n\n# get local machine name\n\
+  host = socket.gethostname()\nport = 8080\n\n# connection to hostname on the port.\n\
+  s.connect((host, port))\n\n# Receive no more than 1024 bytes\ntm = s.recv(1024)\n\
+  print(\"The client is waiting for connection\")\ns.close()\n```\n\n### 输出\n\n它将产生以下输出\
+  \ −\n\n![Image](img/Image00014.jpg)\n\n接受通信通道请求的服务器将包括以下脚本。\n\n```python\n# server.py\n\
+  import socket\nimport time\n\n# create a socket object\nserversocket = socket.socket(socket.AF_INET,\
+  \ socket.SOCK_STREAM)\n\n# get local machine name\nhost = socket.gethostname()\n\
+  port = 8080\n\n# bind to the port\nserversocket.bind((host, port))\n\n# queue up\
+  \ to 5 requests\nserversocket.listen(5)\n\nwhile True:\n    # establish a connection\n\
+  \    clientsocket, addr = serversocket.accept()\n    print(\"Got a connection from\
+  \ %s\" % str(addr))\n    currentTime = time.ctime(time.time()) + \"\\r\\n\"\n  \
+  \  clientsocket.send(currentTime.encode('ascii'))\n    clientsocket.close()\n```\n\
+  \n借助 Python 编程创建的客户端和服务器监听主机号。最初，客户端根据主机号中发送的数据向服务器发送请求，服务器接受请求并立即发送响应。这样，我们就可以拥有一个安全的通信通道。\n\
+  \n# Python 取证 - Python 模块\n\nPython 程序中的模块有助于组织代码。它们帮助将相关代码分组到单个模块中，使其更易于理解和使用。它包括任意命名的值，可用于绑定和引用。简单来说，模块是一个由\
+  \ Python 代码组成的文件，其中包含函数、类和变量。\n\n模块（文件）的 Python 代码以 `.py` 扩展名保存，在需要时进行编译。\n\n示例\n\
+  \n```python\ndef print_hello_func(par):\n    print \"Hello : \", par\n    return\n\
+  ```\n\n## import 语句\n\nPython 源文件可以通过执行 `import` 语句来用作模块，该语句导入其他包或第三方库。使用的语法如下 −\n\
+  \n```\nimport module1[, module2[,... moduleN]\n```\n\n当 Python 解释器遇到 import 语句时，它会导入搜索路径中存在的指定模块。\n\
+  \n示例\n\n考虑以下示例。\n\n```python\n#!/usr/bin/python\n\n# Import module support\nimport\
+  \ support\n\n# Now you can call defined function that module as follows\nsupport.print_func(\"\
+  Radhika\")\n```\n\n它将产生以下输出 −\n\n![Image](img/Image00015.jpg)\n\n无论 Python 代码导入多少次，模块只加载一次。\n\
+  \n## From...import 语句\n\n`From` 属性帮助从模块中将特定属性导入到当前命名空间。其语法如下。\n\n```\nfrom modname\
+  \ import name1[, name2[, ... nameN]]\n```\n\n示例\n\n要从模块 `fib` 导入函数 `fibonacci`，请使用以下语句。\n\
+  \n```python\nfrom fib import fibonacci\n```\n\n### 定位模块\n\n当导入模块时，Python 解释器按以下顺序搜索\
+  \ −\n\n* 当前目录。\n\n* 如果模块不存在，Python 然后在 shell 变量 `PYTHONPATH` 中的每个目录中搜索。\n\n* 如果\
+  \ shell 变量位置失败，Python 检查默认路径。\n\n计算取证使用 Python 模块和第三方模块来获取信息并更轻松地提取证据。后续章节重点介绍模块的实现以获取必要的输出。\n\
+  \n# Python 取证 - Dshell 和 Scapy\n\n## DShell\n\n`Dshell` 是一个基于 Python 的网络取证分析工具包。该工具包由美国陆军研究实验室开发。这个开源工具包的发布年份是\
+  \ 2014 年。该工具包的主要重点是简化取证调查。\n\n该工具包包含大量解码器，列于下表中。\n\n| 序号 | 解码器名称及描述 |\n|--------|---------------------------|\n\
+  | 1 | `dns` - 用于提取与 DNS 相关的查询 |\n| 2 | `reservedips` - 识别 DNS 问题的解决方案 |\n| 3 | `large-flows`\
+  \ - 列出网络流 |\n| 4 | `rip-http` - 用于从 HTTP 流量中提取文件 |\n| 5 | `Protocols` - 用于识别非标准协议\
+  \ |\n\n美国陆军实验室在 GitHub 上维护了克隆仓库，链接如下 −\n\n`https://github.com/USArmyResearchLab/Dshell`\n\
+  \n![Image](img/Image00016.jpg)\n\n克隆包含一个脚本 `install-ubuntu.py()`，用于安装此工具包。\n\n安装成功后，它将自动构建可执行文件和依赖项，供以后使用。\n\
+  \n依赖项如下 −\n\n```python\ndependencies = {\n    \"Crypto\": \"crypto\",\n    \"dpkt\"\
+  : \"dpkt\",\n    \"IPy\": \"ipy\",\n    \"pcap\": \"pypcap\"\n}\n```\n\n此工具包可用于\
+  \ pcap（数据包捕获）文件，这些文件通常在事件期间或警报期间记录。这些 pcap 文件要么由 Linux 平台上的 libpcap 创建，要么由 Windows\
+  \ 平台上的 WinPcap 创建。\n\n## Scapy\n\nScapy 是一个基于 Python 的工具，用于分析和操纵网络流量。Scapy 工具包的链接如下\
+  \ −\n\n`http://www.secdev.org/projects/scapy/`\n\n该工具包用于分析数据包操纵。它能够解码和捕获多种协议的包。Scapy\
+  \ 与 Dshell 工具包的不同之处在于，它为调查人员提供了有关网络流量的详细描述。这些描述是实时记录的。\n\nScapy 能够使用第三方工具或操作系统指纹识别进行绘图。\n\
+  \n考虑以下示例。\n\n```python\nimport scapy, GeoIP #Imports scapy and GeoIP toolkit\nfrom\
+  \ scapy import *\n\ngeoIp = GeoIP.new(GeoIP.GEOIP_MEMORY_CACHE) #locates the Geo\
+  \ IP address\n\ndef locatePackage(pkg):\n```\n\n\n \n ```markdown\n`src = pkg.getlayer(IP).src`\
+  \ #获取源 IP 地址\n\n`dst = pkg.getlayer(IP).dst` #获取目的 IP 地址\n\n`srcCountry = geoIp.country_code_by_addr(src)`\
+  \ #获取源国家/地区详情\n\n`dstCountry = geoIp.country_code_by_addr(dst)` #获取目的国家/地区详情\n\n\
+  `print src + \"(\" + srcCountry + \") >> \" + dst + \"(\" + dstCountry + \")\\n\"\
+  `\n\n该脚本提供了网络数据包中国家/地区详情的详细描述，以及彼此通信的双方。\n\n上述脚本将产生以下输出。\n\n![Image](img/Image00017.jpg)\n\
+  \n# Python 取证 - 搜索\n\n`搜索`无疑是取证调查的支柱之一。如今，搜索的效果取决于执行证据调查的分析师。\n\n当我们借助关键词搜索证据时，从消息中搜索关键词在取证中起着至关重要的作用。了解在特定文件中搜索什么内容，以及在已删除文件中搜索什么内容，既需要经验也需要知识。\n\
+  \nPython 具有各种内置机制和标准库模块来支持`搜索`操作。在筹款和调查中，分析师使用搜索操作来回答诸如\"谁\"、\"什么\"、\"在哪里\"、\"何时\"\
+  等问题。\n\n### 示例\n\n在以下示例中，我们声明了两个字符串，然后使用 find 函数检查第一个字符串是否包含第二个字符串。\n\n## 从消息中搜索特定单词\n\
+  \n`str1 = \"This is a string example for Computational forensics of gathering evidence!\"\
+  ;`\n\n`str2 = \"string\";`\n\n`print str1.find(str2)`\n\n`print str1.find(str2,\
+  \ 10)`\n\n`print str1.find(str2, 40)`\n\n上述脚本将产生以下输出。\n\n![Image](img/Image00018.jpg)\n\
+  \nPython 中的`\"find\"`函数有助于在消息或段落中搜索关键词。这对于收集适当的证据至关重要。\n\n# Python 取证 - 索引\n\n`索引`实际上使调查人员能够完整查看文件并从中收集潜在证据。证据可能包含在文件、磁盘镜像、内存快照或网络跟踪中。\n\
+  \n索引有助于减少`关键词搜索`等耗时任务的时间。取证调查还包括交互式搜索阶段，其中索引用于快速定位关键词。\n\n索引还有助于在排序列表中列出关键词。\n\n\
+  ### 示例\n\n以下示例展示了如何在 Python 中使用`索引`。\n\n`aList = [123, 'sample', 'zara', 'indexing'];`\n\
+  \n`print \"Index for sample : \", aList.index('sample')`\n\n`print \"Index for indexing\
+  \ : \", aList.index('indexing')`\n\n`str1 = \"This is sample message for forensic\
+  \ investigation indexing\";`\n\n`str2 = \"sample\";`\n\n`print \"Index of the character\
+  \ keyword found is \"`\n\n`print str1.index(str2)`\n\n上述脚本将产生以下输出。\n\n![Image](img/Image00019.jpg)\n\
+  \n# Python 取证 - Python 图像库\n\n从可用资源中提取有价值的信息是数字取证的重要组成部分。获取所有可用信息对于调查过程至关重要，因为它有助于检索适当的证据。\n\
+  \n包含数据的资源可以是简单的数据结构（如数据库），也可以是复杂的数据结构（如 JPEG 图像）。简单的数据结构可以使用简单的桌面工具轻松访问，而从复杂数据结构中提取信息则需要复杂的编程工具。\n\
+  \n## Python 图像库\n\nPython 图像库（PIL）为您的 Python 解释器添加了图像处理能力。该库支持多种文件格式，并提供强大的图像处理和图形功能。您可以从以下网址下载\
+  \ PIL 的源文件：`http://www.pythonware.com/products/pil/`\n\n下图展示了在 PIL 中从图像（复杂数据结构）提取数据的完整流程图。\n\
+  \n![Image](img/Image00020.gif)\n\n### 示例\n\n现在，让我们通过一个编程示例来了解它的实际工作原理。\n\n`步骤 1`\
+  \ − 假设我们有以下图像，需要从中提取信息。\n\n![Image](img/Image00021.jpg)\n\n`步骤 2` − 当我们使用 PIL 打开此图像时，它将首先记录提取证据所需的要点，包括各种像素值。以下是打开图像并记录其像素值的代码\
+  \ −\n\n```\nfrom PIL import Image\nim = Image.open('Capture.jpeg', 'r')\npix_val\
+  \ = list(im.getdata())\npix_val_flat = [x for sets in pix_val for x in sets]\nprint\
+  \ pix_val_flat\n```\n\n`步骤 3` − 我们的代码在提取图像的像素值后，将产生以下输出。\n\n![Image](img/Image00022.jpg)\n\
+  \n所输出的结果代表了 RGB 组合的像素值，这能更好地说明证据需要哪些数据。获取的数据以数组形式表示。\n\n# Python 取证 - 移动取证\n\n对硬盘等标准计算机硬件进行取证调查和分析已发展成为一门稳定的学科，并借助相关技术分析非破坏性硬件或易失性证据。\n\
+  \n尽管智能手机在数字调查中的使用日益增多，但它们仍被视为非标准设备。\n\n## 取证分析\n\n取证调查搜索智能手机中的数据，如接听的电话或拨打的号码。它可以包括短信、照片或任何其他有罪证据。大多数智能手机都使用密码或字母数字字符的屏幕锁定功能。\n\
+  \n在这里，我们将通过一个示例来展示 Python 如何帮助破解屏幕锁定密码以从智能手机中检索数据。\n\n## 手动检查\n\nAndroid 支持使用 PIN\
+  \ 码或字母数字密码进行密码锁定。两种密码的限制都要求在 4 到 16 位数字或字符之间。智能手机的密码存储在 Android 系统中一个名为 `password.key`\
+  \ 的特殊文件中，位于 `/data/system`。\n\nAndroid 存储密码的加盐 SHA1 哈希和 MD5 哈希。这些密码可以在以下代码中处理。\n\
+  \n```\npublic byte[] passwordToHash(String password) {\n    if (password == null)\
+  \ {\n        return null;\n    }\n    String algo = null;\n    byte[] hashed = null;\n\
+  \    try {\n        byte[] saltedPassword = (password + getSalt()).getBytes();\n\
+  \        byte[] sha1 = MessageDigest.getInstance(algo = \"SHA-1\").digest(saltedPassword);\n\
+  \        byte[] md5 = MessageDigest.getInstance(algo = \"MD5\").digest(saltedPassword);\n\
+  \        hashed = (toHex(sha1) + toHex(md5)).getBytes();\n    } catch (NoSuchAlgorithmException\
+  \ e) {\n        Log.w(TAG, \"Failed to encode string because of missing algorithm:\
+  \ \" + algo);\n    }\n    return hashed;\n}\n```\n\n由于哈希密码存储在`salt 文件`中，因此借助`字典攻击`来破解密码是不可行的。该`salt`是一个\
+  \ 64 位随机整数的十六进制表示字符串。通过使用`Rooted 智能手机`或`JTAG 适配器`可以轻松访问`salt`。\n\n## Rooted 智能手机\n\
+  \n文件 `/data/system/password.key` 的转储存储在 SQLite 数据库的 `lockscreen.password_salt` 键下。在\
+  \ `settings.db` 下，密码被存储，其值在以下截图中清晰可见。\n\n![Image](img/Image00023.jpg)\n\n## JTAG\
+  \ 适配器\n\n一种称为 JTAG（联合测试行动组）适配器的特殊硬件可用于访问`salt`。同样，`Riff-Box`或`JIG-Adapter`也可用于相同的功能。\n\
+  \n使用从 Riff-box 获取的信息，我们可以找到加密数据的位置，即`salt`。以下是相关规则 −\n\n* 搜索相关字符串`\"lockscreen.password_salt.\"\
+  `\n* 该字节表示 salt 的实际宽度，即其`长度`。\n```\n\n\n \n *   这是实际搜索以获取智能手机中存储的密码/PIN 的长度。\n\n\
+  这组规则有助于获取适当的盐值数据。\n\n![Image](img/Image00024.jpg)\n\n# Python 取证 - 网络时间协议\n\n用于同步时间且已被广泛接受为实践的最广泛使用的协议是通过网络时间协议（NTP）完成的。\n\
+  \nNTP 使用用户数据报协议（UDP），该协议在服务器和希望与给定时间源同步的客户端之间传输数据包时使用最少的时间。\n\n![Image](img/Image00025.gif)\n\
+  \n网络时间协议的特点如下 −\n\n*   默认服务器端口是 123。\n\n*   该协议由许多与国家实验室同步的可访问时间服务器组成。\n\n*   NTP\
+  \ 协议标准由 IETF 管理，拟议标准是 RFC 5905，标题为\"网络时间协议版本 4：协议和算法规范\"[NTP RFC]\n\n*   操作系统、程序和应用程序使用\
+  \ NTP 以适当的方式同步时间。\n\n在本章中，我们将重点介绍 Python 中 NTP 的使用，这可以通过第三方 Python 库 `ntplib` 实现。该库高效地处理了繁重的工作，将结果与我的本地系统时钟进行比较。\n\
+  \n## 安装 NTP 库\n\n`ntplib` 可在 `https://pypi.python.org/pypi/ntplib/` 下载，如下图所示。\n\n\
+  该库借助能够翻译 NTP 协议字段的方法，提供了与 NTP 服务器的简单接口。这有助于访问其他关键值，如闰秒。\n\n![Image](img/Image00026.jpg)\n\
+  \n以下 Python 程序有助于理解 NTP 的使用。\n\n```\nimport ntplib\nimport time\n\nNIST = 'nist1-macon.macon.ga.us'\n\
+  ntp = ntplib.NTPClient()\nntpResponse = ntp.request(NIST)\n\nif (ntpResponse):\n\
+  \    now = time.time()\n    diff = now - ntpResponse.tx_time\n    print diff;\n\
+  ```\n\n上述程序将产生以下输出。\n\n![Image](img/Image00027.jpg)\n\n在上述程序中计算了时间差。这些计算有助于取证调查。获取的网络数据与硬盘上发现的数据分析根本不同。\n\
+  \n时区差异或获取准确的时区可以帮助收集通过此协议捕获消息的证据。\n\n# Python 取证 - 多进程支持\n\n取证专家通常发现很难应用数字解决方案来分析普通犯罪中大量的数字证据。大多数数字调查工具是单线程的，它们一次只能执行一个命令。\n\
+  \n在本章中，我们将重点介绍 Python 的多进程能力，这可以与常见的取证挑战相关联。\n\n## 多进程\n\n多进程被定义为计算机系统支持多个进程的能力。支持多进程的操作系统使多个程序能够同时运行。\n\
+  \n有多种类型的多进程，如`对称`和`非对称处理`。下图指的是对称多进程系统，这通常在取证调查中使用。\n\n![Image](img/Image00028.jpg)\n\
+  \n### 示例\n\n以下代码显示了不同进程在 Python 编程中是如何在内部列出的。\n\n```\nimport random\nimport multiprocessing\n\
+  \ndef list_append(count, id, out_list):\n    #appends the count of number of processes\
+  \ which takes place at a time\n    for i in range(count):\n        out_list.append(random.random())\n\
+  \nif __name__ == \"__main__\":\n    size = 999\n    procs = 2\n\n    # Create a\
+  \ list of jobs and then iterate through\n    # the number of processes appending\
+  \ each process to\n    # the job list\n    jobs = []\n    for i in range(0, procs):\n\
+  \        out_list = list() #list of processes\n        process1 = multiprocessing.Process(\n\
+  \            target=list_append, args=(size, i, out_list))\n        # appends the\
+  \ list of processes\n        jobs.append(process)\n\n    # Calculate the random\
+  \ number of processes\n    for j in jobs:\n        j.start() #initiate the process\n\
+  \n    # After the processes have finished execution\n    for j in jobs:\n      \
+  \  j.join()\n\n    print \"List processing complete.\"\n```\n\n这里，函数 `list_append()`\
+  \ 有助于列出系统中的进程集合。\n\n### 输出\n\n我们的代码将产生以下输出 −\n\n![Image](img/Image00029.jpg)\n\n\
+  # Python 取证 - 内存与取证\n\n在本章中，我们将重点介绍借助 `Volatility` 调查易失性内存，这是一个基于 Python 的取证框架，适用于以下平台：`Android`\
+  \ 和 `Linux`。\n\n## 易失性内存\n\n易失性内存是一种存储类型，当系统电源关闭或中断时，其内容会被擦除。RAM 是易失性内存的最佳例子。这意味着，如果您正在处理一个尚未保存到非易失性内存（如硬盘）的文档，而计算机断电，那么所有数据都将丢失。\n\
+  \n一般来说，易失性内存取证遵循与其他取证调查相同的模式 −\n\n*   选择调查目标\n\n*   获取取证数据\n\n*   取证分析\n\n用于 Android\
+  \ 的基本 `volatility 插件` 收集 `RAM 转储` 进行分析。一旦收集到 RAM 转储进行分析，重要的是开始寻找 RAM 中的恶意软件。\n\n\
+  ## YARA 规则\n\nYARA 是一个流行的工具，它提供了一种强大的语言，与基于 Perl 的正则表达式兼容，用于检查可疑的文件/目录并匹配字符串。\n\n\
+  在本节中，我们将使用基于模式匹配实现的 YARA，并将其与实用功能相结合。整个过程将对取证分析有益。\n\n### 示例\n\n考虑以下代码。此代码有助于提取代码。\n\
+  \n```\nimport operator\nimport os\nimport sys\n\nsys.path.insert(0, os.getcwd())\n\
+  \nimport plyara.interp as interp\n\n# Plyara is a script that lexes and parses a\
+  \ file consisting of one more Yara\n# rules into a python dictionary representation.\n\
+  \nif __name__ == '__main__':\n    file_to_analyze = sys.argv[1]\n    rulesDict =\
+  \ interp.parseString(open(file_to_analyze).read())\n\n    authors = {}\n    imps\
+  \ = {}\n    meta_keys = {}\n    max_strings = []\n    max_string_len = 0\n    tags\
+  \ = {}\n    rule_count = 0\n\n    for rule in rulesDict:\n        rule_count +=\
+  \ 1\n\n        # Imports\n        if 'imports' in rule:\n            for imp in\
+  \ rule['imports']:\n                imp = imp.replace('\"', '')\n              \
+  \  if imp in imps:\n                    imps[imp] += 1\n                else:\n\
+  \                    imps[imp] = 1\n\n        # Tags\n        if 'tags' in rule:\n\
+  \            for tag in rule['tags']:\n                if tag in tags:\n       \
+  \             tags[tag] += 1\n                else:\n                    tags[tag]\
+  \ = 1\n\n        # Metadata\n        if 'metadata' in rule:\n            for key\
+  \ in rule['metadata']:\n                if key in meta_keys:\n                 \
+  \   meta_keys[key] += 1\n                else:\n                    meta_keys[key]\
+  \ = 1\n\n                if key in ['Author', 'author']:\n                    if\
+  \ rule['metadata'][key] in authors:\n                        authors[rule['metadata'][key]]\
+  \ += 1\n                    else:\n                        authors[rule['metadata'][key]]\
+  \ = 1\n\n        #Strings\n        if 'strings' in rule:\n            for strr in\
+  \ rule['strings']:\n                if len(strr['value']) > max_string_len:\n  \
+  \                  max_string_len = len(strr['value'])\n                    max_strings\
+  \ = [(rule['rule_name'], strr['name'], strr['value'])]\n                elif len(strr['value'])\
+  \ == max_string_len:\n                    max_strings.append((rule['rule_name'],\
+  \ strr['key'], strr['value']))\n\n    print(\"\\nThe number of rules implemented\"\
+  \ + str(rule_count))\n\n    ordered_meta_keys = sorted(meta_keys.items(), key=operator.itemgetter(1),\n\
+  \        reverse=True)\n    ordered_authors = sorted(authors.items(), key=operator.itemgetter(1),\n\
+  \        reverse=True)\n    ordered_imps = sorted(imps.items(), key=operator.itemgetterUNSORTED(1),\
+  \ reverse=True)\n    ordered_tags = sorted(tags.items(), key=operator.itemgetter(1),\
+  \ reverse=True)\n```\n\n上述代码将产生以下输出。\n\n![Image](img/Image00030.jpg)\n\n\n \n 已实现的\
+  \ YARA 规则数量有助于更清晰地了解可疑文件。间接地，可疑文件列表有助于收集适当的取证信息。\n\n以下是 GitHub 上的源代码：`https://github.com/radhikascs/Python_yara`\n\
+  \n# Linux 中的 Python 取证\n\n数字调查的主要关注点是通过加密或其他格式来保护重要证据或数据。基本示例是存储密码。因此，有必要了解 Linux\
+  \ 操作系统在数字取证实施中的使用，以保护这些宝贵的数据。\n\n所有本地用户的信息大多存储在以下两个文件中：\n\n* `/etc/passwd`\n* `etc/shadow`\n\
+  \n第一个是必需的，它存储所有密码。第二个文件是可选的，它存储有关本地用户的信息，包括哈希密码。\n\n关于将密码信息存储在每个用户都可读取的文件中存在安全问题。因此，哈希密码存储在\
+  \ `/etc/passwd` 中，其中内容被特殊值 `\"x\"` 替换。\n\n相应的哈希值必须在 `/etc/shadow` 中查找。`/etc/passwd`\
+  \ 中的设置可能会覆盖 `/etc/shadow` 中的详细信息。\n\nLinux 中的两个文本文件每行包含一个条目，条目由多个字段组成，以冒号分隔。\n\n\
+  `/etc/passwd` 的格式如下：\n\n| 序号 | 字段名称及描述 |\n|---|---|\n| 1 | 用户名该字段包含人类可读格式的属性 |\n\
+  | 2 | 密码哈希它包含根据 Posix crypt 函数编码形式的密码 |\n\n如果哈希密码保存为 `empty`，则相应用户将不需要任何密码即可登录系统。如果此字段包含哈希算法无法生成的值，例如感叹号，则用户无法使用密码登录。\n\
+  \n密码被锁定的用户仍可以使用其他身份验证机制登录，例如 SSH 密钥。如前所述，特殊值 `\"x\"` 表示密码哈希必须在 shadow 文件中查找。\n\n\
+  `password hash` 包括以下内容：\n\n* `Encrypted salt` — `encrypted salt` 有助于维护屏幕锁定、PIN 码和密码。\n\
+  * `Numerical user ID` — 此字段表示用户的 ID。Linux 内核将此用户 ID 分配给系统。\n* `Numerical group ID`\
+  \ — 此字段指用户的主要组。\n* `Home directory` — 新进程以此目录为参考启动。\n* `Command shell` — 此可选字段表示成功登录系统后要启动的默认\
+  \ shell。\n\n数字取证包括收集与追踪证据相关的信息。因此，用户 ID 有助于维护记录。\n\n使用 Python，所有这些信息都可以自动分析以获取分析指标，重建最近的系统活动。通过实施\
+  \ Linux Shell，追踪变得简单且容易。\n\n## 与 Linux 的 Python 编程\n\n### 示例\n\n```\nimport sys\n\
+  import hashlib\nimport getpass\n\ndef main ( argv ):\n    print '\\nUser & Password\
+  \ Storage Program in Linux for forensic detection v.01\\n'\n    if raw_input ( 'The\
+  \ file ' + sys . argv [ 1 ] + ' will be erased or overwrite if it exists .\\nDo\
+  \ you wish to continue (Y/n): ' ) not in ( 'Y' , 'y' ) :\n        sys . exit ( '\\\
+  nChanges were not recorded\\n' )\n    user_name = raw_input ( 'Please Enter a User\
+  \ Name: ' )\n    password = hashlib . sha224 ( getpass . getpass ( 'Please Enter\
+  \ a Password:' )). hexdigest ()\n    # Passwords which are hashed\n    try :\n \
+  \       file_conn = open ( sys . argv [ 1 ], 'w' )\n        file_conn . write (\
+  \ user_name + '\\n' )\n        file_conn . write ( password + '\\n' )\n        file_conn\
+  \ . close ()\n    except :\n        sys . exit ( 'There was a problem writing the\
+  \ passwords to file!' )\n\nif __name__ == \"__main__\" :\n    main ( sys . argv\
+  \ [ 1 :])\n```\n\n### 输出\n\n密码以十六进制格式存储在 `pass_db.txt` 中，如下截图所示。文本文件被保存以供计算取证进一步使用。\n\
+  \n![Image](img/Image00031.jpg)\n\n# Python 取证 - 入侵指标\n\n入侵指标（IOC）被定义为\"取证数据的片段，包括系统日志条目或文件中发现的数据，用于识别系统或网络上的潜在恶意活动。\"\
+  \n\n通过监控 IOC，组织可以检测攻击并迅速采取行动，防止此类漏洞发生，或在早期阶段阻止攻击以限制损害。\n\n有一些用例允许查询取证工件，例如：\n\n\
+  * 通过 MD5 查找特定文件\n* 搜索实际存储在内存中的特定实体\n* 存储在 Windows 注册表中的特定条目或一组条目\n\n以上所有组合在搜索工件时提供了更好的结果。如上所述，Windows\
+  \ 注册表为生成和维护 IOC 提供了完美的平台，这直接有助于计算取证。\n\n## 方法论\n\n* 在文件系统中查找位置，特别是现在进入 Windows 注册表。\n\
+  * 搜索由取证工具设计的一组工件。\n* 查找任何不利活动的迹象。\n\n## 调查生命周期\n\n调查生命周期遵循 IOC，并在注册表中搜索特定条目。\n\n\
+  * `第一阶段：初始证据` — 在主机或网络上检测到入侵证据。调查人员将调查并确定确切的解决方案，这是一个具体的取证指标。\n* `第二阶段：为主机和网络创建\
+  \ IOC` — 根据收集的数据，创建 IOC，这在 Windows 注册表中很容易实现。OpenIOC 的灵活性为如何构建指标提供了无限数量的排列组合。\n\
+  * `第三阶段：在企业中部署 IOC` — 一旦创建了指定的 IOC，调查人员将通过 Windows 注册表中的 API 部署这些技术。\n* `第四阶段：识别嫌疑人`\
+  \ — IOC 的部署有助于以正常方式识别嫌疑人。甚至额外的系统也会被识别。\n* `第五阶段：收集和分析证据` — 针对嫌疑人的证据被收集并相应分析。\n*\
+  \ `第六阶段：完善和创建新的 IOC` — 调查团队可以根据他们在企业中找到的证据和数据以及额外的情报创建新的 IOC，并继续完善他们的周期。\n\n下图显示了调查生命周期的各个阶段：\n\
+  \n![Image](img/Image00032.jpg)\n\n# Python 取证 - 云的实施\n\n`云计算` 可以定义为一组通过 Internet\
+  \ 提供给用户的托管服务。它使组织能够像使用实用程序一样消费甚至计算资源，包括虚拟机（VM）、存储或应用程序。\n\n使用 Python 编程语言构建应用程序的最重要优势之一是它包括将应用程序虚拟部署到任何平台的能力，包括\
+  \ `云`。这意味着 Python 可以在云服务器上执行，也可以在台式机、平板电脑或智能手机等便携设备上启动。\n\n一个有趣的观点是创建具有 `Rainbow\
+  \ tables` 生成的云基础。它有助于集成应用程序的单进程和多进程版本，这需要一些考虑。\n\n## Pi Cloud\n\nPi Cloud 是云计算平台，它将\
+  \ Python 编程语言与 Amazon Web Services 的计算能力集成在一起。\n\n![Image](img/Image00033.jpg)\n\
+  \n让我们看一下使用 `rainbow tables` 实现 Pi Cloud 的示例。\n\n## Rainbow Tables\n\n\n \n `rainbow\
+  \ table`（彩虹表）被定义为针对特定哈希算法，列出所有可能的明文密码排列的表格。\n\n- 彩虹表遵循标准模式，生成一个哈希密码列表。\n- 使用文本文件生成密码，其中包含待加密的字符或明文密码。\n\
+  - 该文件由 `Pi` cloud 使用，调用主函数进行存储。\n- 哈希密码的输出结果也存储在文本文件中。\n\n该算法还可用于将密码保存在数据库中，并在云系统中进行备份存储。\n\
+  \n以下内置程序在文本文件中创建加密密码列表。\n\n### 示例\n\n```\nimport os\n\nimport random\n\nimport hashlib\n\
+  \nimport string\n\nimport enchant #Rainbow tables with enchant\n\nimport cloud #importing\
+  \ pi-cloud\n\n defin randomword ( length ):\n\nreturn '' . join ( random . choice\
+  \ ( string . lowercase ) for i in range ( length ))\n\nprint ( 'Author- Radhika\
+  \ Subramanian' )\n\ndef mainroutine ():\n\nengdict = enchant . Dict ( \"en_US\"\
+  \ )\n\nfileb = open ( \"password.txt\" , \"a+\" )\n\n# Capture the values from the\
+  \ text file named password\n\nwhile True :\n\nrandomword0 = randomword ( 6 )\n\n\
+  if engdict . check ( randomword0 ) == True :\n\nrandomkey0 = randomword0 + str (\
+  \ random . randint ( 0 , 99 ))\n\nelif engdict . check ( randomword0 ) == False\
+  \ :\n\nenglist = engdict . suggest ( randomword0 )\n\nif len ( englist ) > 0 :\n\
+  \nrandomkey0 = englist [ 0 ]+ str ( random . randint ( 0 , 99 ))\n\nelse :\n\nrandomkey0\
+  \ = randomword0 + str ( random . randint ( 0 , 99 ))\n\nrandomword3 = randomword\
+  \ ( 5 )\n\nif engdict . check ( randomword3 ) == True :\n\nrandomkey3 = randomword3\
+  \ + str ( random . randint ( 0 , 99 ))\n\nelif engdict . check ( randomword3 ) ==\
+  \ False :\n\nenglist = engdict . suggest ( randomword3 )\n\nif len ( englist ) >\
+  \ 0 :\n\nrandomkey3 = englist [ 0 ]+ str ( random . randint ( 0 , 99 ))\n\nelse\
+  \ :\n\nrandomkey3 = randomword3 + str ( randomization ( 0 , 99 ))\n\nif 'randomkey0'\
+  \ and 'randomkey3' and 'randomkey1' in Mueller ():\n\nwhasher0 = hashlib . new (\
+  \ \"md5\" )\n\nwhasher0 . update ( randomkey0 )\n\nwhasher3 = hashlib . new ( \"\
+  md5\" )\n\nwhasher3 . update ( randomkey3 )\n\nwhasher1 = hashlib . new ( \"md5\"\
+  \ )\n\nwhasher1 . update ( randomkey1 )\n\nprint ( randomkey0 + \" + \" + str (\
+  \ whasher0 . hexdigest ())+ \"\\n\" )\n\nprint ( randomkey3 + \" + \" + str ( whasher3\
+  \ . hexdigest ())+ \"\\n\" )\n\nprint ( randomkey1 + \" + \" + str ( whasher1 .\
+  \ hexdigest ())+ \"\\n\" )\n\nfileb . write ( randomkey0 + \" + \" + str ( whasher0\
+  \ . hexdigest ())+ \"\\n\" )\n\nfileb . write ( randomkey3 + \" + \" + str ( whasher3\
+  \ . hexdigest ())+ \"\\n\" )\n\nfileb . write ( randomkey1 + \" + \" + str ( whasher1\
+  \ . hexdigest ())+ \"\\n\" )\n\njid = cloud . call ( randomword ) #square(3) evaluated\
+  \ on PiCloud\n\ncloud . result ( jid )\n\nprint ( 'Value added to cloud' )\n\nprint\
+  \ ( 'Password added' )\n\nmainroutine ()\n```\n\n### 输出\n\n此代码将产生以下输出 −\n\n![Image](img/Image00034.jpg)\n\
+  \n密码存储在文本文件中，如下图所示。\n\n![Image](img/Image00035.jpg)\n"
