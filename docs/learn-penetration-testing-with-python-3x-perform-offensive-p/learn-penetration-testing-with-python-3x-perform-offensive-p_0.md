@@ -1,39 +1,7 @@
+#  Python 3.x 渗透测试：执行攻击性渗透测试与红队准备以防范网络攻击和 Web 漏洞
  
- ![](img/cover.jpg)
+![](img/cover.jpg)
 
-![image](img/cover.jpg)
-
-# 使用 Python 3.x 学习渗透测试
-
-![](img/line.jpg)
-
-## 执行攻击性渗透测试，准备红队演练，防范网络攻击与 Web 漏洞
-
-![](img/line.jpg)
-
-### Yehia Elghaly
-
-![](img/logo.jpg)
-
-[www.bpbonline.com](http://www.bpbonline.com)
-
-**2022 年第一版**
-
-**版权所有 © BPB Publications, India**
-
-**ISBN: 978-93-90684-915**
-
-保留所有权利。未经出版商事先书面许可，不得以任何形式或任何方式复制、分发或传播本出版物的任何部分，也不得将其存储在数据库或检索系统中，但程序清单除外，程序清单可以输入、存储并在计算机系统中执行，但不得以出版、影印、录音或任何电子和机械方式复制。
-
-**责任限制与免责声明**
-
-本书所含信息在作者和出版商的知识范围内是真实正确的。作者已尽一切努力确保这些出版物的准确性，但出版商不对本书中任何信息引起的任何损失或损害承担责任。
-
-本书中提及的所有商标均承认为其各自所有者的财产，但 BPB Publications 无法保证此信息的准确性。
-
-![](img/logo1.jpg)
-
-[www.bpbonline.com](http://www.bpbonline.com/)
 
 # 献给
 

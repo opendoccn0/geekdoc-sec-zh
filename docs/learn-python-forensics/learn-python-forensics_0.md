@@ -1,53 +1,7 @@
- 
- ![](img/cover.jpeg)
+#  Python 取证技术入门指南
 
-版权所有 © 保留所有权利
+![](img/cover.jpeg)
 
-未经出版商明确书面许可，本书的任何部分不得以任何形式或任何方式复制、存储于检索系统中，或以电子、机械、影印、录音或其他方式传播。
-
-谨以此书献给即将使用它的学生们。祝你们未来事业成功，希望你们永远不要停止学习。
-
-## 目录
-
-Python 取证 - 简介
-
-Python 取证 - Python 的安装
-
-Python 取证 - Python 概述
-
-Python 取证 - 基础取证应用
-
-Python 取证 - 哈希函数
-
-Python 取证 - 破解加密
-
-Python 取证 - 虚拟化
-
-Python 取证 - 网络取证
-
-Python 取证 - Python 模块
-
-Python 取证 - Dshell 和 Scapy
-
-Python 取证 - 搜索
-
-Python 取证 - 索引
-
-Python 取证 - Python 图像库
-
-Python 取证 - 移动取证
-
-Python 取证 - 网络时间协议
-
-Python 取证 - 多进程支持
-
-Python 取证 - 内存与取证
-
-Linux 中的 Python 取证
-
-Python 取证 - 入侵指标
-
-Python 取证 - 云的实施
 
 # Python 取证 - 简介
 
