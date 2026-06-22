@@ -1,0 +1,2 @@
++   [Python 密码破解器构建指南：使用 Python 创建你自己的 PDF、ZIP、SSH 和 FTP 密码破解脚本（Python 道德黑客）](README.md)
++   [Python 密码破解器构建指南：使用 Python 创建你自己的 PDF、ZIP、SSH 和 FTP 密码破解脚本（Python 道德黑客）](building-password-crackers-with-python-create-your-own-pdf-z.md)
