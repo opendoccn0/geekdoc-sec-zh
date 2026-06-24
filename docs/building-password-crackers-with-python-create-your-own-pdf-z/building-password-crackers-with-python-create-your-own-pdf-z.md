@@ -1,8 +1,8 @@
+# Python 密码破解器构建指南：使用 Python 创建你自己的 PDF、ZIP、SSH 和 FTP 密码破解脚本（Python 道德黑客）
 
 
-# 使用Python构建密码破解器
 
-使用Python创建你自己的PDF、ZIP、SSH和FTP密码破解脚本
+
 
 ![](img/f2f05532a38137fb767583dc39ee972d_0_0.png)
 
